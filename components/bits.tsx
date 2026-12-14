@@ -1,11 +1,11 @@
 import type { ReactNode } from "react";
 import { certaintyLabel, quoteLabel, verificationLabel } from "@/lib/labels";
 
-export function Sources({ sources }: { sources: { label: string; detail: string; url?: string }[] }) {
+export function Sources({ sources, heading = "Sources and references" }: { sources: { label: string; detail: string; url?: string }[]; heading?: string | null }) {
   if (!sources?.length) return null;
   return (
     <div>
-      <h3>Sources and references</h3>
+      {heading ? <h3>{heading}</h3> : null}
       <ul className="source-list">
         {sources.map((source) => (
           <li key={`${source.label}-${source.detail}`}>

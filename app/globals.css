@@ -386,6 +386,30 @@ details.deeper summary::-webkit-details-marker { display: none; }
 .preview-title { font-size: 1.7rem; margin: 0.4rem 0 0; font-weight: 500; }
 .setup { margin-top: 2.4rem; }
 .setup h2 { font-family: var(--font-serif); font-size: 1.45rem; font-weight: 500; margin: 0 0 0.4rem; }
+.stage.is-leaving { animation: leave 0.42s ease forwards; }
+@keyframes leave { to { opacity: 0; } }
+.reading-view {
+  width: min(640px, calc(100% - 2.4rem));
+  margin: 0 auto;
+  padding: 2.4rem 0 7rem;
+  animation: rise 0.8s ease;
+}
+.reading-return { margin: 0 0 1.5rem; }
+.epigraph {
+  margin: 1.5rem 0 0.35rem;
+  font-family: var(--font-serif);
+  font-size: clamp(1.7rem, 3vw, 2.15rem);
+  line-height: 1.22;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+.reading-view .theme-line { margin-top: 1.1rem; }
+.reading-sections { margin-top: 0.4rem; }
+.reading-section { margin-top: 1.7rem; padding-top: 1.15rem; border-top: 1px solid var(--line); }
+.reading-section h2, .reading-section h3 { font-family: var(--font-serif); font-size: 1.55rem; font-weight: 500; margin: 0 0 0.4rem; }
+.reading-section p { margin: 0.35rem 0 0; }
+.reading-list { margin: 0.4rem 0 0; padding-left: 1.1rem; display: grid; gap: 0.45rem; }
+.reading-section .source-list { margin-top: 0.35rem; }
 .flip-face .perspective { margin-top: 0.2rem; }
 .flip-face .question-label:first-of-type { margin-top: 0.6rem; }
 .flip-face .theme-line { margin-top: 1.2rem; }
