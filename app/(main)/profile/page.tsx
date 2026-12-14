@@ -1,7 +1,10 @@
 import { ProfileForms } from "@/components/profile-forms";
 import { PushPanel } from "@/components/push-panel";
+import { Crest } from "@/components/shell";
+import { MemberNav } from "@/components/section-nav";
 import { integrationStatus } from "@/lib/config";
 import { requireUser } from "@/lib/guard";
+import { memberNumber, memberSince } from "@/lib/membership";
 import { listThinkers } from "@/lib/store";
 
 export const dynamic = "force-dynamic";
@@ -16,9 +19,17 @@ export default async function ProfilePage() {
   if (!status.llm) notices.push("The AI mentor needs LLM_API_KEY, LLM_BASE_URL, and LLM_MODEL.");
   return (
     <div className="page">
-      <p className="kicker">Account</p>
-      <h1 className="serif" style={{ fontSize: "3rem", marginTop: 0 }}>{user.name}</h1>
-      <p className="muted">{user.email} · {user.timezone} · delivery {user.deliveryTime}</p>
+      <MemberNav />
+      <article className="member-card">
+        <Crest size={36} />
+        <div>
+          <p className="member-name">{user.name}</p>
+          <p className="small muted">Member {memberNumber(user.id)}</p>
+          <p className="small muted">Member since {memberSince(user.createdAt, user.timezone)}</p>
+        </div>
+      </article>
+      <p className="small muted">{user.email} · {user.timezone} · delivered at {user.deliveryTime}</p>
+      {user.role === "admin" ? <p><a className="text-link" href="/admin">Editor desk</a></p> : null}
       <PushPanel configured={status.push} />
       <ProfileForms name={user.name} email={user.email} timezone={user.timezone} deliveryTime={user.deliveryTime} profile={user.profile} thinkers={thinkers} notices={notices} />
     </div>

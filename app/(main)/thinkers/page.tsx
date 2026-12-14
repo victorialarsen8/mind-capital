@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { PageTitle, SearchForm } from "@/components/bits";
+import { LibraryNav } from "@/components/section-nav";
 import { requireUser } from "@/lib/guard";
 import { listFollows, listThinkers } from "@/lib/store";
 
@@ -12,7 +13,8 @@ export default async function ThinkersPage({ searchParams }: { searchParams: Pro
   const follows = new Set(await listFollows(user.id));
   return (
     <div className="page page-wide">
-      <PageTitle kicker="Read critically" title="Thinkers">
+      <LibraryNav />
+      <PageTitle kicker="Library" title="Thinkers">
         Profiles include failures and criticism. Nobody here is treated as infallible.
       </PageTitle>
       <SearchForm placeholder="Search by name, region, or idea" value={q} />

@@ -17,7 +17,7 @@ export default async function MentorPage({ searchParams }: { searchParams: Promi
   const status = integrationStatus();
   return (
     <div className="page">
-      <PageTitle kicker="A demanding conversation" title="AI Mentor">
+      <PageTitle kicker="A conversation" title="Mentor">
         It will not agree with you by default. Context is kept only when you allow it.
       </PageTitle>
       <MentorStudio

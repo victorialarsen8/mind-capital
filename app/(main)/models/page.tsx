@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { PageTitle, SearchForm } from "@/components/bits";
+import { LibraryNav } from "@/components/section-nav";
 import { requireUser } from "@/lib/guard";
 import { listModels } from "@/lib/store";
 
@@ -11,7 +12,8 @@ export default async function ModelsPage({ searchParams }: { searchParams: Promi
   const models = await listModels(q);
   return (
     <div className="page page-wide">
-      <PageTitle kicker="Tools, not slogans" title="Mental Models">
+      <LibraryNav />
+      <PageTitle kicker="Library" title="Mental models">
         Each model includes where it helps, where it misleads, and an exercise you can actually write.
       </PageTitle>
       <SearchForm placeholder="Search models" value={q} />

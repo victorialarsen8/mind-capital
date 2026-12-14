@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { PageTitle, SearchForm } from "@/components/bits";
+import { LibraryNav } from "@/components/section-nav";
 import { requireUser } from "@/lib/guard";
 import { listThoughts } from "@/lib/store";
 import { THEMES, themeById } from "@/lib/themes";
@@ -12,7 +13,8 @@ export default async function ExplorePage({ searchParams }: { searchParams: Prom
   const thoughts = await listThoughts({ q: params.q, theme: params.theme });
   return (
     <div className="page page-wide">
-      <PageTitle kicker="Eight themes" title="Explore">
+      <LibraryNav />
+      <PageTitle kicker="Library" title="Themes">
         The rotation moves across strategy, wealth, power, curiosity, behaviour, philosophy, judgment, and the wider world. Interests shape the mix. They do not cage it.
       </PageTitle>
       <SearchForm placeholder="Search thoughts, names, ideas" value={params.q} />

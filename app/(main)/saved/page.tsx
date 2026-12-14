@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { createCollectionAction, moveBookmarkAction } from "@/app/actions";
 import { PageTitle } from "@/components/bits";
+import { MemberNav } from "@/components/section-nav";
 import { requireUser } from "@/lib/guard";
 import { getBook, getContrast, getModel, getThinker, getThought, listBookmarks, listCollections } from "@/lib/store";
 
@@ -30,7 +31,8 @@ export default async function SavedPage() {
   }
   return (
     <div className="page">
-      <PageTitle kicker="Collections" title="Saved Insights" />
+      <MemberNav />
+      <PageTitle kicker="Membership" title="Saved" />
       <form action={createCollectionAction} className="row">
         <label style={{ flex: 1 }}>New collection<input name="name" type="text" /></label>
         <button className="btn" type="submit">Create</button>

@@ -11,7 +11,7 @@ export default async function JournalIndex({ searchParams }: { searchParams: Pro
   const entries = q ? await searchJournal(user.id, q) : await listJournal(user.id);
   return (
     <div className="page">
-      <PageTitle kicker="Private" title="My Journal">
+      <PageTitle kicker="Private" title="Journal">
         Entries stay on your account. They leave only if you export them.
       </PageTitle>
       <div className="row">

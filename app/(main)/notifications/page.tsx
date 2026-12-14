@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { readNotificationAction } from "@/app/actions";
+import { MemberNav } from "@/components/section-nav";
 import { requireUser } from "@/lib/guard";
 import { listNotifications } from "@/lib/store";
 
@@ -10,8 +11,9 @@ export default async function NotificationsPage() {
   const items = await listNotifications(user.id);
   return (
     <div className="page">
-      <p className="kicker">Quiet by default</p>
-      <h1 className="serif" style={{ fontSize: "2.8rem", marginTop: 0 }}>Notifications</h1>
+      <MemberNav />
+      <p className="kicker">Membership</p>
+      <h1 className="serif page-title">Notices</h1>
       <form action={readNotificationAction}><input type="hidden" name="id" value="all" /><button className="btn" type="submit">Mark all read</button></form>
       <div className="stack" style={{ marginTop: "1rem" }}>
         {items.map((item) => (

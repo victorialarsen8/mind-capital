@@ -24,16 +24,15 @@ export function Sources({ sources }: { sources: { label: string; detail: string;
   );
 }
 
-export function Verification({ quoteType, certainty, status }: { quoteType: string; certainty: string; status: string }) {
+export function Verification({ quoteType, certainty, status, source }: { quoteType: string; certainty: string; status: string; source?: string }) {
   const banner = verificationLabel(status);
   return (
-    <div className="stack">
-      <div className="row">
-        <span className="badge">{quoteLabel(quoteType)}</span>
-        <span className="badge">{certaintyLabel(certainty)}</span>
-      </div>
-      {banner ? <div className="notice"><strong>Needs verification. </strong>{banner}</div> : null}
-    </div>
+    <details className="source-note">
+      <summary>Source</summary>
+      <p>{quoteLabel(quoteType)}. {certaintyLabel(certainty)}.</p>
+      {source ? <p>{source}</p> : null}
+      {banner ? <p>{banner}</p> : null}
+    </details>
   );
 }
 
@@ -51,9 +50,9 @@ export function SearchForm({ placeholder, value }: { placeholder: string; value?
 
 export function PageTitle({ kicker, title, children }: { kicker: string; title: string; children?: ReactNode }) {
   return (
-    <header className="stack" style={{ marginBottom: "1.4rem" }}>
+    <header className="stack page-head">
       <p className="kicker">{kicker}</p>
-      <h1 className="serif" style={{ fontSize: "clamp(2.2rem, 5vw, 3.4rem)", lineHeight: 0.98, margin: 0, fontWeight: 560 }}>{title}</h1>
+      <h1 className="serif page-title">{title}</h1>
       {children ? <div className="muted">{children}</div> : null}
     </header>
   );

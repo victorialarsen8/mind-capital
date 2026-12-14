@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { createListAction } from "@/app/actions";
 import { PageTitle, SearchForm } from "@/components/bits";
+import { LibraryNav } from "@/components/section-nav";
 import { requireUser } from "@/lib/guard";
 import { listBooks, listReadingLists, listReadingProgress } from "@/lib/store";
 
@@ -14,7 +15,8 @@ export default async function LibraryPage({ searchParams }: { searchParams: Prom
   const lists = await listReadingLists(user.id);
   return (
     <div className="page page-wide">
-      <PageTitle kicker="Original summaries" title="Reading Library">
+      <LibraryNav />
+      <PageTitle kicker="Library" title="Books">
         Summaries are written for this library. They are not reproductions of the books.
       </PageTitle>
       <SearchForm placeholder="Search titles, authors, ideas" value={q} />

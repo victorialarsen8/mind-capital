@@ -9,6 +9,7 @@ export function ShareTools({
   source,
   perspective,
   question,
+  quiet = false,
 }: {
   dateLabel: string;
   text: string;
@@ -16,6 +17,7 @@ export function ShareTools({
   source: string;
   perspective: string;
   question: string;
+  quiet?: boolean;
 }) {
   const [note, setNote] = useState("");
   const plain = `Mind Capital\n${dateLabel}\n\n${text}\n\n— ${attribution}\n${source}\n\nPerspective\n${perspective}\n\nQuestion\n${question}\n\nThink deeper. Lead better. See differently.`;
@@ -92,6 +94,15 @@ export function ShareTools({
     setNote("Card downloaded.");
   }
 
+  if (quiet) {
+    return (
+      <div className="share-quiet">
+        <button type="button" onClick={() => void copyText()}>Copy text</button>
+        <button type="button" onClick={() => void card()}>Share card</button>
+        {note ? <span className="small muted">{note}</span> : null}
+      </div>
+    );
+  }
   return (
     <div className="row">
       <button className="btn" type="button" onClick={() => void copyText()}>Copy text</button>

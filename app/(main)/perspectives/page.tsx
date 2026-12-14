@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { PageTitle } from "@/components/bits";
+import { LibraryNav } from "@/components/section-nav";
 import { requireUser } from "@/lib/guard";
 import { listContrasts } from "@/lib/store";
 
@@ -10,7 +11,8 @@ export default async function PerspectivesPage() {
   const items = await listContrasts();
   return (
     <div className="page">
-      <PageTitle kicker="Hold both" title="Contrasting Perspectives">
+      <LibraryNav />
+      <PageTitle kicker="Library" title="Perspectives">
         Two serious positions, their merits and their limits. The conclusion is yours.
       </PageTitle>
       <div className="stack">

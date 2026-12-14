@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { generateReviewAction } from "@/app/actions";
 import { PageTitle } from "@/components/bits";
+import { MemberNav } from "@/components/section-nav";
 import { requireUser } from "@/lib/guard";
 import { getReview, listReviews } from "@/lib/store";
 import { isoWeekKey, monthKey, zonedClock } from "@/lib/time";
@@ -18,7 +19,8 @@ export default async function ReviewsPage({ searchParams }: { searchParams: Prom
   const content = review?.content as Record<string, unknown> | undefined;
   return (
     <div className="page">
-      <PageTitle kicker="A record, not a score" title="Weekly & Monthly Reviews">
+      <MemberNav />
+      <PageTitle kicker="Membership" title="Reviews">
         Journal text is included only when you have allowed it. Nothing here measures intelligence or personality.
       </PageTitle>
       <div className="row">
