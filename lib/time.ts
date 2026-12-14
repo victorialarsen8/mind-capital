@@ -132,7 +132,8 @@ export function isValidTime(value: string) {
   return /^([01]\d|2[0-3]):[0-5]\d$/.test(value);
 }
 
-export function timeReached(nowHHmm: string, targetHHmm: string, granularity: "minute" | "hour") {
+export function timeReached(nowHHmm: string, targetHHmm: string, granularity: "minute" | "hour" | "day") {
+  if (granularity === "day") return true;
   if (granularity === "hour") return nowHHmm.slice(0, 2) === targetHHmm.slice(0, 2);
   return nowHHmm === targetHHmm;
 }

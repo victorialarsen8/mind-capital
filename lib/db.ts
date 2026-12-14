@@ -5,10 +5,22 @@ import { SCHEMA } from "./schema";
 
 const globalForDb = globalThis as unknown as { __dpClient?: Client; __dpReady?: Promise<void> };
 
+function firstEnv(...names: string[]) {
+  for (const name of names) {
+    const value = process.env[name]?.trim();
+    if (value) return value;
+  }
+  return "";
+}
+
 export function databaseUrl() {
-  const configured = process.env.DATABASE_URL?.trim();
+  const configured = firstEnv("DATABASE_URL", "TURSO_DATABASE_URL");
   if (configured) return configured;
   return `file:${path.join(process.cwd(), "data", "app.db")}`;
+}
+
+export function databaseAuthToken() {
+  return firstEnv("DATABASE_AUTH_TOKEN", "TURSO_AUTH_TOKEN") || undefined;
 }
 
 export function getDb(): Client {
@@ -20,7 +32,7 @@ export function getDb(): Client {
     }
     globalForDb.__dpClient = createClient({
       url,
-      authToken: process.env.DATABASE_AUTH_TOKEN?.trim() || undefined,
+      authToken: databaseAuthToken(),
     });
   }
   return globalForDb.__dpClient;

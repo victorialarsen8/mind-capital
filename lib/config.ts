@@ -3,8 +3,8 @@ export function integrationStatus() {
   const push = Boolean(process.env.VAPID_PUBLIC_KEY?.trim() && process.env.VAPID_PRIVATE_KEY?.trim() && process.env.VAPID_SUBJECT?.trim());
   const llm = Boolean(process.env.LLM_API_KEY?.trim() && process.env.LLM_BASE_URL?.trim() && process.env.LLM_MODEL?.trim());
   return {
-    database: process.env.DATABASE_URL?.trim() ? "Remote libSQL database" : "Local SQLite file at data/app.db",
-    databaseRemote: Boolean(process.env.DATABASE_URL?.trim()),
+    database: process.env.DATABASE_URL?.trim() || process.env.TURSO_DATABASE_URL?.trim() ? "Remote libSQL database" : "Local SQLite file at data/app.db",
+    databaseRemote: Boolean(process.env.DATABASE_URL?.trim() || process.env.TURSO_DATABASE_URL?.trim()),
     llm,
     llmProvider: process.env.LLM_PROVIDER?.trim() || "compatible",
     llmModel: process.env.LLM_MODEL?.trim() || "",

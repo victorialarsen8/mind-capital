@@ -32,6 +32,7 @@ export default async function ProfilePage() {
       <section className="setup">
         <h2>Setup</h2>
         <p className="small muted">{user.email}. Delivery {user.deliveryTime}, {user.timezone}. These connections are optional. A home-screen widget for the daily thought is in the phone app, under Appearance.</p>
+        <p className="small muted">On Vercel Hobby the reminder goes out once a day, at 04:00 UTC (08:00 in Asia/Dubai). A different delivery time is kept, and that day’s thought still goes out in the same run. An exact clock time needs Vercel Pro, or another scheduler calling the daily dispatch.</p>
         {user.role === "admin" ? <p><a className="text-link" href="/admin">Editor desk</a></p> : null}
         {notices.map((notice) => <p key={notice} className="notice">{notice}</p>)}
         <PushPanel configured={status.push} />

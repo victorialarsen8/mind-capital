@@ -41,7 +41,7 @@ See `.env.example`. Nothing paid is required to use the journal, library, archiv
 
 | Need | Variables | If unset |
 | --- | --- | --- |
-| Remote database (Vercel or any serverless host) | `DATABASE_URL`, `DATABASE_AUTH_TOKEN` | Local SQLite file, which does not persist on serverless disks |
+| Remote database (Vercel or any serverless host) | `DATABASE_URL` and `DATABASE_AUTH_TOKEN`, or the Turso integration names `TURSO_DATABASE_URL` and `TURSO_AUTH_TOKEN` | Local SQLite file, which does not persist on serverless disks |
 | AI mentor | `LLM_API_KEY`, `LLM_BASE_URL`, `LLM_MODEL` | Mentor shows needs configuration |
 | Email | `RESEND_API_KEY` and `EMAIL_FROM`, or `SMTP_HOST` and `SMTP_FROM` | Email toggle does not send |
 | Web push | `VAPID_PUBLIC_KEY`, `VAPID_PRIVATE_KEY`, `VAPID_SUBJECT` | Push toggle does not send |
@@ -50,7 +50,9 @@ See `.env.example`. Nothing paid is required to use the journal, library, archiv
 
 Generate VAPID keys with `npx web-push generate-vapid-keys`.
 
-Hourly cron is in `vercel.json` (`0 * * * *`). Vercel invokes it as `Authorization: Bearer $CRON_SECRET`. On a long-running server the in-process scheduler matches the delivery minute. On hourly cron, delivery is honored to the hour.
+Vercel Hobby cron is daily, `0 4 * * *` in `vercel.json` (04:00 UTC, which is 08:00 in Asia/Dubai). Vercel invokes it as `Authorization: Bearer $CRON_SECRET`. That one run sends every reminder due for each member’s local date, including a delivery time other than 08:00, and the weekly, Wednesday, and Friday notes when that local date is the right weekday. It does not wait for a custom minute. An exact clock time needs Vercel Pro (more than one cron a day) or another scheduler. On a long-running server the in-process scheduler still matches the delivery minute. Set `SCHEDULER_ENABLED=false` on Vercel so only the cron sends.
+
+The first boot applies the schema and, when the thoughts table is empty, loads `content/` into the database. Repeating that import updates the same rows. A serverless cold start may run it again; an empty library is the only case that writes the catalogue.
 
 ## Editorial rule
 

@@ -4,6 +4,7 @@ import { dispatchNotifications } from "./dispatch";
 import { ensureReady } from "./db";
 
 let schedulerStarted = false;
+let libraryReady: Promise<void> | null = null;
 
 export async function importLibrary() {
   const library = loadLibrary();
@@ -16,16 +17,27 @@ export async function importLibrary() {
   return contentCounts();
 }
 
+export function ensureLibrary() {
+  if (!libraryReady) {
+    libraryReady = (async () => {
+      await ensureReady();
+      const counts = await contentCounts();
+      if (counts.thoughts > 0) return;
+      await importLibrary();
+    })().catch((error) => {
+      libraryReady = null;
+      throw error;
+    });
+  }
+  return libraryReady;
+}
+
 export async function boot() {
   if (process.env.NEXT_PHASE === "phase-production-build") return;
-  await ensureReady();
-  const counts = await contentCounts();
-  if (counts.thoughts === 0) {
-    try {
-      await importLibrary();
-    } catch (error) {
-      console.error("Content library did not import.", error);
-    }
+  try {
+    await ensureLibrary();
+  } catch (error) {
+    console.error("Content library did not import.", error);
   }
   if (schedulerStarted || process.env.SCHEDULER_ENABLED === "false") return;
   schedulerStarted = true;

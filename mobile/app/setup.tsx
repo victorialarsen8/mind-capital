@@ -16,7 +16,7 @@ export default function Setup() {
       <Text>Email: {status?.email ? "configured" : "needs configuration"}</Text>
       <Text>Web push: {status?.push ? "configured" : "needs configuration"}</Text>
       <Text>Mentor: {status?.llm ? "configured" : "needs LLM_API_KEY, LLM_BASE_URL, and LLM_MODEL"}</Text>
-      <Text style={styles.quiet}>Phone reminders use the delivery time in Settings. The server sends the same reminder through Expo when EXPO_ACCESS_TOKEN is set and the daily scheduler is running. A home-screen widget is added from the phone, not from this screen.</Text>
+      <Text style={styles.quiet}>Phone reminders use the delivery time in Settings. The server sends the same reminder through Expo when the daily dispatch runs. On Vercel Hobby that run is once a day at 04:00 UTC (08:00 in Asia/Dubai): a custom time is kept, and that day’s thought still goes out then. An exact clock time needs Vercel Pro, or another scheduler. A home-screen widget is added from the phone, not from this screen.</Text>
     </ScrollView>
   );
 }

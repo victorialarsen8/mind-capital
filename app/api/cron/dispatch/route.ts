@@ -19,6 +19,8 @@ async function dispatch(request: Request) {
   if (request.headers.get("authorization") !== `Bearer ${secret}`) {
     return NextResponse.json({ error: "Unauthorized cron request." }, { status: 401 });
   }
-  const result = await dispatchNotifications("hour");
+  const { boot } = await import("@/lib/boot");
+  await boot();
+  const result = await dispatchNotifications("day");
   return NextResponse.json(result);
 }

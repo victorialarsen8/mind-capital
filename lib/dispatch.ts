@@ -47,7 +47,7 @@ async function deliver(input: {
   return { push, expo, mail };
 }
 
-export async function dispatchNotifications(granularity: "minute" | "hour", now = new Date()) {
+export async function dispatchNotifications(granularity: "minute" | "hour" | "day", now = new Date()) {
   const users = await listUsersForDispatch();
   let created = 0;
   for (const user of users) {
