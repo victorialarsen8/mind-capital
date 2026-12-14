@@ -4,9 +4,9 @@ import { headers } from "next/headers";
 import { redirect } from "next/navigation";
 import { z } from "zod";
 import type { ActionState } from "@/lib/action-state";
+import { loadAppearance } from "@/lib/appearance";
 import { adminEmailList } from "@/lib/config";
 import { thoughtSchema } from "@/lib/content-schema";
-import { run } from "@/lib/db";
 import { importLibrary } from "@/lib/boot";
 import { hashPassword, verifyPassword } from "@/lib/password";
 import { profileSchema } from "@/lib/profile";
@@ -35,6 +35,7 @@ import {
   saveConclusion,
   saveJournal,
   saveModelResponse,
+  setPasswordHash,
   setReadingStatus,
   toggleBookmark,
   updateUser,
@@ -74,6 +75,8 @@ function profileFromForm(formData: FormData) {
     dailyReadingMinutes: Number(formData.get("dailyReadingMinutes") || 20),
     reflectionTime: formData.get("reflectionTime") || "20:00",
     allowJournalInReviews: formData.get("allowJournalInReviews") === "on",
+    cardTheme: String(formData.get("cardTheme") || "private-invitation"),
+    deliveryChoice: String(formData.get("deliveryChoice") || "notification"),
     notifications: {
       thoughtOfDay: formData.get("thoughtOfDay") === "on",
       reflection: formData.get("reflection") === "on",
@@ -139,6 +142,7 @@ export async function onboardingAction(_prev: ActionState, formData: FormData): 
   if (!isValidTime(deliveryTime)) return { error: "Choose a delivery time." };
   const profile = profileFromForm(formData);
   if (!profile.success) return { error: profile.error.issues[0]?.message ?? "Check the onboarding answers." };
+  if (!loadAppearance().some((theme) => theme.id === profile.data.cardTheme)) return { error: "That appearance is not in the library." };
   await updateUser(user.id, { timezone, deliveryTime, profile: profile.data, onboardingComplete: true });
   redirect("/today");
 }
@@ -155,8 +159,17 @@ export async function updateProfileAction(_prev: ActionState, formData: FormData
   if (!isValidTime(deliveryTime)) return { error: "Choose a delivery time." };
   const profile = profileFromForm(formData);
   if (!profile.success) return { error: profile.error.issues[0]?.message ?? "Those preferences could not be saved." };
+  if (!loadAppearance().some((theme) => theme.id === profile.data.cardTheme)) return { error: "That appearance is not in the library." };
   await updateUser(user.id, { name, timezone, deliveryTime, profile: profile.data });
   return { ok: "Preferences saved." };
+}
+
+export async function setAppearanceAction(formData: FormData) {
+  const user = await actor();
+  const cardTheme = String(formData.get("cardTheme") || user.profile.cardTheme);
+  if (!loadAppearance().some((theme) => theme.id === cardTheme)) return;
+  await updateUser(user.id, { profile: { ...user.profile, cardTheme } });
+  redirect("/today");
 }
 
 export async function setThemeAction(formData: FormData) {
@@ -386,6 +399,6 @@ export async function changePasswordAction(_prev: ActionState, formData: FormDat
   if (!full || !(await verifyPassword(String(formData.get("current") || ""), full.passwordHash))) {
     return { error: "The current password does not match." };
   }
-  await run("UPDATE users SET password_hash = ?, updated_at = ? WHERE id = ?", [await hashPassword(next), new Date().toISOString(), user.id]);
+  await setPasswordHash(user.id, await hashPassword(next));
   return { ok: "Password updated." };
 }

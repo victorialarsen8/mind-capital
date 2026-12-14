@@ -35,6 +35,8 @@ export const profileSchema = z.object({
     .default(notificationDefaults),
   reflectionTime: z.string().regex(/^([01]\d|2[0-3]):[0-5]\d$/).default("20:00"),
   allowJournalInReviews: z.boolean().default(false),
+  cardTheme: z.string().trim().min(1).max(80).default("private-invitation"),
+  deliveryChoice: z.enum(["notification", "widget", "both", "none"]).default("notification"),
 });
 
 export type Profile = z.infer<typeof profileSchema>;

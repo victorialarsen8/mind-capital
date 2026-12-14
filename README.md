@@ -45,6 +45,7 @@ See `.env.example`. Nothing paid is required to use the journal, library, archiv
 | AI mentor | `LLM_API_KEY`, `LLM_BASE_URL`, `LLM_MODEL` | Mentor shows needs configuration |
 | Email | `RESEND_API_KEY` and `EMAIL_FROM`, or `SMTP_HOST` and `SMTP_FROM` | Email toggle does not send |
 | Web push | `VAPID_PUBLIC_KEY`, `VAPID_PRIVATE_KEY`, `VAPID_SUBJECT` | Push toggle does not send |
+| Phone push | `EXPO_ACCESS_TOKEN` optional | Expo still accepts the daily push; the token raises the rate limit |
 | External cron | `CRON_SECRET` | `/api/cron/dispatch` refuses the call |
 
 Generate VAPID keys with `npx web-push generate-vapid-keys`.
@@ -58,3 +59,23 @@ Direct quotations carry a source and a certainty flag. Uncertain lines are not s
 ## Owner
 
 Victoria Larsen. Default time zone: Asia/Dubai. Default delivery: 08:00.
+
+## Appearance
+
+Card faces live in `content/appearance.json` and are read when a page or `/api/v1/appearance` is requested. A new colour theme is a new object in that file. Artwork, when a theme has any, is an SVG in `public/appearance/`. Those drawings were made for Mind Capital. See `content/APPEARANCE.md`. The choice is stored on the member profile (`cardTheme`) and is shared by the website and the phone.
+
+## Phone app
+
+`mobile/` is an Expo app (React Native, Expo Router) for iOS and Android. It signs in with a bearer token from `POST /api/v1/auth/login` and keeps it in the device secure store. The website remains the library, the account, and the API.
+
+```bash
+cd mobile
+echo 'EXPO_PUBLIC_API_URL=http://localhost:3000' > .env
+npx expo start
+```
+
+A phone on the same network needs the computer's LAN address, not localhost. After the site is hosted, set `EXPO_PUBLIC_API_URL` to that URL.
+
+Store builds use EAS (`mobile/eas.json`): development, preview (internal APK), production. The bundle id is `com.mindcapital.app` and can be changed in `mobile/app.json` before the first store listing. Set `ios.appleTeamId` to the Apple team id before an iOS build.
+
+The iOS widget is a WidgetKit target in `mobile/targets/widget` (small, medium, and a lock-screen line). The Android home-screen widget is registered with `react-native-android-widget`. Both read the thought the app last saved, in the member's appearance, and open the card. They are installed from the home screen. A real widget needs a dev build or EAS build, not Expo Go.

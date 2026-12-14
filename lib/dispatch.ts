@@ -1,5 +1,6 @@
 import { integrationStatus } from "./config";
 import { sendMail } from "./email";
+import { sendExpoPush } from "./expo-push";
 import { sendPush } from "./push";
 import { ensureAssignment } from "./daily";
 import { getThought, insertNotification, listJournal, listUsersForDispatch } from "./store";
@@ -35,6 +36,7 @@ async function deliver(input: {
   });
   if (!created) return;
   const push = input.pushOn ? await sendPush(input.userId, { title, body: input.body, href: input.href }) : { status: "skipped" as const, detail: "Push is turned off." };
+  const expo = input.pushOn ? await sendExpoPush(input.userId, { title, body: input.body, href: input.href }) : { status: "skipped" as const, detail: "Push is turned off." };
   const mail = input.emailOn
     ? await sendMail({
         to: input.email,
@@ -42,7 +44,7 @@ async function deliver(input: {
         text: `${input.body}\n\n${integrationStatus().appUrl}${input.href}\n\nMind Capital\nThink deeper. Lead better. See differently.`,
       })
     : { status: "skipped" as const, detail: "Email is turned off." };
-  return { push, mail };
+  return { push, expo, mail };
 }
 
 export async function dispatchNotifications(granularity: "minute" | "hour", now = new Date()) {

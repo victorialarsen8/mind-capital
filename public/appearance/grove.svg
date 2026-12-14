@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200" preserveAspectRatio="xMidYMid slice">
+  <rect width="800" height="1200" fill="#e4eee6"/>
+  <ellipse cx="120" cy="160" rx="220" ry="120" fill="#b7cbb4" opacity="0.45"/>
+  <ellipse cx="640" cy="220" rx="260" ry="140" fill="#9bb59a" opacity="0.28"/>
+  <ellipse cx="400" cy="80" rx="300" ry="90" fill="#c9d7c4" opacity="0.5"/>
+  <ellipse cx="80" cy="1040" rx="200" ry="100" fill="#a9c2a4" opacity="0.25"/>
+  <ellipse cx="700" cy="980" rx="240" ry="110" fill="#8eae8c" opacity="0.2"/>
+</svg>

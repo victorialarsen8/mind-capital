@@ -32,6 +32,7 @@ export function LibraryNav() {
 
 const MEMBER = [
   { href: "/profile", label: "Card" },
+  { href: "/profile/appearance", label: "Appearance" },
   { href: "/saved", label: "Saved" },
   { href: "/reviews", label: "Reviews" },
   { href: "/notifications", label: "Notices" },

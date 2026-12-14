@@ -1,11 +1,35 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useRef, useState, type ReactNode } from "react";
+import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from "react";
 import { QuietMenu } from "@/components/quiet-menu";
 import { Sources, Verification } from "@/components/bits";
 import { FlipCard } from "@/components/flip-card";
 import { Crest } from "@/components/shell";
+
+type Tokens = {
+  page: string;
+  pageEnd: string;
+  ink: string;
+  muted: string;
+  cardFront: string;
+  cardFrontInk: string;
+  cardFrontMuted: string;
+  cardBack: string;
+  cardBackInk: string;
+  cardBackMuted: string;
+  accent: string;
+  line: string;
+};
+
+export type CardLook = {
+  id: string;
+  name: string;
+  ornament: "gold-rule" | "greek-key" | "brass-rule" | "hairline" | "none";
+  artwork: string | null;
+  light: Tokens;
+  dark: Tokens;
+};
 
 type Deeper = {
   origin: string;
@@ -21,7 +45,38 @@ type Deeper = {
   sources: { label: string; detail: string; url?: string }[];
 };
 
+function useScheme() {
+  const [dark, setDark] = useState(false);
+  useEffect(() => {
+    const root = document.documentElement;
+    const read = () => setDark(root.classList.contains("dark"));
+    read();
+    const observer = new MutationObserver(read);
+    observer.observe(root, { attributes: true, attributeFilter: ["class"] });
+    return () => observer.disconnect();
+  }, []);
+  return dark ? "dark" : "light";
+}
+
+export function lookStyle(tokens: Tokens): CSSProperties {
+  return {
+    ["--card-page" as string]: tokens.page,
+    ["--card-page-end" as string]: tokens.pageEnd,
+    ["--card-ink" as string]: tokens.ink,
+    ["--card-muted" as string]: tokens.muted,
+    ["--card-front" as string]: tokens.cardFront,
+    ["--card-front-ink" as string]: tokens.cardFrontInk,
+    ["--card-front-muted" as string]: tokens.cardFrontMuted,
+    ["--card-back" as string]: tokens.cardBack,
+    ["--card-back-ink" as string]: tokens.cardBackInk,
+    ["--card-back-muted" as string]: tokens.cardBackMuted,
+    ["--card-accent" as string]: tokens.accent,
+    ["--card-line" as string]: tokens.line,
+  };
+}
+
 export function TodayCard({
+  look,
   edition,
   date,
   dateLabel,
@@ -41,6 +96,7 @@ export function TodayCard({
   deeper,
   share,
 }: {
+  look: CardLook;
   edition: string;
   date: string;
   dateLabel: string;
@@ -58,11 +114,14 @@ export function TodayCard({
   saved: boolean;
   thoughtId: string;
   deeper: Deeper;
-  share: { dateLabel: string; edition: string; theme: string; text: string; attribution: string; source: string; perspective: string; question: string };
+  share: { dateLabel: string; edition: string; theme: string; text: string; attribution: string; source: string; perspective: string; question: string; front: string; ink: string; muted: string; accent: string };
 }) {
   const [open, setOpen] = useState(false);
   const [leaving, setLeaving] = useState(false);
   const titleRef = useRef<HTMLHeadingElement>(null);
+  const scheme = useScheme();
+  const tokens = look[scheme];
+  const style = lookStyle(tokens);
 
   useEffect(() => {
     if (!open) return;
@@ -85,40 +144,44 @@ export function TodayCard({
 
   if (open) {
     return (
-      <article className="reading-view">
-        <p className="reading-return">
-          <button type="button" className="text-link" onClick={closeReading}>Return to the card</button>
-        </p>
-        <header className="card-top">
-          <Crest size={26} />
-          <time dateTime={date}>{dateLabel}</time>
-          <span>{edition}</span>
-        </header>
-        <h1 className="epigraph" tabIndex={-1} ref={titleRef}>{text}</h1>
-        <p className="attribution">{attribution}</p>
-        <Verification quoteType={quoteType} certainty={certainty} status={verificationStatus} source={sourceDetail} />
-        <p className="theme-line">{themeLine}</p>
-        {deeperSections(deeper, thinkerSlug)}
-      </article>
+      <div className="themed-ground" style={style}>
+        {look.artwork ? <img className="atmosphere" src={look.artwork} alt="" /> : null}
+        <article className="reading-view">
+          <p className="reading-return">
+            <button type="button" className="text-link" onClick={closeReading}>Return to the card</button>
+          </p>
+          <header className="card-top">
+            <Crest size={26} />
+            <time dateTime={date}>{dateLabel}</time>
+            <span>{edition}</span>
+          </header>
+          <h1 className="epigraph" tabIndex={-1} ref={titleRef}>{text}</h1>
+          <p className="attribution">{attribution}</p>
+          {deeperSections(deeper, thinkerSlug)}
+        </article>
+      </div>
     );
   }
 
   return (
-    <div className={`stage${leaving ? " is-leaving" : ""}`}>
+    <div className={`stage themed${leaving ? " is-leaving" : ""}`} style={style}>
+      {look.artwork ? <img className="atmosphere" src={look.artwork} alt="" /> : null}
       <FlipCard
+        className={`invite ornament-${look.ornament}`}
         label={`Thought of the Day, ${edition}`}
         front={
           <>
+            {look.ornament === "greek-key" ? <div className="meander" /> : null}
             <header className="card-top">
               <Crest size={26} />
               <time dateTime={date}>{dateLabel}</time>
               <span>{edition}</span>
             </header>
             <h1 className="pull">{text}</h1>
-            <p className="attribution">{attribution}</p>
-            <Verification quoteType={quoteType} certainty={certainty} status={verificationStatus} source={sourceDetail} />
-            {angleLabel ? <p className="small muted">Another side of a thought you have met: {angleLabel}.</p> : null}
-            <p className="theme-line">{themeLine}</p>
+            <CardMark ornament={look.ornament} />
+            <p className="author-caps">{attribution}</p>
+            {look.ornament === "greek-key" ? <img className="laurel" src="/appearance/laurel.svg" alt="" /> : null}
+            {look.ornament === "greek-key" ? <div className="meander" /> : null}
           </>
         }
         back={
@@ -131,6 +194,9 @@ export function TodayCard({
             <p className="perspective">{perspective}</p>
             <p className="question-label">Question of the day</p>
             <p className="question">{question}</p>
+            <Verification quoteType={quoteType} certainty={certainty} status={verificationStatus} source={sourceDetail} />
+            {angleLabel ? <p className="small">Another side of a thought you have met: {angleLabel}.</p> : null}
+            <p className="theme-line">{themeLine}</p>
             <div className="card-actions">
               <button type="button" className="text-link" onClick={openReading}>Go deeper</button>
               <QuietMenu
@@ -148,6 +214,11 @@ export function TodayCard({
       />
     </div>
   );
+}
+
+export function CardMark({ ornament }: { ornament: CardLook["ornament"] }) {
+  if (ornament === "none" || ornament === "greek-key") return null;
+  return <span className={`invite-mark ${ornament === "hairline" ? "is-plain" : ""}`} aria-hidden />;
 }
 
 function deeperSections(deeper: Deeper, thinkerSlug: string | null) {

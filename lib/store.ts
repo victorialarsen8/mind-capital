@@ -104,6 +104,27 @@ export async function updateUser(id: string, patch: Partial<{
   return user;
 }
 
+export async function setPasswordHash(id: string, passwordHash: string) {
+  await run("UPDATE users SET password_hash = ?, updated_at = ? WHERE id = ?", [passwordHash, new Date().toISOString(), id]);
+}
+
+export async function saveExpoPushToken(userId: string, token: string, platform: string) {
+  await run(
+    `INSERT INTO expo_push_tokens (id, user_id, token, platform, created_at) VALUES (?, ?, ?, ?, ?)
+     ON CONFLICT(token) DO UPDATE SET user_id = excluded.user_id, platform = excluded.platform`,
+    [randomUUID(), userId, token, platform, new Date().toISOString()],
+  );
+}
+
+export async function listExpoPushTokens(userId: string) {
+  const rows = await many<Row>("SELECT token, platform FROM expo_push_tokens WHERE user_id = ?", [userId]);
+  return rows.map((row) => ({ token: s(row, "token"), platform: s(row, "platform") }));
+}
+
+export async function deleteExpoPushToken(userId: string, token: string) {
+  await run("DELETE FROM expo_push_tokens WHERE user_id = ? AND token = ?", [userId, token]);
+}
+
 export async function deleteUser(id: string) {
   await run("DELETE FROM journal_fts WHERE user_id = ?", [id]);
   await run("DELETE FROM users WHERE id = ?", [id]);

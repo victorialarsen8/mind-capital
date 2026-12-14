@@ -11,6 +11,10 @@ export function ShareTools({
   source,
   perspective,
   question,
+  front = "#3e1520",
+  ink = "#f6f0e6",
+  muted = "#e4d2b0",
+  accent = "#c4a574",
   quiet = false,
 }: {
   dateLabel: string;
@@ -21,10 +25,14 @@ export function ShareTools({
   source: string;
   perspective: string;
   question: string;
+  front?: string;
+  ink?: string;
+  muted?: string;
+  accent?: string;
   quiet?: boolean;
 }) {
   const [note, setNote] = useState("");
-  const plain = `Mind Capital\n${dateLabel}\n\n${text}\n\n— ${attribution}\n${source}\n\nPerspective\n${perspective}\n\nQuestion\n${question}\n\nThink deeper. Lead better. See differently.`;
+  const plain = `Mind Capital\n${dateLabel}\n${theme}\n\n${text}\n\n— ${attribution}\n${source}\n\nPerspective\n${perspective}\n\nQuestion\n${question}\n\nThink deeper. Lead better. See differently.`;
 
   async function copyText() {
     await navigator.clipboard.writeText(plain);
@@ -37,39 +45,41 @@ export function ShareTools({
     canvas.height = 1440;
     const ctx = canvas.getContext("2d");
     if (!ctx) return;
-    ctx.fillStyle = "#f7f3ec";
+    ctx.fillStyle = "#f3eee6";
     ctx.fillRect(0, 0, 1080, 1440);
-    ctx.fillStyle = "#fbf8f2";
+    ctx.fillStyle = front;
     ctx.fillRect(70, 70, 940, 1300);
-    ctx.strokeStyle = "rgba(42, 36, 32, 0.18)";
+    ctx.strokeStyle = accent;
     ctx.lineWidth = 2;
-    ctx.strokeRect(70, 70, 940, 1300);
+    ctx.strokeRect(86, 86, 908, 1268);
     ctx.beginPath();
-    ctx.arc(150, 168, 28, 0, Math.PI * 2);
+    ctx.arc(168, 168, 26, 0, Math.PI * 2);
     ctx.stroke();
-    ctx.fillStyle = "#6e2433";
-    ctx.font = "500 18px Georgia, serif";
-    ctx.fillText("MC", 132, 174);
-    ctx.fillStyle = "#7a6e64";
-    ctx.font = "400 26px Inter, sans-serif";
-    ctx.fillText(dateLabel, 200, 176);
+    ctx.fillStyle = muted;
+    ctx.font = "500 16px Georgia, serif";
+    ctx.fillText("MC", 152, 174);
+    ctx.font = "400 22px Inter, sans-serif";
+    ctx.fillText(dateLabel, 214, 174);
     ctx.textAlign = "right";
-    ctx.fillText(edition, 950, 176);
+    ctx.fillText(edition, 960, 174);
     ctx.textAlign = "left";
-    ctx.fillStyle = "#2a2420";
+    ctx.fillStyle = ink;
     await document.fonts.load('500 64px "Cormorant Garamond"');
     ctx.font = '500 58px "Cormorant Garamond", Georgia, serif';
-    const lines = wrap(ctx, text, 820);
-    let y = 300;
-    for (const row of lines.slice(0, 12)) {
-      ctx.fillText(row, 130, y);
+    const lines = wrap(ctx, text, 800);
+    let y = 320;
+    for (const row of lines.slice(0, 11)) {
+      ctx.fillText(row, 140, y);
       y += 72;
     }
-    ctx.fillStyle = "#7a6e64";
-    ctx.font = 'italic 32px "Cormorant Garamond", Georgia, serif';
-    ctx.fillText(attribution, 130, y + 36);
-    ctx.font = "400 24px Inter, sans-serif";
-    ctx.fillText(theme, 130, 1288);
+    ctx.strokeStyle = accent;
+    ctx.beginPath();
+    ctx.moveTo(140, y + 10);
+    ctx.lineTo(212, y + 10);
+    ctx.stroke();
+    ctx.fillStyle = muted;
+    ctx.font = "500 22px Inter, sans-serif";
+    ctx.fillText(attribution.toUpperCase(), 140, y + 52);
     const blob = await new Promise<Blob | null>((resolve) => canvas.toBlob(resolve, "image/png"));
     if (!blob) return;
     const file = new File([blob], "mind-capital.png", { type: "image/png" });

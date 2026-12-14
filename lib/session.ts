@@ -9,10 +9,24 @@ export function hashToken(token: string) {
   return createHash("sha256").update(token).digest("hex");
 }
 
-export async function openSession(userId: string) {
+export async function issueToken(userId: string, days = 60) {
   const token = randomBytes(32).toString("base64url");
-  const expires = new Date(Date.now() + 1000 * 60 * 60 * 24 * 30);
+  const expires = new Date(Date.now() + 1000 * 60 * 60 * 24 * days);
   await insertSession(userId, hashToken(token), expires.toISOString());
+  return { token, expiresAt: expires.toISOString() };
+}
+
+export async function userFromAuthorization(header: string | null) {
+  if (!header?.toLowerCase().startsWith("bearer ")) return null;
+  const token = header.slice(7).trim();
+  if (token.length < 20) return null;
+  return findUserBySession(hashToken(token));
+}
+
+export async function openSession(userId: string) {
+  const issued = await issueToken(userId, 30);
+  const token = issued.token;
+  const expires = new Date(issued.expiresAt);
   const jar = await cookies();
   jar.set(SESSION_COOKIE, token, {
     httpOnly: true,

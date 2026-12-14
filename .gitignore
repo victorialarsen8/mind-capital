@@ -2,6 +2,9 @@
 
 # dependencies
 /node_modules
+node_modules/
+.expo/
+mobile/dist/
 /.pnp
 .pnp.*
 .yarn/*

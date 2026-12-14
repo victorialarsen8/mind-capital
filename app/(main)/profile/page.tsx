@@ -31,7 +31,7 @@ export default async function ProfilePage() {
       <ProfileForms name={user.name} email={user.email} timezone={user.timezone} deliveryTime={user.deliveryTime} profile={user.profile} thinkers={thinkers} notices={[]} />
       <section className="setup">
         <h2>Setup</h2>
-        <p className="small muted">{user.email}. Delivery {user.deliveryTime}, {user.timezone}. These connections are optional.</p>
+        <p className="small muted">{user.email}. Delivery {user.deliveryTime}, {user.timezone}. These connections are optional. A home-screen widget for the daily thought is in the phone app, under Appearance.</p>
         {user.role === "admin" ? <p><a className="text-link" href="/admin">Editor desk</a></p> : null}
         {notices.map((notice) => <p key={notice} className="notice">{notice}</p>)}
         <PushPanel configured={status.push} />

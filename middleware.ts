@@ -12,7 +12,8 @@ export function middleware(request: NextRequest) {
     pathname === "/manifest.webmanifest" ||
     pathname === "/favicon.ico" ||
     pathname === "/icon" ||
-    pathname.startsWith("/icons/")
+    pathname.startsWith("/icons/") ||
+    pathname.startsWith("/appearance/")
   ) {
     return NextResponse.next();
   }

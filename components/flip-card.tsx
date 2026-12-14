@@ -11,11 +11,13 @@ export function FlipCard({
   front,
   back,
   compact = false,
+  className = "",
 }: {
   label: string;
   front: ReactNode;
   back: ReactNode;
   compact?: boolean;
+  className?: string;
 }) {
   const [flipped, setFlipped] = useState(false);
   const origin = useRef<{ x: number; y: number } | null>(null);
@@ -65,7 +67,7 @@ export function FlipCard({
   };
 
   return (
-    <div className={`flip-scene${compact ? " compact" : ""}${flipped ? " is-flipped" : ""}`}>
+    <div className={`flip-scene${compact ? " compact" : ""}${flipped ? " is-flipped" : ""} ${className}`.trim()}>
       <div className="flip-inner">
         <div
           className="flip-face"

@@ -1,0 +1,72 @@
+{
+  "expo": {
+    "name": "Mind Capital",
+    "slug": "mind-capital",
+    "scheme": "mindcapital",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#3e1520"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.mindcapital.app",
+      "entitlements": {
+        "com.apple.security.application-groups": ["group.com.mindcapital.app"]
+      },
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "Mind Capital records a private voice note for your journal. It stays on your account.",
+        "UIBackgroundModes": ["remote-notification"]
+      }
+    },
+    "android": {
+      "package": "com.mindcapital.app",
+      "permissions": ["RECORD_AUDIO", "POST_NOTIFICATIONS", "VIBRATE"],
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#3e1520"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      "expo-font",
+      "expo-sharing",
+      "expo-audio",
+      "expo-notifications",
+      "@bacons/apple-targets",
+      [
+        "react-native-android-widget",
+        {
+          "widgets": [
+            {
+              "name": "Thought",
+              "label": "Thought of the Day",
+              "description": "Today's thought, in your chosen appearance.",
+              "minWidth": "180dp",
+              "minHeight": "110dp",
+              "targetCellWidth": 4,
+              "targetCellHeight": 2,
+              "updatePeriodMillis": 1800000
+            }
+          ]
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": ""
+      }
+    },
+    "owner": ""
+  }
+}
