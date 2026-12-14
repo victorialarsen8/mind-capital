@@ -14,7 +14,26 @@ const REQUIRED = [
   "navy-gold",
   "terracotta",
   "slate",
+  "onyx",
+  "emerald",
+  "crimson",
+  "sapphire",
+  "aubergine",
+  "diamond",
 ];
+
+function contrast(a: string, b: string) {
+  const channel = (hex: string) => {
+    const value = Number.parseInt(hex, 16) / 255;
+    return value <= 0.04045 ? value / 12.92 : ((value + 0.055) / 1.055) ** 2.4;
+  };
+  const lum = (hex: string) => {
+    const raw = hex.replace("#", "");
+    return 0.2126 * channel(raw.slice(0, 2)) + 0.7152 * channel(raw.slice(2, 4)) + 0.0722 * channel(raw.slice(4, 6));
+  };
+  const [hi, lo] = [lum(a), lum(b)].sort((left, right) => right - left);
+  return (hi + 0.05) / (lo + 0.05);
+}
 
 test("appearance themes are data and the launch set is present", () => {
   const themes = loadAppearance();
@@ -28,6 +47,16 @@ test("appearance themes are data and the launch set is present", () => {
   assert.equal(themes.find((item) => item.id === "greek-classical")?.ornament, "greek-key");
   assert.equal(themes.find((item) => item.id === "grove")?.artwork, "/appearance/grove.svg");
   assert.equal(themes.find((item) => item.id === "ivory-minimal")?.ornament, "none");
+  assert.equal(themes.find((item) => item.id === "diamond")?.artwork, "/appearance/diamond.svg");
+  for (const id of ["onyx", "emerald", "crimson", "sapphire", "aubergine", "diamond"]) {
+    const theme = themes.find((item) => item.id === id);
+    assert.ok(theme);
+    for (const side of [theme.light, theme.dark]) {
+      assert.ok(contrast(side.cardFront, side.cardFrontInk) >= 4.5, `${id} quote`);
+      assert.ok(contrast(side.cardFront, side.cardFrontMuted) >= 4.5, `${id} small type`);
+      assert.ok(contrast(side.cardBack, side.cardBackInk) >= 4.5, `${id} back`);
+    }
+  }
 });
 
 test("a profile remembers the card and how the day arrives", () => {

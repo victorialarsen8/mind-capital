@@ -11,3 +11,4 @@ Licence: CC0 1.0. You may reuse these files without attribution.
 | `grove.svg` | Soft canopy shapes in forest green, kept pale so the quote stays first. |
 | `clouds.svg` | A few low-contrast cloud forms on a sky wash. |
 | `greek-key.svg` | A repeating meander used as the Greek card's border. |
+| `diamond.svg` | A few large pale facets on an icy wash, for the Diamond card. No sparkle. |

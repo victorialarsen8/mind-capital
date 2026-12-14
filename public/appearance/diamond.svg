@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="ice" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7f9fb"/>
+      <stop offset="1" stop-color="#e4ebf1"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1200" fill="url(#ice)"/>
+  <path d="M80 80 L420 260 L180 520 Z" fill="#ffffff" opacity="0.35"/>
+  <path d="M420 260 L760 140 L680 520 L420 260 Z" fill="#d5e0ea" opacity="0.28"/>
+  <path d="M180 520 L420 260 L520 640 L180 520 Z" fill="#ffffff" opacity="0.22"/>
+  <path d="M40 820 L300 700 L260 1080 Z" fill="#ffffff" opacity="0.3"/>
+  <path d="M520 640 L760 520 L740 980 L480 900 Z" fill="#e7eef4" opacity="0.45"/>
+  <path d="M80 80 L420 260 L760 140 M180 520 L520 640 M300 700 L480 900" fill="none" stroke="#b7c4d0" stroke-width="1" opacity="0.45"/>
+</svg>
