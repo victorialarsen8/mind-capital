@@ -70,13 +70,14 @@ Card faces live in `content/appearance.json` and are read when a page or `/api/v
 
 `mobile/` is an Expo app (React Native, Expo Router) for iOS and Android. It signs in with a bearer token from `POST /api/v1/auth/login` and keeps it in the device secure store. The website remains the library, the account, and the API.
 
+The committed default is the live site, `https://mind-capital-seven.vercel.app` (`mobile/.env`, `app.json` `extra.apiUrl`, and each EAS build profile).
+
 ```bash
 cd mobile
-echo 'EXPO_PUBLIC_API_URL=http://localhost:3000' > .env
-npx expo start
+npx expo start --tunnel
 ```
 
-A phone on the same network needs the computer's LAN address, not localhost. After the site is hosted, set `EXPO_PUBLIC_API_URL` to that URL.
+Scan the QR code with the iPhone camera and open it in Expo Go. A tunnel does not need the phone and the computer to share a Wi-Fi network. Widgets are not installed by Expo Go. They need an EAS build.
 
 Store builds use EAS (`mobile/eas.json`): development, preview (internal APK), production. The bundle id is `com.mindcapital.app` and can be changed in `mobile/app.json` before the first store listing. Set `ios.appleTeamId` to the Apple team id before an iOS build.
 

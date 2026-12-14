@@ -1,7 +1,8 @@
 import { useState } from "react";
-import { Pressable, ScrollView, StyleSheet, Text, TextInput } from "react-native";
+import { Linking, Pressable, ScrollView, StyleSheet, Text, TextInput } from "react-native";
+import { router } from "expo-router";
 import * as Notifications from "expo-notifications";
-import { api } from "../src/api";
+import { API_URL, api } from "../src/api";
 import { useSession } from "../src/session";
 
 const CHOICES = [
@@ -16,6 +17,8 @@ export default function Settings() {
   const [choice, setChoice] = useState(user?.profile.deliveryChoice || "notification");
   const [time, setTime] = useState(user?.deliveryTime || "08:00");
   const [note, setNote] = useState("");
+  const [confirmEmail, setConfirmEmail] = useState("");
+  const [deleteError, setDeleteError] = useState("");
 
   async function save() {
     if (!token) return;
@@ -31,6 +34,22 @@ export default function Settings() {
     setNote("Saved. The reminder uses this time. The widget is added from the home screen, not from here.");
   }
 
+  async function remove() {
+    if (!token || !user) return;
+    setDeleteError("");
+    if (confirmEmail.trim().toLowerCase() !== user.email.toLowerCase()) {
+      setDeleteError("Type your email exactly to delete the account and its data.");
+      return;
+    }
+    try {
+      await api("me/delete", { method: "POST", token, body: { confirm: confirmEmail.trim() } });
+      await signOut();
+      router.replace("/login");
+    } catch (reason) {
+      setDeleteError(reason instanceof Error ? reason.message : "The account could not be deleted.");
+    }
+  }
+
   return (
     <ScrollView style={styles.screen} contentContainerStyle={styles.content}>
       <Text style={styles.title}>Settings</Text>
@@ -43,6 +62,14 @@ export default function Settings() {
       <Pressable onPress={() => void save()}><Text style={styles.link}>Save</Text></Pressable>
       {note ? <Text>{note}</Text> : null}
       <Pressable onPress={() => void signOut()}><Text style={styles.quiet}>Sign out</Text></Pressable>
+      <Text style={styles.title}>Delete account</Text>
+      <Text style={styles.quiet}>This permanently removes the membership, the journal, voice notes, and saved work. It cannot be undone. Type your email, then delete.</Text>
+      <TextInput autoCapitalize="none" keyboardType="email-address" placeholder={user?.email || "Email"} value={confirmEmail} onChangeText={setConfirmEmail} style={styles.input} />
+      <Pressable onPress={() => void remove()}><Text style={styles.link}>Delete account and data</Text></Pressable>
+      {deleteError ? <Text style={styles.error}>{deleteError}</Text> : null}
+      <Pressable onPress={() => void Linking.openURL(`${API_URL}/privacy`)}><Text style={styles.quiet}>Privacy</Text></Pressable>
+      <Pressable onPress={() => void Linking.openURL(`${API_URL}/terms`)}><Text style={styles.quiet}>Terms</Text></Pressable>
+      <Pressable onPress={() => void Linking.openURL(`${API_URL}/support`)}><Text style={styles.quiet}>Support</Text></Pressable>
     </ScrollView>
   );
 }
@@ -56,4 +83,5 @@ const styles = StyleSheet.create({
   on: { color: "#6e2433", borderBottomWidth: 1, borderBottomColor: "#b8956c", alignSelf: "flex-start" },
   input: { borderBottomWidth: 1, borderBottomColor: "rgba(42,36,32,0.2)", paddingVertical: 8 },
   link: { color: "#6e2433" },
+  error: { color: "#6e2433" },
 });

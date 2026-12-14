@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
 
-const PUBLIC_PREFIXES = ["/login", "/register", "/icons", "/offline.html"];
+const PUBLIC_PREFIXES = ["/login", "/register", "/privacy", "/terms", "/support", "/icons", "/offline.html"];
 
 export function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl;

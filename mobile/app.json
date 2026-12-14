@@ -63,6 +63,7 @@
       ]
     ],
     "extra": {
+      "apiUrl": "https://mind-capital-seven.vercel.app",
       "eas": {
         "projectId": ""
       }

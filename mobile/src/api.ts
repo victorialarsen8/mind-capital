@@ -1,4 +1,14 @@
-export const API_URL = process.env.EXPO_PUBLIC_API_URL || "http://localhost:3000";
+import Constants from "expo-constants";
+
+function configuredUrl() {
+  const fromEnv = process.env.EXPO_PUBLIC_API_URL?.trim();
+  if (fromEnv) return fromEnv.replace(/\/$/, "");
+  const extra = Constants.expoConfig?.extra?.apiUrl;
+  if (typeof extra === "string" && extra.trim()) return extra.trim().replace(/\/$/, "");
+  return "https://mind-capital-seven.vercel.app";
+}
+
+export const API_URL = configuredUrl();
 
 export async function api<T = Record<string, unknown>>(path: string, options: { method?: string; token?: string | null; body?: unknown } = {}): Promise<T> {
   const headers: Record<string, string> = { Accept: "application/json" };

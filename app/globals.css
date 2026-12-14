@@ -528,6 +528,15 @@ details.deeper summary::-webkit-details-marker { display: none; }
   .flip-scene.is-flipped .flip-front { display: none; }
 }
 
+.legal-footer { display: flex; gap: 1.1rem; justify-content: center; padding: 0.6rem 1rem 5.5rem; color: var(--muted); font-size: 0.82rem; }
+.legal-footer a { color: inherit; }
+.legal h1 { font-family: var(--font-serif); font-size: 2.4rem; font-weight: 500; margin: 0.8rem 0 0.6rem; }
+.legal h2 { font-family: var(--font-serif); font-size: 1.45rem; font-weight: 500; margin: 1.6rem 0 0.35rem; }
+.gate .legal-footer { padding-bottom: 2rem; }
+@media (min-width: 901px) {
+  .legal-footer { padding-bottom: 2rem; }
+}
+
 @media print {
   .sidebar, .topbar, .tabbar, .no-print { display: none !important; }
   .app-shell { display: block; }

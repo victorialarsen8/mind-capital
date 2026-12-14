@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { LegalFooter } from "@/components/legal-footer";
 import { Crest } from "@/components/shell";
 import { RegisterForm } from "@/components/auth-forms";
 
@@ -13,6 +14,7 @@ export default function RegisterPage() {
       <p className="small muted">The clock starts at 08:00 in Dubai. You may change both.</p>
       <RegisterForm />
       <p className="small muted"><Link href="/login">Already a member</Link></p>
+      <LegalFooter />
     </main>
   );
 }

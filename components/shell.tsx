@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { Bell, BookOpen, Library, MessageCircle, Moon, PenLine, Sun, UserRound } from "lucide-react";
 import { setThemeAction } from "@/app/actions";
+import { LegalFooter } from "@/components/legal-footer";
 
 const NAV = [
   { href: "/today", label: "Today" },
@@ -96,6 +97,7 @@ export function Shell({
         </div>
       </header>
       <div className="app-main">{children}</div>
+      <LegalFooter />
       <nav className="tabbar" aria-label="Mobile">
         <Link href="/today" aria-current={current(pathname, "/today") ? "page" : undefined}><BookOpen size={16} aria-hidden />Today</Link>
         <Link href="/explore" aria-current={current(pathname, "/explore") ? "page" : undefined}><Library size={16} aria-hidden />Library</Link>

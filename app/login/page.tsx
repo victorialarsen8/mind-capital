@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { LegalFooter } from "@/components/legal-footer";
 import { Crest } from "@/components/shell";
 import { LoginForm } from "@/components/auth-forms";
 
@@ -12,6 +13,7 @@ export default function LoginPage() {
       <h1>Enter</h1>
       <LoginForm />
       <p className="small muted">A private library. One thought a day. <Link href="/register">Request membership</Link></p>
+      <LegalFooter />
     </main>
   );
 }
