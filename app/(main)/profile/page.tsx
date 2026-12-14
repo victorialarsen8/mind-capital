@@ -28,10 +28,14 @@ export default async function ProfilePage() {
           <p className="small muted">Member since {memberSince(user.createdAt, user.timezone)}</p>
         </div>
       </article>
-      <p className="small muted">{user.email} · {user.timezone} · delivered at {user.deliveryTime}</p>
-      {user.role === "admin" ? <p><a className="text-link" href="/admin">Editor desk</a></p> : null}
-      <PushPanel configured={status.push} />
-      <ProfileForms name={user.name} email={user.email} timezone={user.timezone} deliveryTime={user.deliveryTime} profile={user.profile} thinkers={thinkers} notices={notices} />
+      <ProfileForms name={user.name} email={user.email} timezone={user.timezone} deliveryTime={user.deliveryTime} profile={user.profile} thinkers={thinkers} notices={[]} />
+      <section className="setup">
+        <h2>Setup</h2>
+        <p className="small muted">{user.email}. Delivery {user.deliveryTime}, {user.timezone}. These connections are optional.</p>
+        {user.role === "admin" ? <p><a className="text-link" href="/admin">Editor desk</a></p> : null}
+        {notices.map((notice) => <p key={notice} className="notice">{notice}</p>)}
+        <PushPanel configured={status.push} />
+      </section>
     </div>
   );
 }

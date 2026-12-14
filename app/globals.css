@@ -342,9 +342,60 @@ details.deeper summary::-webkit-details-marker { display: none; }
   .page { width: min(820px, calc(100% - 1.4rem)); }
 }
 
+.stage {
+  min-height: calc(100vh - 64px);
+  display: grid;
+  align-items: center;
+  justify-items: center;
+  padding: 2.5rem 1.25rem 6.5rem;
+}
+.flip-scene { width: min(560px, 100%); perspective: 1800px; }
+.flip-scene.compact { width: 100%; }
+.flip-inner {
+  display: grid;
+  transform-style: preserve-3d;
+  transition: transform 0.9s cubic-bezier(0.4, 0.05, 0.2, 1);
+}
+.flip-scene.is-flipped .flip-inner { transform: rotateY(180deg); }
+.flip-face {
+  grid-area: 1 / 1;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  background: #fbf8f2;
+  border: 1px solid rgba(42, 36, 32, 0.16);
+  box-shadow: 0 18px 44px rgba(42, 36, 32, 0.06);
+  padding: 1.5rem 1.7rem 1.2rem;
+  min-height: 480px;
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+}
+.dark .flip-face {
+  background: #1c1816;
+  border-color: rgba(243, 235, 223, 0.14);
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.35);
+}
+.flip-back { transform: rotateY(180deg); }
+.flip-scene.compact .flip-face { min-height: 220px; padding: 1.15rem 1.2rem; }
+.card-top { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 0.75rem; color: var(--muted); font-size: 0.8rem; }
+.card-actions { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; margin-top: 1.6rem; }
+.card-actions .deeper { margin-top: 0; }
+.turn-cue { margin-top: auto; padding-top: 1.5rem; color: var(--muted); font-size: 0.78rem; }
+.flip-face:focus-visible { outline: 2px solid var(--gold-line); outline-offset: 5px; }
+.preview-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1.1rem; }
+.preview-title { font-size: 1.7rem; margin: 0.4rem 0 0; font-weight: 500; }
+.setup { margin-top: 2.4rem; }
+.setup h2 { font-family: var(--font-serif); font-size: 1.45rem; font-weight: 500; margin: 0 0 0.4rem; }
+.flip-face .perspective { margin-top: 0.2rem; }
+.flip-face .question-label:first-of-type { margin-top: 0.6rem; }
+.flip-face .theme-line { margin-top: 1.2rem; }
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   * { animation: none !important; transition: none !important; }
+  .flip-inner, .flip-back { transform: none !important; }
+  .flip-scene:not(.is-flipped) .flip-back { display: none; }
+  .flip-scene.is-flipped .flip-front { display: none; }
 }
 
 @media print {

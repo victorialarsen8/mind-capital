@@ -20,7 +20,7 @@ export function QuietMenu({
   journalHref: string;
   mentorHref: string;
   archiveHref: string;
-  share: { dateLabel: string; text: string; attribution: string; source: string; perspective: string; question: string };
+  share: { dateLabel: string; edition: string; theme: string; text: string; attribution: string; source: string; perspective: string; question: string };
 }) {
   const [open, setOpen] = useState(false);
   return (

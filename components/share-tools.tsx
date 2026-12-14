@@ -4,6 +4,8 @@ import { useState } from "react";
 
 export function ShareTools({
   dateLabel,
+  edition = "",
+  theme = "",
   text,
   attribution,
   source,
@@ -12,6 +14,8 @@ export function ShareTools({
   quiet = false,
 }: {
   dateLabel: string;
+  edition?: string;
+  theme?: string;
   text: string;
   attribution: string;
   source: string;
@@ -30,53 +34,42 @@ export function ShareTools({
   async function card() {
     const canvas = document.createElement("canvas");
     canvas.width = 1080;
-    canvas.height = 1350;
+    canvas.height = 1440;
     const ctx = canvas.getContext("2d");
     if (!ctx) return;
-    ctx.fillStyle = "#3e1520";
-    ctx.fillRect(0, 0, 1080, 1350);
-    ctx.strokeStyle = "#c4a574";
+    ctx.fillStyle = "#f7f3ec";
+    ctx.fillRect(0, 0, 1080, 1440);
+    ctx.fillStyle = "#fbf8f2";
+    ctx.fillRect(70, 70, 940, 1300);
+    ctx.strokeStyle = "rgba(42, 36, 32, 0.18)";
     ctx.lineWidth = 2;
-    ctx.strokeRect(64, 64, 952, 1222);
-    ctx.fillStyle = "#d7c09a";
-    ctx.font = "600 22px Inter, sans-serif";
-    ctx.fillText("MIND CAPITAL", 108, 140);
-    ctx.font = "500 20px Inter, sans-serif";
-    ctx.fillText(dateLabel.toUpperCase(), 108, 176);
-    ctx.fillStyle = "#f6f0e6";
+    ctx.strokeRect(70, 70, 940, 1300);
+    ctx.beginPath();
+    ctx.arc(150, 168, 28, 0, Math.PI * 2);
+    ctx.stroke();
+    ctx.fillStyle = "#6e2433";
+    ctx.font = "500 18px Georgia, serif";
+    ctx.fillText("MC", 132, 174);
+    ctx.fillStyle = "#7a6e64";
+    ctx.font = "400 26px Inter, sans-serif";
+    ctx.fillText(dateLabel, 200, 176);
+    ctx.textAlign = "right";
+    ctx.fillText(edition, 950, 176);
+    ctx.textAlign = "left";
+    ctx.fillStyle = "#2a2420";
     await document.fonts.load('500 64px "Cormorant Garamond"');
-    ctx.font = '500 64px "Cormorant Garamond", Georgia, serif';
-    const words = text.split(" ");
-    const lines: string[] = [];
-    let line = "";
-    for (const word of words) {
-      const next = line ? `${line} ${word}` : word;
-      if (ctx.measureText(next).width > 860) {
-        lines.push(line);
-        line = word;
-      } else line = next;
+    ctx.font = '500 58px "Cormorant Garamond", Georgia, serif';
+    const lines = wrap(ctx, text, 820);
+    let y = 300;
+    for (const row of lines.slice(0, 12)) {
+      ctx.fillText(row, 130, y);
+      y += 72;
     }
-    if (line) lines.push(line);
-    let y = 280;
-    for (const row of lines.slice(0, 10)) {
-      ctx.fillText(row, 108, y);
-      y += 76;
-    }
-    ctx.fillStyle = "#d7c09a";
-    ctx.font = "500 26px Inter, sans-serif";
-    y += 20;
-    ctx.fillText(attribution, 108, y);
-    ctx.fillStyle = "#f6f0e6";
-    ctx.font = '500 32px "Cormorant Garamond", Georgia, serif';
-    y += 90;
-    const questionLines = wrap(ctx, question, 860);
-    for (const row of questionLines.slice(0, 4)) {
-      ctx.fillText(row, 108, y);
-      y += 42;
-    }
-    ctx.fillStyle = "#d7c09a";
-    ctx.font = "500 20px Inter, sans-serif";
-    ctx.fillText("Think deeper. Lead better. See differently.", 108, 1220);
+    ctx.fillStyle = "#7a6e64";
+    ctx.font = 'italic 32px "Cormorant Garamond", Georgia, serif';
+    ctx.fillText(attribution, 130, y + 36);
+    ctx.font = "400 24px Inter, sans-serif";
+    ctx.fillText(theme, 130, 1288);
     const blob = await new Promise<Blob | null>((resolve) => canvas.toBlob(resolve, "image/png"));
     if (!blob) return;
     const file = new File([blob], "mind-capital.png", { type: "image/png" });

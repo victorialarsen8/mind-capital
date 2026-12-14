@@ -24,7 +24,7 @@ export default async function ArchivePage({ searchParams }: { searchParams: Prom
   return (
     <div className="page">
       <PageTitle kicker="Calendar" title="Past thoughts">
-        Open a day to read the thought assigned to it. Days before your account are closed.
+        A day opens as the same card: the thought on the front, the perspective when you turn it. Days before your membership stay closed.
       </PageTitle>
       <div className="row" style={{ marginBottom: "1rem" }}>
         <Link className="btn" href={`/archive?month=${prev}`}>Previous</Link>
