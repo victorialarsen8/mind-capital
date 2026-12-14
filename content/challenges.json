@@ -1,0 +1,227 @@
+[
+  {
+    "slug": "defend-a-position-you-dislike",
+    "cadence": "weekly",
+    "kind": "reflection",
+    "title": "Defend a position you disagree with",
+    "prompt": "Choose a serious position you currently reject — about a market, a colleague’s strategy, or a philosophical claim. Write the strongest version of it, without caricature, in under 300 words. Then say what evidence would make you move an inch.",
+    "body": "This is a discipline against the easy opponent. If you cannot state the other view so that a holder of it would recognise it, you do not yet understand what you are refusing.",
+    "options": [],
+    "themes": ["decision", "philosophy"]
+  },
+  {
+    "slug": "name-an-assumption",
+    "cadence": "daily",
+    "kind": "reflection",
+    "title": "Name an assumption in a business decision",
+    "prompt": "Take a decision your organisation is treating as practical. Write the assumption underneath it that nobody has been asked to prove. Say what you would do this month if that assumption were false.",
+    "body": "Most operating arguments hide one load-bearing premise under a pile of detail. The work is to find the premise, not to add more detail.",
+    "options": [],
+    "themes": ["business", "decision"]
+  },
+  {
+    "slug": "why-a-winner-failed",
+    "cadence": "weekly",
+    "kind": "reflection",
+    "title": "Why a successful company failed",
+    "prompt": "Choose a company that was genuinely successful and then failed or shrank sharply — Kodak, Nokia’s phone business, or another case you can document. Separate what it was good at from the constraint it would not give up. Do not invent a moral.",
+    "body": "Kodak did develop digital photography and still remained organised around film economics for too long. Nokia’s handset business led the world and misread the software platform shift. Use sources. If you cannot find a source, you do not yet have a case.",
+    "options": [],
+    "themes": ["business", "innovation"]
+  },
+  {
+    "slug": "three-models",
+    "cadence": "weekly",
+    "kind": "reflection",
+    "title": "Judge one decision with three models",
+    "prompt": "Take a decision you are close to. Run it through three different models from the library — for example inversion, opportunity cost, and margin of safety. Where do they agree, and where do they pull apart?",
+    "body": "Agreement among models is interesting. Disagreement is the point. Do not average them into a shrug.",
+    "options": [],
+    "themes": ["decision"]
+  },
+  {
+    "slug": "spot-a-bias",
+    "cadence": "daily",
+    "kind": "reflection",
+    "title": "Spot a bias in recent behaviour",
+    "prompt": "Describe one choice from the last month in which you gathered evidence that suited a conclusion you already liked. Name the bias only after you have described the behaviour. Then design the disconfirming check you skipped.",
+    "body": "The label is the easy part. The skipped check is the work. If you cannot design a check, you have a mood, not an analysis.",
+    "options": [],
+    "themes": ["psychology"]
+  },
+  {
+    "slug": "reconsider-a-belief",
+    "cadence": "weekly",
+    "kind": "reflection",
+    "title": "Reconsider a long-held belief",
+    "prompt": "Write a belief you have held for years about leadership, money, or people. State the experience that installed it. Then write the best current reason it might be too narrow. You do not have to abandon it.",
+    "body": "A belief can stay and still be resized. The aim is not novelty. It is to see the boundary of a view that has become invisible because it has been useful.",
+    "options": [],
+    "themes": ["philosophy", "psychology"]
+  },
+  {
+    "slug": "business-dilemma",
+    "cadence": "either",
+    "kind": "reflection",
+    "title": "A business dilemma without a clean answer",
+    "prompt": "Describe a real dilemma in which two duties conflict — a customer promise and a margin, a person’s dignity and a necessary exit, speed and a risk you cannot reverse. Refuse a fake synthesis. Say which duty you would breach, and what you would do to limit the damage.",
+    "body": "If both options feel clean, you have not described the dilemma. Name the cost you are willing to be seen paying.",
+    "options": [],
+    "themes": ["business", "power"]
+  },
+  {
+    "slug": "conflicting-principles",
+    "cadence": "weekly",
+    "kind": "reflection",
+    "title": "Two philosophical principles in conflict",
+    "prompt": "Take one pair from Contrasting Perspectives, or a pair of your own. Apply both to a decision you are actually in. Which principle are you using as a costume for the choice you already prefer?",
+    "body": "Principles earn their name when they cost you something. Until then they are slogans.",
+    "options": [],
+    "themes": ["philosophy"]
+  },
+  {
+    "slug": "intel-memory-1985",
+    "cadence": "either",
+    "kind": "case",
+    "title": "Intel, 1985: stay in memory or leave it",
+    "prompt": "It is 1985. Intel’s identity was built on memory chips. Japanese producers are winning that market on price and quality. Microprocessors are a smaller, less sentimental business, and the IBM PC has made them matter. You are not Andy Grove. You are a director who has to recommend a path. There is no answer key.",
+    "body": "This case follows the public record of Intel’s exit from DRAM, later described by Andrew Grove in Only the Paranoid Survive (1996). The recommendation you make is yours. The historical outcome is one path, not a proof that every other path was foolish in 1985.",
+    "options": [
+      {
+        "id": "exit",
+        "label": "Recommend leaving the memory business and concentrating capital and talent on microprocessors.",
+        "consequences": "This is close to what Intel did. Grove later described asking Moore what a new chief executive would do, and answering that the new person would get out of memories. The exit freed focus. It also meant abandoning the business that had defined the firm, with the internal grief and the risk that microprocessors would not carry the company. They did, for a long time. That later success was not visible as a certainty in the meeting.",
+        "alternatives": "A narrower exit — keep a specialty memory line for strategic customers — would have preserved some learning and some identity at the cost of continued losses and divided attention. Whether that cost was worth it is a judgment, not a fact the later share price can settle."
+      },
+      {
+        "id": "fight",
+        "label": "Recommend staying and trying to win memory back on process and cost.",
+        "consequences": "A fight might have been rational if Intel had a credible path to cost parity and if the microprocessor opportunity was smaller than it turned out to be. The documented problem was that ‘try harder’ in a structurally losing commodity had already been the path. Staying would have continued to absorb the best process engineers. It might also have kept a hedge if processors had stalled. The historical record says the hedge was not where the value went.",
+        "alternatives": "A time-boxed fight — two years, with a pre-committed exit if gross margin did not recover — would have been a way to respect the identity without letting it write a blank cheque. Kill-criteria are not cowardice. They are how a fight stays a decision."
+      },
+      {
+        "id": "split",
+        "label": "Recommend splitting the company so memory and processors are no longer one argument.",
+        "consequences": "A split would have made the economics visible and let each culture optimise. It would also have duplicated overhead, complicated customers who bought both, and required a capital-market story Intel’s leaders did not choose. Separation is a real governance answer when two businesses need opposite habits. It can also be a way to avoid choosing.",
+        "alternatives": "An internal split with a public capital allocation — processors get the incremental dollar unless memory clears a stated return — gets some of the benefit without the legal drama. It only works if the rule is kept when memory has a sentimental quarter."
+      }
+    ],
+    "themes": ["business", "decision"]
+  },
+  {
+    "slug": "apple-1997-line",
+    "cadence": "either",
+    "kind": "case",
+    "title": "Apple, 1997: how many products",
+    "prompt": "Apple is close to failure. The product grid is crowded with Macintosh variants that even employees struggle to explain. A returning founder wants a simple two-by-two: consumer and pro, desktop and portable, and the end of most of the rest. You sit on the board. Cutting the line will anger teams and some customers. Leaving it in place preserves optionality and confusion.",
+    "body": "The simplification of Apple’s line after Steve Jobs’s return in 1997 is documented in contemporary reporting and in later accounts of the period. The four-quadrant grid is part of that record. Your job is to decide before you lean on the ending you already know.",
+    "options": [
+      {
+        "id": "cut",
+        "label": "Back the cut. Kill the confusing majority of the line.",
+        "consequences": "Focus freed engineering, marketing, and retail attention. It also killed projects people had staked their status on, and it bet the firm on a very small set of designs. The later revival does not prove the cut was the only available courage. It shows that a coherent line was one path that held.",
+        "alternatives": "A public sunset — these products ship through a date, then stop — would have softened the channel shock while keeping the strategic cut. A secret cut creates rumours, which Apple also had plenty of."
+      },
+      {
+        "id": "prune",
+        "label": "Prune the obvious failures and keep a broader line for a year.",
+        "consequences": "A partial prune respects the fact that some ‘extra’ products were serving real niches, including education. It also risks the organisation hearing ‘we are still a catalogue.’ In a cash crisis, a year of partial focus can be the year you do not get. It can also be the year you avoid killing the one odd product that was the future.",
+        "alternatives": "Keep one deliberate experiment outside the grid, with a named owner and a kill date, rather than a vague broader line. That is optionality. A broader line without a kill date is nostalgia."
+      },
+      {
+        "id": "listen",
+        "label": "Refuse the cut until major customers have been asked what they will actually miss.",
+        "consequences": "Asking can surface a contract or a classroom workflow the grid ignored. It can also reintroduce every stakeholder’s favourite SKU and return you to the catalogue. Jobs’s approach was criticised as autocratic, including by people who were right about particular products. Listening is not the same as veto by the installed base.",
+        "alternatives": "Ask, but constrain the question: which single product outside the grid has a customer who will pay, and what does it cost us to keep it? One exception is a decision. An open microphone is not."
+      }
+    ],
+    "themes": ["innovation", "business"]
+  },
+  {
+    "slug": "new-coke-1985",
+    "cadence": "either",
+    "kind": "case",
+    "title": "Coca-Cola, 1985: replace the formula",
+    "prompt": "Blind taste tests say a sweeter formula beats both your classic product and the rival’s. Your share has been slipping. The research is large. The brand is not a soft drink only; it is a memory people have of themselves. Do you replace the flagship, run both, or decline the test?",
+    "body": "New Coke was launched in April 1985 and the return of the old formula, as Coca-Cola Classic, followed within months. The episode is documented by the company and by contemporary reporting. Taste-test victory and market rejection were both real. Do not decide as if you are reading the ending backwards without admitting that you are.",
+    "options": [
+      {
+        "id": "replace",
+        "label": "Replace the formula. One flagship. Trust the tests.",
+        "consequences": "This is what the company did first. The tests were not fake, and a sweeter cola really did win many sips. The backlash was about ownership of a ritual, not about a sip. The reversal was expensive and, in the end, also a strange gift of attention. A director in April could not honestly call the gift the plan.",
+        "alternatives": "A regional or limited release under a new name would have bought the taste advantage without seizing the old can. It would also have signalled doubt. Doubt can be cheaper than a national identity crisis."
+      },
+      {
+        "id": "both",
+        "label": "Sell both formulas and let the shelf decide.",
+        "consequences": "Two formulas split attention, bottler complexity, and the meaning of the name. They also respect the fact that ‘taste’ and ‘my cola’ are different goods. The company ended up here anyway, after the revolt. Choosing it first would have looked indecisive and might have been wiser. Those can be the same decision.",
+        "alternatives": "Keep the classic formula untouched and put the sweeter cola out under a clearly new name, aimed at the sip-test drinker. That is a both, with a hierarchy. It refuses the drama of replacement."
+      },
+      {
+        "id": "decline",
+        "label": "Decline to treat a sip test as a mandate to touch the flagship.",
+        "consequences": "You might have kept sliding against a rival and looked complacent. You would also have refused to confuse a measured preference in a lab with the meaning of a 100-year object. Not every datum is the decision. Some data are a question the brand has to answer in language, not in a new recipe.",
+        "alternatives": "Publish the dilemma to a small customer panel before a national launch: tell them you are considering a change and listen for identity, not only for sweetness. Research that hides the identity question will rediscover New Coke."
+      }
+    ],
+    "themes": ["psychology", "business"]
+  },
+  {
+    "slug": "ford-five-dollar-day",
+    "cadence": "either",
+    "kind": "case",
+    "title": "Ford, 1914: the five-dollar day",
+    "prompt": "Turnover in the Highland Park plant is extreme. The assembly line is efficient and miserable. A proposal would roughly double the daily wage for qualifying workers, attached to conditions about how they live. Competitors will call it madness. Workers are not a single grateful chorus. You must recommend a path.",
+    "body": "On 5 January 1914 Ford Motor Company announced a five-dollar day. Historians still argue how far it was altruism, efficiency, social control, or publicity. The conditions attached to the wage are part of the record and should not be left out. This exercise uses that documented decision. It does not ask you to pretend there was one motive.",
+    "options": [
+      {
+        "id": "pay",
+        "label": "Recommend the higher wage, with clear work standards and without a private police of workers’ homes.",
+        "consequences": "The historical wage did reduce turnover and made the line staffable, and it became a public legend. The Sociological Department’s inspection of workers’ lives was also real, and it is the part the legend skips. A higher wage tied only to the work can buy stability. A higher wage tied to surveillance buys a different, darker stability.",
+        "alternatives": "Stage the increase against measured turnover and defect rates, and publish the conditions so they stay about the job. If the only way the board will agree is to police private life, say that cost out loud before you take the money."
+      },
+      {
+        "id": "process",
+        "label": "Recommend spending the money on shorter hours and a less brutal line instead of a headline wage.",
+        "consequences": "A shorter day might have treated the cause — the work — rather than paying people to endure it. It might also have raised unit cost without the publicity that helped Ford recruit. The five-dollar announcement was a labour policy and an advertisement. Refusing the advertisement might have been better ethics and worse strategy. You are allowed to notice both.",
+        "alternatives": "Do both, smaller: a modest wage rise and a real reduction in the day. Boards like a single dramatic number. Plants like a survivable shift. The plant is where the cars are made."
+      },
+      {
+        "id": "hold",
+        "label": "Recommend holding the wage and competing for workers on the usual terms.",
+        "consequences": "Holding might have looked prudent to 1914 competitors and left the turnover in place. The line’s economics depended on people staying long enough to be fast. A ‘prudent’ wage that cannot staff the system is not prudent. It is a false saving. It also avoids the paternalism that came with Ford’s actual programme, which is not nothing.",
+        "alternatives": "Pilot the higher wage in one department with a sunset, so the board buys evidence rather than a legend. Pilots are less mythic. They are how you find out whether you are buying loyalty, speed, or a headline."
+      }
+    ],
+    "themes": ["business", "power"]
+  },
+  {
+    "slug": "composite-pricing",
+    "cadence": "either",
+    "kind": "case",
+    "title": "A teaching composite: price or trust",
+    "prompt": "This is a composite, not a real company. A fifty-year-old specialist manufacturer can win a large contract by discounting twenty percent. The discount will teach every other customer to ask for the same cut. Refusing may mean a quiet year. The sales lead says the logo is worth the precedent. The operator says the precedent is the business.",
+    "body": "Nothing in this case happened to a named firm. It is built so you can see a pricing dilemma without borrowing a real company’s facts. Do not treat your choice as a moral score.",
+    "options": [
+      {
+        "id": "discount",
+        "label": "Take the contract at the discount and try to fence the precedent.",
+        "consequences": "You fill the plant and you publish a new price, whatever the confidentiality clause says. Other buyers will hear. Fences leak. The year is saved and the price architecture is weaker. That can be the right trade if the alternative is a layoff you are not willing to make. It is still a trade.",
+        "alternatives": "Discount a defined first order only, in writing, with a return to the standard price and a different concession — payment terms, a feature — that does not reset the list. A one-time structure is not the same as a new list price, if you mean it."
+      },
+      {
+        "id": "refuse",
+        "label": "Refuse the discount and offer a narrower scope at the real price.",
+        "consequences": "You may lose the logo and keep the price. The quiet year is a real cost, borne by people who did not sit in the pricing meeting. You also avoid teaching the market that your number is theatre. Some logos are not worth the lesson they charge.",
+        "alternatives": "Refuse the discount and invest the same year in a second customer segment so one logo cannot do this to you again. A refusal without a new pipeline is only austerity."
+      },
+      {
+        "id": "walk-share",
+        "label": "Take a smaller share of the contract at the standard price.",
+        "consequences": "You stay in the relationship without resetting the list. The logo may give the rest of the volume to someone who will discount, and you become the expensive slice. That is sometimes a dignified way to shrink. It is sometimes how you exit without deciding to.",
+        "alternatives": "Ask what the buyer actually needs the discount for — a bid they already promised their own customer, a cash crunch, a test of you. The answer changes the concession. A discount is often a lazy reading of a more specific problem."
+      }
+    ],
+    "themes": ["business", "wealth"]
+  }
+]
