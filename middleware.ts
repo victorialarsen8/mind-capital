@@ -1,23 +1,12 @@
 import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
 
-const PUBLIC_PREFIXES = ["/login", "/register", "/privacy", "/terms", "/support", "/icons", "/offline.html"];
+const PUBLIC_PREFIXES = ["/login", "/register", "/privacy", "/terms", "/support"];
 
 export function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl;
-  if (
-    pathname.startsWith("/_next") ||
-    pathname.startsWith("/api/cron") ||
-    pathname === "/sw.js" ||
-    pathname === "/manifest.webmanifest" ||
-    pathname === "/favicon.ico" ||
-    pathname === "/icon" ||
-    pathname.startsWith("/icons/") ||
-    pathname.startsWith("/appearance/")
-  ) {
-    return NextResponse.next();
-  }
-  const isPublic = pathname === "/" || PUBLIC_PREFIXES.some((prefix) => pathname.startsWith(prefix));
+  if (pathname.startsWith("/_next")) return NextResponse.next();
+  const isPublic = pathname === "/" || PUBLIC_PREFIXES.some((prefix) => pathname === prefix || pathname.startsWith(`${prefix}/`));
   const hasSession = Boolean(request.cookies.get("dp_session")?.value);
   if (!hasSession && !isPublic && !pathname.startsWith("/api/")) {
     const url = request.nextUrl.clone();
@@ -35,5 +24,7 @@ export function middleware(request: NextRequest) {
 }
 
 export const config = {
-  matcher: ["/((?!_next/static|_next/image).*)"],
+  matcher: [
+    "/((?!_next/static|_next/image|.*\\.(?:png|jpe?g|gif|webp|svg|ico|webmanifest|js|txt|xml|html)$).*)",
+  ],
 };
