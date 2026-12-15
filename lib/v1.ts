@@ -3,6 +3,7 @@ import { z } from "zod";
 import { loadAppearance } from "./appearance";
 import { adminEmailList, integrationStatus } from "./config";
 import { loadDaily } from "./daily";
+import { addDiscussionPost, blockMember, deleteDiscussionPost, editDiscussionPost, listDiscussion, reportDiscussionPost } from "./discussion";
 import { mentorTurn } from "./mentor-turn";
 import { hashPassword, verifyPassword } from "./password";
 import { parseProfile, profileSchema } from "./profile";
@@ -111,7 +112,7 @@ export async function handleV1(request: Request, segments: string[]) {
   if ("error" in gate && gate.error) return gate.error;
   const user = gate.user;
 
-  if (path === "me" && method === "GET") return json({ user: publicUser(user) });
+  if (path === "me" && method === "GET") return json({ user: await publicUser(user) });
   if (path === "me" && method === "PATCH") return patchMe(user, request);
   if (path === "me/password" && method === "POST") return changePassword(user, request);
   if (path === "me/delete" && method === "POST") return removeAccount(user, request);
@@ -163,6 +164,12 @@ export async function handleV1(request: Request, segments: string[]) {
 
   if (path === "reviews" && method === "GET") return json({ reviews: await listReviews(user.id) });
   if (path === "reviews" && method === "POST") return review(user, request);
+  if (path === "discussion" && method === "GET") return json({ posts: await listDiscussion(url.searchParams.get("thoughtId") || "", user.id) });
+  if (path === "discussion" && method === "POST") return postDiscussion(user, request);
+  if (path.startsWith("discussion/") && path.endsWith("/report") && method === "POST") return reportDiscussion(user, path.split("/")[1] || "", request);
+  if (path.startsWith("discussion/") && method === "PATCH") return editDiscussion(user, path.slice("discussion/".length), request);
+  if (path.startsWith("discussion/") && method === "DELETE") return removeDiscussion(user, path.slice("discussion/".length));
+  if (path === "blocks" && method === "POST") return blockDiscussion(user, request);
   if (path === "notifications" && method === "GET") return json({ notifications: await listNotifications(user.id) });
   if (path === "notifications/read" && method === "POST") return readNotes(user, request);
 
@@ -190,7 +197,7 @@ async function register(request: Request) {
     role: adminEmailList().includes(email) ? "admin" : "member",
   });
   const issued = await issueToken(user.id);
-  return json({ token: issued.token, expiresAt: issued.expiresAt, user: publicUser(user) }, 201);
+  return json({ token: issued.token, expiresAt: issued.expiresAt, user: await publicUser(user) }, 201);
 }
 
 async function login(request: Request) {
@@ -206,7 +213,7 @@ async function login(request: Request) {
   }
   await clearLoginFailures(email);
   const issued = await issueToken(user.id);
-  return json({ token: issued.token, expiresAt: issued.expiresAt, user: publicUser(user) });
+  return json({ token: issued.token, expiresAt: issued.expiresAt, user: await publicUser(user) });
 }
 
 async function logout(request: Request) {
@@ -239,7 +246,7 @@ async function patchMe(user: UserRecord, request: Request) {
     profile = { ...profile, cardTheme };
   }
   const saved = await updateUser(user.id, { name, timezone, deliveryTime, theme, profile });
-  return json({ user: publicUser(saved) });
+  return json({ user: await publicUser(saved) });
 }
 
 async function onboard(user: UserRecord, request: Request) {
@@ -251,7 +258,7 @@ async function onboard(user: UserRecord, request: Request) {
   const parsed = profileSchema.safeParse(body.profile ?? {});
   if (!parsed.success) return json({ error: parsed.error.issues[0]?.message ?? "Check the onboarding answers." }, 400);
   const saved = await updateUser(user.id, { timezone, deliveryTime, profile: parsed.data, onboardingComplete: true });
-  return json({ user: publicUser(saved) });
+  return json({ user: await publicUser(saved) });
 }
 
 async function changePassword(user: UserRecord, request: Request) {
@@ -529,6 +536,40 @@ async function registerPush(user: UserRecord, request: Request) {
   const profile = parseProfile({ ...user.profile, notifications: { ...user.profile.notifications, push: true } });
   await updateUser(user.id, { profile });
   return json({ ok: true });
+}
+
+async function postDiscussion(user: UserRecord, request: Request) {
+  const body = await readBody(request);
+  const result = await addDiscussionPost({ userId: user.id, thoughtId: str(body.thoughtId), localDate: str(body.localDate), body: str(body.body) });
+  if ("error" in result) return json(result, result.error?.includes("hour") ? 429 : 400);
+  return json({ posts: await listDiscussion(str(body.thoughtId), user.id) });
+}
+
+async function editDiscussion(user: UserRecord, id: string, request: Request) {
+  const body = await readBody(request);
+  const result = await editDiscussionPost(user.id, id, str(body.body), user.role === "admin");
+  if ("error" in result) return json(result, 400);
+  return json(result);
+}
+
+async function removeDiscussion(user: UserRecord, id: string) {
+  const result = await deleteDiscussionPost(user.id, id, user.role === "admin");
+  if ("error" in result) return json(result, 400);
+  return json(result);
+}
+
+async function reportDiscussion(user: UserRecord, id: string, request: Request) {
+  const body = await readBody(request);
+  const result = await reportDiscussionPost(user.id, id, str(body.reason));
+  if ("error" in result) return json(result, 400);
+  return json(result);
+}
+
+async function blockDiscussion(user: UserRecord, request: Request) {
+  const body = await readBody(request);
+  const result = await blockMember(user.id, str(body.userId));
+  if ("error" in result) return json(result, 400);
+  return json(result);
 }
 
 async function unregisterPush(user: UserRecord, request: Request) {

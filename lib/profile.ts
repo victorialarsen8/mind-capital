@@ -37,6 +37,9 @@ export const profileSchema = z.object({
   allowJournalInReviews: z.boolean().default(false),
   cardTheme: z.string().trim().min(1).max(80).default("private-invitation"),
   deliveryChoice: z.enum(["notification", "widget", "both", "none"]).default("notification"),
+  fontStyle: z.enum(["classic", "modern", "clean"]).default("classic"),
+  textSize: z.enum(["small", "standard", "large"]).default("standard"),
+  cardFinish: z.enum(["gold", "line", "none"]).default("gold"),
 });
 
 export type Profile = z.infer<typeof profileSchema>;

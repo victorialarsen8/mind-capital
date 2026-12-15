@@ -1,21 +1,29 @@
 import Link from "next/link";
-import { PageTitle } from "@/components/bits";
+import { PageTitle, SearchForm } from "@/components/bits";
+import { Elsewhere, EmptySearch } from "@/components/search-form";
 import { FlipCard } from "@/components/flip-card";
 import { LibraryNav } from "@/components/section-nav";
 import { requireUser } from "@/lib/guard";
+import { elsewhere, matchesQuery } from "@/lib/library-search";
+import { shelfHitCounts } from "@/lib/shelf-hits";
 import { listContrasts } from "@/lib/store";
 
 export const dynamic = "force-dynamic";
 
-export default async function PerspectivesPage() {
+export default async function PerspectivesPage({ searchParams }: { searchParams: Promise<{ q?: string }> }) {
   await requireUser();
-  const items = await listContrasts();
+  const { q = "" } = await searchParams;
+  const items = (await listContrasts()).filter((item) => matchesQuery([item.title, item.prompt, item.sideATitle, item.sideBTitle, item.sideABody, item.sideBBody], q));
+  const links = elsewhere("perspectives", await shelfHitCounts(q), q);
   return (
     <div className="page">
       <LibraryNav />
       <PageTitle kicker="Library" title="Perspectives">
         Two serious positions, their merits and their limits. The conclusion is yours.
       </PageTitle>
+      <SearchForm placeholder="Search perspectives" value={q} />
+      <Elsewhere links={links} />
+      <EmptySearch show={Boolean(q.trim()) && items.length === 0} />
       <div className="preview-grid">
         {items.map((item) => (
           <FlipCard

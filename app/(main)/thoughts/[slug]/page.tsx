@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { bookmarkAction } from "@/app/actions";
 import { Sources, Verification } from "@/components/bits";
+import { PlainWords } from "@/components/plain-words";
 import { requireUser } from "@/lib/guard";
 import { getThought, isBookmarked } from "@/lib/store";
 import { themeById } from "@/lib/themes";
@@ -46,6 +47,7 @@ export default async function ThoughtPage({ params }: { params: Promise<{ slug: 
         {thought.thinkerSlug ? <Link className="btn" href={`/thinkers/${thought.thinkerSlug}`}>Thinker</Link> : null}
       </div>
       <div className="deeper-body">
+        <PlainWords plain={thought.plainWords} />
         <section><h3>Origin</h3><p>{deeper.origin}</p></section>
         <section><h3>Theory</h3><p>{deeper.theory}</p></section>
         <section><h3>Business</h3><p>{deeper.businessExample}</p></section>

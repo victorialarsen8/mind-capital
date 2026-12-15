@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { bookmarkAction, followAction } from "@/app/actions";
 import { Sources, Verification } from "@/components/bits";
+import { PlainWords } from "@/components/plain-words";
 import { requireUser } from "@/lib/guard";
 import { getThinker, isBookmarked, listFollows, thoughtsForThinker } from "@/lib/store";
 
@@ -32,6 +33,7 @@ export default async function ThinkerPage({ params }: { params: Promise<{ slug: 
           <button className="btn" type="submit">{saved ? "Saved" : "Save"}</button>
         </form>
       </div>
+      <PlainWords plain={thinker.plainWords} />
       <p>{thinker.bio}</p>
       <h2 className="serif">Background</h2>
       <p>{thinker.background}</p>

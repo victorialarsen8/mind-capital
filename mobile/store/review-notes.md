@@ -14,7 +14,8 @@ What to look at
 - Library: themes, thinkers, models, books, perspectives, challenges, case studies.
 - Journal: write a note. Voice recording asks for the microphone.
 - Member, then Settings: delivery time, and Delete account. Deletion asks for the email typed exactly. Please do not delete this demo account.
-- Appearance: card themes, including Diamond.
+- Appearance: card themes, including Diamond. Font, text size, and card finish sit under the themes.
+- Today, then Discussion: members may leave a short note. The … menu on someone else’s note offers Report and Block. An admin account can hide or delete a reported note from the editor desk on the website.
 
 What is not in this build
 - The home-screen widget and the lock-screen widget are not available in Expo Go. They are in the native target and appear only in an EAS or Xcode build.

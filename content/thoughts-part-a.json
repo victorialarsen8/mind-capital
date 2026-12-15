@@ -11,7 +11,14 @@
     "certainty": "verified",
     "perspective": "Aurelius treats attention as a craft. A strategy fails less often from missing data than from the thought a leader rehearses until it feels like a fact.",
     "question": "Which assumption have you repeated so often that it now feels like evidence?",
-    "angles": [{"id": "capital", "label": "Capital", "perspective": "A portfolio is dyed by the story you tell about it every morning. The story, not the spreadsheet, decides what you are willing to hold through a drawdown.", "question": "What story about a position have you repeated until selling it would feel like a confession?"}],
+    "angles": [
+      {
+        "id": "capital",
+        "label": "Capital",
+        "perspective": "A portfolio is dyed by the story you tell about it every morning. The story, not the spreadsheet, decides what you are willing to hold through a drawdown.",
+        "question": "What story about a position have you repeated until selling it would feel like a confession?"
+      }
+    ],
     "goDeeper": {
       "origin": "The Meditations are private notes from a Roman emperor on campaign, not a published system. Book 5.16 ties character to the thoughts one habitually entertains. George Long’s 1862 English is public domain and close enough to check.",
       "aboutThinker": "Marcus Aurelius ruled from 161 to 180, through war and plague, and wrote to correct himself. He is not a calm brand. He is a man in office trying not to become his irritations.",
@@ -21,13 +28,34 @@
       "caseStudy": "The documented pattern in post-mortems at firms after a scandal is often that bad news had a private vocabulary long before it had a memo. Enron’s culture of described cleverness is a public record of a story that dyed the controls. Interpretation, not a new fact: the vocabulary was part of the failure.",
       "opposing": "Some thoughts should be repeated: a safety rule, a fiduciary standard, a name you refuse to forget. The passage is not an argument for empty-mindedness. It is an argument for noticing which repetition is training you.",
       "limitations": "An emperor’s inner dye does not reform an empire’s violence. Using Marcus to tell exploited people to think differently is a misuse. The note governs the writer’s judgment, not their subjects’ conditions.",
-      "applications": ["Write the sentence you have used most often this month about a problem, and circle the noun that has become unquestioned.", "Replace one rehearsal of irritation with a description of what you will do in the room."],
-      "readings": [{"title": "Meditations", "author": "Marcus Aurelius, trans. George Long", "note": "Read 5.16 beside 2.1, the morning preview of difficult people."}],
-      "sources": [{"label": "George Long, 1862", "detail": "Meditations, public-domain translation.", "url": "https://www.gutenberg.org/ebooks/2680"}]
+      "applications": [
+        "Write the sentence you have used most often this month about a problem, and circle the noun that has become unquestioned.",
+        "Replace one rehearsal of irritation with a description of what you will do in the room."
+      ],
+      "readings": [
+        {
+          "title": "Meditations",
+          "author": "Marcus Aurelius, trans. George Long",
+          "note": "Read 5.16 beside 2.1, the morning preview of difficult people."
+        }
+      ],
+      "sources": [
+        {
+          "label": "George Long, 1862",
+          "detail": "Meditations, public-domain translation.",
+          "url": "https://www.gutenberg.org/ebooks/2680"
+        }
+      ]
     },
     "thinkerSlug": "marcus-aurelius",
-    "relatedModels": ["confirmation-bias"],
-    "verificationStatus": "verified"
+    "relatedModels": [
+      "confirmation-bias"
+    ],
+    "verificationStatus": "verified",
+    "plainWords": {
+      "meaning": "The thoughts you practise become the person you are. Repeating one idea until it feels obvious does not make it true.",
+      "example": "For example, going over a colleague’s one slight every evening trains you to expect the next slight."
+    }
   },
   {
     "slug": "aurelius-morning-preview",
@@ -41,7 +69,14 @@
     "certainty": "verified",
     "perspective": "The line is not cynicism. It is a pre-mortem of other people’s ordinary faults, so that your first response is not a performance of shock.",
     "question": "Whom are you still pretending will be reasonable, and what decision is that pretence delaying?",
-    "angles": [{"id": "board", "label": "The room", "perspective": "A board pack that assumes goodwill from every seat is a fantasy. Naming the predictable friction is how you stop calling it a betrayal when it arrives.", "question": "Which friction in the next meeting is predictable enough that outrage would be theatre?"}],
+    "angles": [
+      {
+        "id": "board",
+        "label": "The room",
+        "perspective": "A board pack that assumes goodwill from every seat is a fantasy. Naming the predictable friction is how you stop calling it a betrayal when it arrives.",
+        "question": "Which friction in the next meeting is predictable enough that outrage would be theatre?"
+      }
+    ],
     "goDeeper": {
       "origin": "Meditations 2.1 opens with a deliberate preview of the people a ruler will meet. The list is moral, not clinical. Long’s translation keeps the bluntness.",
       "aboutThinker": "Aurelius was not a hermit. The exercise is for someone who must go into a court or a camp and still be usable afterwards.",
@@ -51,12 +86,33 @@
       "caseStudy": "Diplomatic practice has always included a version of this: the briefing that lists the other side’s known habits before the summit. The Melian dialogue in Thucydides is what it looks like when a strong party skips the moral preview and speaks only power. That is a different, colder text, and a warning.",
       "opposing": "A morning list of other people’s vices can become contempt, which is its own dye. If the exercise makes you less curious, you have turned a Stoic note into a grievance.",
       "limitations": "Some behaviour is not ‘ordinary fault’ but abuse or fraud. A preview must not become a reason to stop gathering evidence or to tolerate harm.",
-      "applications": ["Before a hard meeting, write the two behaviours you can already predict, and the response you will use.", "Notice if the list is only about other people. Add one of your own."],
-      "readings": [{"title": "Meditations", "author": "Marcus Aurelius", "note": "Book 2.1 is the exercise. Do not stop at the list; he goes on to say these people have not learned the good."}],
-      "sources": [{"label": "Long, Meditations 2.1", "detail": "George Long translation, 1862.", "url": "https://www.gutenberg.org/ebooks/2680"}]
+      "applications": [
+        "Before a hard meeting, write the two behaviours you can already predict, and the response you will use.",
+        "Notice if the list is only about other people. Add one of your own."
+      ],
+      "readings": [
+        {
+          "title": "Meditations",
+          "author": "Marcus Aurelius",
+          "note": "Book 2.1 is the exercise. Do not stop at the list; he goes on to say these people have not learned the good."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Long, Meditations 2.1",
+          "detail": "George Long translation, 1862.",
+          "url": "https://www.gutenberg.org/ebooks/2680"
+        }
+      ]
     },
     "thinkerSlug": "marcus-aurelius",
-    "relatedModels": ["hanlons-razor"],
-    "verificationStatus": "verified"
+    "relatedModels": [
+      "hanlons-razor"
+    ],
+    "verificationStatus": "verified",
+    "plainWords": {
+      "meaning": "Expecting ordinary faults in other people is not bitterness. It is a way to stay steady instead of acting shocked.",
+      "example": "For example, hoping a parent or a partner will be unlike themselves this one time often turns a short talk into a long resentment."
+    }
   }
 ]

@@ -6,15 +6,40 @@
     "year": "5th century BCE, traditional dating",
     "publisher": "Public-domain translations include Lionel Giles (1910), available via Project Gutenberg",
     "publisherUrl": "https://www.gutenberg.org/ebooks/132",
-    "domains": ["strategy", "power"],
+    "domains": [
+      "strategy",
+      "power"
+    ],
     "difficulty": "foundational",
     "summary": "A short classical Chinese treatise on conflict, organised as a series of calculations: terrain, morale, spies, and the cost of fighting. Giles’s translation made the English title famous. The book is not a collection of motivational lines about winning. It is a manual that prefers deception, preparation, and the avoidance of battle when battle is the expensive way to get the political result. Modern managers strip it for slogans. The text is colder than that, and more interested in logistics than in courage.",
-    "principles": ["Know the other side and know yourself before you count victories.", "The costly fight is already a kind of failure if the result could have been secured earlier.", "Morale, terrain, and supply decide more than speeches."],
-    "applications": ["Write the rival’s constraints before your own campaign plan.", "Treat a price war as a battle the text would ask you to justify."],
+    "principles": [
+      "Know the other side and know yourself before you count victories.",
+      "The costly fight is already a kind of failure if the result could have been secured earlier.",
+      "Morale, terrain, and supply decide more than speeches."
+    ],
+    "applications": [
+      "Write the rival’s constraints before your own campaign plan.",
+      "Treat a price war as a battle the text would ask you to justify."
+    ],
     "critiques": "The historical Sun Tzu is less certain than the title. The book is also a poor guide to situations that require trust, transparency, or a repeated game with the same partners. Deception that works once can make the next cooperation impossible.",
-    "relatedThinkers": ["sun-tzu"],
-    "relatedModels": ["game-theory", "second-order-thinking"],
-    "sources": [{"label": "Giles translation", "detail": "Lionel Giles, The Art of War, 1910. Project Gutenberg ebook 132.", "url": "https://www.gutenberg.org/ebooks/132"}]
+    "relatedThinkers": [
+      "sun-tzu"
+    ],
+    "relatedModels": [
+      "game-theory",
+      "second-order-thinking"
+    ],
+    "sources": [
+      {
+        "label": "Giles translation",
+        "detail": "Lionel Giles, The Art of War, 1910. Project Gutenberg ebook 132.",
+        "url": "https://www.gutenberg.org/ebooks/132"
+      }
+    ],
+    "plainWords": {
+      "meaning": "A short classical Chinese treatise on conflict, organised as a series of calculations: terrain, morale, spies, and the cost of fighting. Giles’s translation made the English title famous.",
+      "example": "For example, write the rival’s constraints before your own campaign plan."
+    }
   },
   {
     "slug": "meditations",
@@ -23,15 +48,39 @@
     "year": "c. 170–180",
     "publisher": "George Long’s 1862 translation is public domain",
     "publisherUrl": "https://www.gutenberg.org/ebooks/2680",
-    "domains": ["philosophy", "leadership"],
+    "domains": [
+      "philosophy",
+      "leadership"
+    ],
     "difficulty": "foundational",
     "summary": "Private notes by a Roman emperor, not a system written for publication. The recurring work is the separation of what is up to the writer — judgment, action — from what is not: reputation, the body’s decline, other people’s manners. Long’s Victorian English is dated and still close enough to be checked. The book is often sold as calm. It is more like a man correcting himself in the middle of office. That is the useful part, and also the limit: an emperor’s self-command is not a complete politics.",
-    "principles": ["Judgment is the part of the day you can actually train.", "Other people’s conduct is material for your own practice, not a surprise.", "A role, even a high one, is still a role and ends."],
-    "applications": ["Use the morning inventory when a meeting is likely to be irritating.", "Separate a reputational worry from the decision the role requires."],
+    "principles": [
+      "Judgment is the part of the day you can actually train.",
+      "Other people’s conduct is material for your own practice, not a surprise.",
+      "A role, even a high one, is still a role and ends."
+    ],
+    "applications": [
+      "Use the morning inventory when a meeting is likely to be irritating.",
+      "Separate a reputational worry from the decision the role requires."
+    ],
     "critiques": "Stoic detachment can become an excuse for not changing an unjust arrangement you have the power to change. Aurelius ruled an empire that enslaved people. The notes do not dissolve that fact.",
-    "relatedThinkers": ["marcus-aurelius"],
-    "relatedModels": ["circle-of-competence"],
-    "sources": [{"label": "George Long", "detail": "Meditations, translated by George Long, 1862. Gutenberg ebook 2680.", "url": "https://www.gutenberg.org/ebooks/2680"}]
+    "relatedThinkers": [
+      "marcus-aurelius"
+    ],
+    "relatedModels": [
+      "circle-of-competence"
+    ],
+    "sources": [
+      {
+        "label": "George Long",
+        "detail": "Meditations, translated by George Long, 1862. Gutenberg ebook 2680.",
+        "url": "https://www.gutenberg.org/ebooks/2680"
+      }
+    ],
+    "plainWords": {
+      "meaning": "Private notes by a Roman emperor, not a system written for publication. The recurring work is the separation of what is up to the writer — judgment, action — from what is not: reputation, the body’s decline, other people’s manners.",
+      "example": "For example, use the morning inventory when a meeting is likely to be irritating."
+    }
   },
   {
     "slug": "on-the-shortness-of-life",
@@ -40,15 +89,39 @@
     "year": "c. 49",
     "publisher": "Latin text in the public domain; Loeb and Penguin translations are copyrighted editions",
     "publisherUrl": "https://www.loebclassics.com/view/seneca_younger-de_brevitate_vitae/1932/pb_LCL254.287.xml",
-    "domains": ["philosophy", "decision-making"],
+    "domains": [
+      "philosophy",
+      "decision-making"
+    ],
     "difficulty": "foundational",
     "summary": "A letter-essay arguing that life feels short because it is spent on other people’s business, on luxury, and on anxieties about the future and the past. The Latin sentence at the opening — we do not have a short time, we waste much of it — is the thesis. Seneca is not offering a productivity system. He is accusing the busy of a moral confusion: they call occupation a life. The essay is short enough to read in a sitting and sharp enough to be uncomfortable if your calendar is your identity.",
-    "principles": ["Busyness is not evidence that the time was used.", "Much of a life is lived for an audience that is not even watching.", "The future and the past can both be ways of leaving the day you have."],
-    "applications": ["Audit a week for hours spent performing busyness.", "Ask which obligations are yours and which you inherited as status."],
+    "principles": [
+      "Busyness is not evidence that the time was used.",
+      "Much of a life is lived for an audience that is not even watching.",
+      "The future and the past can both be ways of leaving the day you have."
+    ],
+    "applications": [
+      "Audit a week for hours spent performing busyness.",
+      "Ask which obligations are yours and which you inherited as status."
+    ],
     "critiques": "Seneca was immensely rich and close to Nero’s power. The essay’s contempt for luxury sits awkwardly with the life. A lecture on time from a courtier is not disqualified by that, but it is not innocent either.",
-    "relatedThinkers": ["seneca"],
-    "relatedModels": ["opportunity-cost"],
-    "sources": [{"label": "De Brevitate Vitae", "detail": "Seneca, De Brevitate Vitae. The Loeb Classical Library publishes a standard modern text; the Latin is public domain.", "url": "https://www.loebclassics.com/view/seneca_younger-de_brevitate_vitae/1932/pb_LCL254.287.xml"}]
+    "relatedThinkers": [
+      "seneca"
+    ],
+    "relatedModels": [
+      "opportunity-cost"
+    ],
+    "sources": [
+      {
+        "label": "De Brevitate Vitae",
+        "detail": "Seneca, De Brevitate Vitae. The Loeb Classical Library publishes a standard modern text; the Latin is public domain.",
+        "url": "https://www.loebclassics.com/view/seneca_younger-de_brevitate_vitae/1932/pb_LCL254.287.xml"
+      }
+    ],
+    "plainWords": {
+      "meaning": "A letter-essay arguing that life feels short because it is spent on other people’s business, on luxury, and on anxieties about the future and the past. The Latin sentence at the opening — we do not have a short time, we waste much of it — is the thesis.",
+      "example": "For example, audit a week for hours spent performing busyness."
+    }
   },
   {
     "slug": "nicomachean-ethics",
@@ -57,15 +130,39 @@
     "year": "4th century BCE",
     "publisher": "W. D. Ross translation (1925) and later Oxford editions",
     "publisherUrl": "https://global.oup.com/academic/product/nicomachean-ethics-9780199213610",
-    "domains": ["philosophy", "leadership"],
+    "domains": [
+      "philosophy",
+      "leadership"
+    ],
     "difficulty": "advanced",
     "summary": "Aristotle’s inquiry into what a human life is for, and into the virtues as settled dispositions rather than one-off heroic acts. He argues that we become just by doing just things, and that practical wisdom is the capacity to find the mean in a particular situation, not a formula. The book is dense, repetitive in the way of lecture notes, and still the cleanest argument that character is trained. It is not a self-help paraphrase, and the famous line about excellence being a habit is Will Durant’s, not Aristotle’s.",
-    "principles": ["Virtue is learned by practice, not by listening.", "The mean is not mediocrity; it is the fitting act, judged by a person of practical wisdom.", "A life aimed only at pleasure or only at honour is, for Aristotle, under-described."],
-    "applications": ["Design practice, not a poster, if you want a team habit.", "Judge a policy by the character it rehearses, not only by the quarter it flatters."],
+    "principles": [
+      "Virtue is learned by practice, not by listening.",
+      "The mean is not mediocrity; it is the fitting act, judged by a person of practical wisdom.",
+      "A life aimed only at pleasure or only at honour is, for Aristotle, under-described."
+    ],
+    "applications": [
+      "Design practice, not a poster, if you want a team habit.",
+      "Judge a policy by the character it rehearses, not only by the quarter it flatters."
+    ],
     "critiques": "The politics around the Ethics excludes women and enslaved people from the full account of flourishing. A modern reader who ignores that is not being faithful. The ‘mean’ can also be misused to recommend timidity.",
-    "relatedThinkers": ["aristotle"],
-    "relatedModels": ["first-principles"],
-    "sources": [{"label": "Oxford text", "detail": "Aristotle, Nicomachean Ethics. A current student edition is the Oxford World’s Classics translation.", "url": "https://global.oup.com/academic/product/nicomachean-ethics-9780199213610"}]
+    "relatedThinkers": [
+      "aristotle"
+    ],
+    "relatedModels": [
+      "first-principles"
+    ],
+    "sources": [
+      {
+        "label": "Oxford text",
+        "detail": "Aristotle, Nicomachean Ethics. A current student edition is the Oxford World’s Classics translation.",
+        "url": "https://global.oup.com/academic/product/nicomachean-ethics-9780199213610"
+      }
+    ],
+    "plainWords": {
+      "meaning": "Aristotle’s inquiry into what a human life is for, and into the virtues as settled dispositions rather than one-off heroic acts. He argues that we become just by doing just things, and that practical wisdom is the capacity to find the mean in a particular situation, not a formula.",
+      "example": "For example, design practice, not a poster, if you want a team habit."
+    }
   },
   {
     "slug": "the-prince",
@@ -74,15 +171,40 @@
     "year": "1532",
     "publisher": "W. K. Marriott translation (1908), public domain",
     "publisherUrl": "https://www.gutenberg.org/ebooks/1232",
-    "domains": ["power", "strategy"],
+    "domains": [
+      "power",
+      "strategy"
+    ],
     "difficulty": "intermediate",
     "summary": "A short book of advice to a ruler who has to acquire and hold a state, written in the political wreckage of Machiavelli’s own career. It separates the appearance of virtue from the effect of virtue, and it prefers a cruelty that ends to a mildness that prolongs a war. It is not a cartoon of evil. It is an argument that politics has its own necessities, which moral language often disguises. Read beside the Discourses, it is less one-note than the quotation industry suggests.",
-    "principles": ["Appearances are politically real because most people never see past them.", "Fear is safer than love only under conditions Machiavelli states, and hatred is a different and fatal thing.", "Fortune can be prepared for; it cannot be abolished."],
-    "applications": ["Ask what a policy looks like to people who will never read the memo.", "Distinguish a hard decision from a humiliating one. He thought the second lost states."],
+    "principles": [
+      "Appearances are politically real because most people never see past them.",
+      "Fear is safer than love only under conditions Machiavelli states, and hatred is a different and fatal thing.",
+      "Fortune can be prepared for; it cannot be abolished."
+    ],
+    "applications": [
+      "Ask what a policy looks like to people who will never read the memo.",
+      "Distinguish a hard decision from a humiliating one. He thought the second lost states."
+    ],
     "critiques": "The book can be used to bless any cruelty. Machiavelli’s republic, in the Discourses, is a necessary corrective. Treating The Prince as a complete theory of leadership is a modern mistake.",
-    "relatedThinkers": ["machiavelli"],
-    "relatedModels": ["game-theory", "second-order-thinking"],
-    "sources": [{"label": "Marriott", "detail": "The Prince, translated by W. K. Marriott, 1908. Gutenberg ebook 1232.", "url": "https://www.gutenberg.org/ebooks/1232"}]
+    "relatedThinkers": [
+      "machiavelli"
+    ],
+    "relatedModels": [
+      "game-theory",
+      "second-order-thinking"
+    ],
+    "sources": [
+      {
+        "label": "Marriott",
+        "detail": "The Prince, translated by W. K. Marriott, 1908. Gutenberg ebook 1232.",
+        "url": "https://www.gutenberg.org/ebooks/1232"
+      }
+    ],
+    "plainWords": {
+      "meaning": "A short book of advice to a ruler who has to acquire and hold a state, written in the political wreckage of Machiavelli’s own career. It separates the appearance of virtue from the effect of virtue, and it prefers a cruelty that ends to a mildness that prolongs a war.",
+      "example": "For example, ask what a policy looks like to people who will never read the memo."
+    }
   },
   {
     "slug": "the-republic",
@@ -91,15 +213,40 @@
     "year": "c. 375 BCE",
     "publisher": "Benjamin Jowett translation, public domain",
     "publisherUrl": "https://www.gutenberg.org/ebooks/1497",
-    "domains": ["philosophy", "power"],
+    "domains": [
+      "philosophy",
+      "power"
+    ],
     "difficulty": "advanced",
     "summary": "A dialogue in which Socrates constructs a city in speech in order to see justice in a person. It contains the critique of democracy’s appetites, the education of guardians, the notorious ‘noble lie,’ and the simile of the cave. It is a work of political philosophy and of psychology at once. You do not have to accept the city to use the question: what does a soul become when it only ever gets what it shouts for?",
-    "principles": ["Justice, for Plato, is a kind of order, not a bargain.", "Unchecked appetite in a person and in a city rhyme.", "Education is the turning of attention, not the stuffing of opinions."],
-    "applications": ["Use the cave as a test of your information diet: what have you only ever seen as a shadow?", "Notice when a team wants a guardian class that is never itself governed."],
+    "principles": [
+      "Justice, for Plato, is a kind of order, not a bargain.",
+      "Unchecked appetite in a person and in a city rhyme.",
+      "Education is the turning of attention, not the stuffing of opinions."
+    ],
+    "applications": [
+      "Use the cave as a test of your information diet: what have you only ever seen as a shadow?",
+      "Notice when a team wants a guardian class that is never itself governed."
+    ],
     "critiques": "The political programme is authoritarian, and Popper’s attack in The Open Society and Its Enemies is still worth reading against any cozy reading of Plato. The dialogue form also means Socrates’ opponents are often weak.",
-    "relatedThinkers": ["plato", "socrates"],
-    "relatedModels": ["first-principles"],
-    "sources": [{"label": "Jowett", "detail": "Plato, The Republic, translated by Benjamin Jowett. Gutenberg ebook 1497.", "url": "https://www.gutenberg.org/ebooks/1497"}]
+    "relatedThinkers": [
+      "plato",
+      "socrates"
+    ],
+    "relatedModels": [
+      "first-principles"
+    ],
+    "sources": [
+      {
+        "label": "Jowett",
+        "detail": "Plato, The Republic, translated by Benjamin Jowett. Gutenberg ebook 1497.",
+        "url": "https://www.gutenberg.org/ebooks/1497"
+      }
+    ],
+    "plainWords": {
+      "meaning": "A dialogue in which Socrates constructs a city in speech in order to see justice in a person. It contains the critique of democracy’s appetites, the education of guardians, the notorious ‘noble lie,’ and the simile of the cave.",
+      "example": "For example, use the cave as a test of your information diet: what have you only ever seen as a shadow?"
+    }
   },
   {
     "slug": "tao-te-ching",
@@ -108,15 +255,38 @@
     "year": "c. 4th century BCE, compiled",
     "publisher": "James Legge translation, public domain",
     "publisherUrl": "https://www.gutenberg.org/ebooks/216",
-    "domains": ["philosophy"],
+    "domains": [
+      "philosophy"
+    ],
     "difficulty": "intermediate",
     "summary": "A short, paradoxical classic of Daoism. It praises the kind of power that does not announce itself, the usefulness of what is empty — the hub, the room, the valley — and a ruler who does not exhaust the people with cleverness. Legge’s English is old and checkable. The book is constantly misread as passivity. It is more like a warning against forced action that creates the resistance it then has to crush.",
-    "principles": ["Emptiness can be the useful part of a structure.", "Excessive interference produces the disorder it claims to cure.", "Knowing oneself is a different achievement from managing others."],
-    "applications": ["Before adding a control, ask what the control will make people hide.", "Leave slack in a system on purpose, and call it design rather than waste."],
+    "principles": [
+      "Emptiness can be the useful part of a structure.",
+      "Excessive interference produces the disorder it claims to cure.",
+      "Knowing oneself is a different achievement from managing others."
+    ],
+    "applications": [
+      "Before adding a control, ask what the control will make people hide.",
+      "Leave slack in a system on purpose, and call it design rather than waste."
+    ],
     "critiques": "The text is composite, the author is uncertain, and translations diverge sharply. A management reading that turns ‘wu wei’ into ‘don’t have a plan’ is a misuse. The book also offers little help with institutions that must be explicit.",
-    "relatedThinkers": ["lao-tzu"],
-    "relatedModels": ["systems-thinking"],
-    "sources": [{"label": "Legge", "detail": "The Tao Teh King, translated by James Legge. Gutenberg ebook 216.", "url": "https://www.gutenberg.org/ebooks/216"}]
+    "relatedThinkers": [
+      "lao-tzu"
+    ],
+    "relatedModels": [
+      "systems-thinking"
+    ],
+    "sources": [
+      {
+        "label": "Legge",
+        "detail": "The Tao Teh King, translated by James Legge. Gutenberg ebook 216.",
+        "url": "https://www.gutenberg.org/ebooks/216"
+      }
+    ],
+    "plainWords": {
+      "meaning": "A short, paradoxical classic of Daoism. It praises the kind of power that does not announce itself, the usefulness of what is empty — the hub, the room, the valley — and a ruler who does not exhaust the people with cleverness.",
+      "example": "For example, before adding a control, ask what the control will make people hide."
+    }
   },
   {
     "slug": "the-analects",
@@ -125,14 +295,38 @@
     "year": "Warring States period compilation",
     "publisher": "James Legge translation, public domain",
     "publisherUrl": "https://www.gutenberg.org/ebooks/4094",
-    "domains": ["philosophy", "leadership"],
+    "domains": [
+      "philosophy",
+      "leadership"
+    ],
     "difficulty": "intermediate",
     "summary": "Brief records of Confucius and his students on learning, ritual, filial duty, and government by example. The ethical core includes a negative form of the golden rule: do not do to others what you do not want done to you. Learning without reflection, and reflection without learning, are both named as failures. The book is not a system. It is a set of pressures on anyone who wants authority without cultivation.",
-    "principles": ["Authority without self-cultivation is a costume.", "Reciprocity is a practical test, not a feeling.", "Ritual is a way of making respect visible and repeatable."],
-    "applications": ["Pair every training programme with a demand that people think, not only comply.", "Use the reciprocity test on a policy before you announce it."],
+    "principles": [
+      "Authority without self-cultivation is a costume.",
+      "Reciprocity is a practical test, not a feeling.",
+      "Ritual is a way of making respect visible and repeatable."
+    ],
+    "applications": [
+      "Pair every training programme with a demand that people think, not only comply.",
+      "Use the reciprocity test on a policy before you announce it."
+    ],
     "critiques": "The Analects can be read as a defence of hierarchy and filial obedience that leaves little room for dissent. Twentieth-century political uses of Confucius, in more than one direction, should make a reader cautious about any state that claims him.",
-    "relatedThinkers": ["confucius"],
-    "relatedModels": ["hanlons-razor"],
-    "sources": [{"label": "Legge", "detail": "The Analects, translated by James Legge. Gutenberg ebook 4094.", "url": "https://www.gutenberg.org/ebooks/4094"}]
+    "relatedThinkers": [
+      "confucius"
+    ],
+    "relatedModels": [
+      "hanlons-razor"
+    ],
+    "sources": [
+      {
+        "label": "Legge",
+        "detail": "The Analects, translated by James Legge. Gutenberg ebook 4094.",
+        "url": "https://www.gutenberg.org/ebooks/4094"
+      }
+    ],
+    "plainWords": {
+      "meaning": "Brief records of Confucius and his students on learning, ritual, filial duty, and government by example. The ethical core includes a negative form of the golden rule: do not do to others what you do not want done to you.",
+      "example": "For example, pair every training programme with a demand that people think, not only comply."
+    }
   }
 ]

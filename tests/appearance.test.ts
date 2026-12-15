@@ -63,6 +63,13 @@ test("a profile remembers the card and how the day arrives", () => {
   const fresh = defaultProfile();
   assert.equal(fresh.cardTheme, "private-invitation");
   assert.equal(fresh.deliveryChoice, "notification");
+  assert.equal(fresh.fontStyle, "classic");
+  assert.equal(fresh.textSize, "standard");
+  assert.equal(fresh.cardFinish, "gold");
+  const tuned = parseProfile({ fontStyle: "clean", textSize: "large", cardFinish: "none" });
+  assert.equal(tuned.fontStyle, "clean");
+  assert.equal(tuned.textSize, "large");
+  assert.equal(tuned.cardFinish, "none");
   const saved = parseProfile({ cardTheme: "grove", deliveryChoice: "both" });
   assert.equal(saved.cardTheme, "grove");
   assert.equal(saved.deliveryChoice, "both");

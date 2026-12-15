@@ -7,6 +7,7 @@ export function PreferenceFields({
   timezone,
   deliveryTime,
   thinkers,
+  pushConfigured = false,
 }: {
   profile: Profile;
   timezone: string;
@@ -56,6 +57,9 @@ export function PreferenceFields({
         </select>
       </label>
       <input type="hidden" name="cardTheme" value={profile.cardTheme} />
+      <input type="hidden" name="fontStyle" value={profile.fontStyle} />
+      <input type="hidden" name="textSize" value={profile.textSize} />
+      <input type="hidden" name="cardFinish" value={profile.cardFinish} />
       <DeliverySelect defaultValue={profile.deliveryChoice} configured={Boolean(pushConfigured)} />
       <MorningNote configured={Boolean(pushConfigured)} />
       <p className="small muted">On the phone, add the Mind Capital widget from your home screen.</p>

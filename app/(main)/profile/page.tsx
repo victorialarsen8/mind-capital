@@ -1,5 +1,6 @@
+import { PhotoField } from "@/components/portrait";
 import { ProfileForms } from "@/components/profile-forms";
-import { Crest } from "@/components/shell";
+import { hasAvatar } from "@/lib/avatar";
 import { MemberNav } from "@/components/section-nav";
 import { integrationStatus } from "@/lib/config";
 import { requireUser } from "@/lib/guard";
@@ -11,6 +12,7 @@ export const dynamic = "force-dynamic";
 export default async function ProfilePage() {
   const user = await requireUser();
   const thinkers = (await listThinkers()).map((thinker) => ({ slug: thinker.slug, name: thinker.name }));
+  const photo = await hasAvatar(user.id);
   const status = integrationStatus();
   const notices: string[] = [];
   if (!status.email) notices.push("Email is not connected yet.");
@@ -19,7 +21,7 @@ export default async function ProfilePage() {
     <div className="page">
       <MemberNav />
       <article className="member-card">
-        <Crest size={36} />
+        <PhotoField name={user.name} hasPhoto={photo} />
         <div>
           <p className="member-name">{user.name}</p>
           <p className="small muted">Member {memberNumber(user.id)}</p>

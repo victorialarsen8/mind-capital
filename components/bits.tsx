@@ -1,6 +1,8 @@
 import type { ReactNode } from "react";
 import { certaintyLabel, quoteLabel, verificationLabel } from "@/lib/labels";
 
+export { SearchForm } from "@/components/search-form";
+
 export function Sources({ sources, heading = "Sources and references" }: { sources: { label: string; detail: string; url?: string }[]; heading?: string | null }) {
   if (!sources?.length) return null;
   return (
@@ -33,18 +35,6 @@ export function Verification({ quoteType, certainty, status, source }: { quoteTy
       {source ? <p>{source}</p> : null}
       {banner ? <p>{banner}</p> : null}
     </details>
-  );
-}
-
-export function SearchForm({ placeholder, value }: { placeholder: string; value?: string }) {
-  return (
-    <form className="row" method="get">
-      <label style={{ flex: 1 }}>
-        Search
-        <input type="search" name="q" defaultValue={value} placeholder={placeholder} />
-      </label>
-      <button className="btn" type="submit">Search</button>
-    </form>
   );
 }
 

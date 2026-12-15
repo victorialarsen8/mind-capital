@@ -1,12 +1,516 @@
 [
-  {"slug":"benjamin-graham","name":"Benjamin Graham","epithet":"The teacher who separated investment from speculation","era":"1894–1976","region":"United States","domains":["investing"],"bio":"Graham wrote the books that taught security analysis as a discipline with a margin of safety. Buffett was his student and spent a career both using him and outgrowing the cheapest version of his screens.","background":"He taught at Columbia, worked through the 1929 crash, and published Security Analysis with David Dodd and then The Intelligent Investor. The crash is the biography inside the method.","principles":["Price and value are different questions.","The margin of safety is a cushion against being wrong.","The investor’s chief enemy is often himself."],"achievements":["Made financial analysis a teachable craft rather than a tip.","The margin of safety remains the cleanest sentence in the field."],"failures":["Mechanical net-net screens belonged to a market that has partly disappeared.","He can be read as a brake only, which misses the later lesson Buffett drew about quality."],"contributions":"He gave ordinary investors a way to refuse a story. That refusal is the contribution, more than any formula.","quotations":[{"text":"The investor's chief problem — and even his worst enemy — is likely to be himself.","source":"Benjamin Graham, The Intelligent Investor.","certainty":"verified","quoteType":"direct"}],"books":["The Intelligent Investor","Security Analysis"],"criticism":"A discount to a fantasy is not a Graham margin. People use his name to bless purchases he would not have recognised. Read the chapter, not the aura.","modernLessons":"Write what you can lose if your thesis is decent and still wrong. If the answer is ‘the position,’ you do not have a margin of safety. You have a hope.","sources":[{"label":"Harper","detail":"The Intelligent Investor.","url":"https://www.harpercollins.com/products/the-intelligent-investor-rev-ed-benjamin-graham"}]},
-  {"slug":"daniel-kahneman","name":"Daniel Kahneman","epithet":"The psychologist who made error measurable","era":"1934–2024","region":"Israel and the United States","domains":["psychology","judgment"],"bio":"With Amos Tversky, Kahneman built the research programme behind heuristics and prospect theory, then spent Thinking, Fast and Slow telling the rest of us what it meant. He was unusually willing, later, to say which findings had weakened.","background":"A Nobel laureate in economics despite being a psychologist, he worked on attention, judgment, and well-being. Tversky died in 1996. The joint work is the centre; the later book is the door.","principles":["Ease is not evidence.","Losses loom larger than equivalent gains, in the prospect-theory finding.","Expert intuition is trustworthy only in regular environments with fast feedback."],"achievements":["Prospect theory changed how economics could talk about choice.","He made bias a subject for operators, not only for laboratories, while marking the limits of that translation."],"failures":["Thinking, Fast and Slow cites priming studies he later treated as much weaker. The correction is part of his record and should be part of yours.","The two-system language is a teaching device that readers keep mistaking for brain parts."],"contributions":"He gave decision-makers a way to distrust their fluency without distrusting every piece of experience. That distinction, worked out with Gary Klein, is as important as the list of biases.","quotations":[{"text":"Nothing in life is as important as you think it is, while you are thinking about it.","source":"Daniel Kahneman, Thinking, Fast and Slow (2011), on the focusing illusion.","certainty":"verified","quoteType":"direct"}],"books":["Thinking, Fast and Slow","Judgment Under Uncertainty, with Tversky and Slovic"],"criticism":"A bias checklist can become a way to win arguments. Kahneman’s own standard was a better test, not a label. Replication trouble is real. Do not quote a 2011 page as if the literature froze there.","modernLessons":"When a conclusion feels smooth, design the observation that would embarrass it. Fluency is the cue that the slow system was not invited.","sources":[{"label":"FSG","detail":"Thinking, Fast and Slow.","url":"https://us.macmillan.com/books/9780374533557/thinkingfastandslow"}]},
-  {"slug":"viktor-frankl","name":"Viktor E. Frankl","epithet":"A psychiatrist who would not let suffering become a slogan","era":"1905–1997","region":"Vienna","domains":["psychotherapy","meaning"],"bio":"Frankl survived the Nazi camps and wrote Man’s Search for Meaning, then spent decades teaching logotherapy: a will to meaning as a clinical idea. The book is constantly softened into optimism. The camps are not a backdrop.","background":"A Viennese neurologist and psychiatrist, he was deported, lost his family, and after the war led the Vienna neurological policlinic. The theoretical chapter of the book is not the same thing as the testimony, and both need to be read as what they are.","principles":["When a situation cannot be changed, a stance toward it remains.","Meaning is not comfort, and suffering is not automatically a lesson.","A why, borrowed here from Nietzsche, can reorganise endurance. He says he is quoting."],"achievements":["Put the question of meaning into clinical conversation without pretending it was a technique that dissolves horror.","The testimony remains a primary document of the camps, alongside many others that do not say the same thing."],"failures":["Readers use him to tell other people that their pain has a purpose. That is a misuse.","Logotherapy is not a settled science, and a single survivor’s interpretation is not every survivor’s."],"contributions":"He insisted that the last human freedom he had seen was the choice of stance. The sentence is famous because the condition was extreme. It does not make ordinary inconvenience a camp.","quotations":[{"text":"Everything can be taken from a man but one thing: the last of the human freedoms — to choose one's attitude in any given set of circumstances, to choose one's own way.","source":"Viktor E. Frankl, Man’s Search for Meaning (1946 and later Beacon editions).","certainty":"verified","quoteType":"direct"}],"books":["Man's Search for Meaning"],"criticism":"Do not prescribe this book at someone in fresh grief. The argument was earned in a specific hell. Borrowing its authority for a corporate resilience campaign is obscene.","modernLessons":"Ask what a hard role is for, if it is for anything. If you cannot say, do not invent a redemption. Frankl’s respect for meaning included the right not to counterfeit it.","sources":[{"label":"Beacon","detail":"Man’s Search for Meaning.","url":"https://www.beacon.org/Mans-Search-for-Meaning-P1633.aspx"}]},
-  {"slug":"nassim-taleb","name":"Nassim Nicholas Taleb","epithet":"A trader-philosopher of ruin, volatility, and unearned confidence","era":"born 1960","region":"Lebanon, France, and the United States","domains":["risk","probability"],"bio":"Taleb has argued, across a series of books, that rare events dominate some domains, that payoff shapes matter more than narratives, and that people who do not bear downside should be discounted. He is as easy to imitate badly as he is hard to ignore.","background":"A former options trader who became an essayist and researcher. Fooled by Randomness, The Black Swan, Antifragile, and Skin in the Game are one project. The tone is part of the method and part of the problem.","principles":["In some domains a single event dominates the total. Do not average it away.","Wind puts a candle out and feeds a fire. Exposure to volatility is not one thing.","Advice without downside is cheap."],"achievements":["Forced finance and policy readers to talk about tails and fragility in public.","Optionality and via negativa are usable even if you reject the feuds."],"failures":["The attacks on whole fields are often broader than the evidence, and specialists have answered.","‘Antifragile’ is now a costume. He is partly responsible for a vocabulary that outran its tests."],"contributions":"He made ruin a separate category from variance. That single distinction changes leverage, concentration, and whose forecast you trust.","quotations":[{"text":"Wind extinguishes a candle and energizes fire.","source":"Nassim Nicholas Taleb, Antifragile (Random House, 2012), the book’s opening image. The following sentences apply it to randomness.","certainty":"verified","quoteType":"direct"}],"books":["Antifragile","The Black Swan","Skin in the Game"],"criticism":"Read him for the shape of payoffs, then read a critic on the particular science he is dismissing. A fan who only collects the insults has learned the least interesting part.","modernLessons":"Write the loss you cannot cap before you write the expected value. If nobody in the room bears that loss, you are not deciding. You are transferring.","sources":[{"label":"Random House","detail":"Antifragile (2012).","url":"https://www.penguinrandomhouse.com/books/176227/antifragile-by-nassim-nicholas-taleb/"}]},
-  {"slug":"ada-lovelace","name":"Ada Lovelace","epithet":"The writer who saw a calculating engine as more than arithmetic","era":"1815–1852","region":"England","domains":["mathematics","computing"],"bio":"Augusta Ada King, Countess of Lovelace, translated and annotated Menabrea’s account of Charles Babbage’s Analytical Engine. Her notes, especially Note G, see that a machine manipulating symbols might weave patterns other than numbers. That is the contribution. The myth of her as a lone inventor of the computer is not.","background":"Byron’s daughter, trained in mathematics against the grain of her class and gender, she worked with Babbage and died young. The notes of 1843 are the text. Later reputations have both recovered her and over-claimed her.","principles":["A machine’s reach depends on what we can express as operations, not only on what we first had in mind.","Notation is a creative act.","Credit should follow the document, not the legend."],"achievements":["Note G is a real landmark in the prehistory of computing.","She made the Jacquard loom a serious analogy for programmed pattern, in her own prose."],"failures":["She did not build the Engine. Babbage’s machine was not completed as imagined. A partnership can be told so that either name disappears; both distortions happen.","Ill health, debt, and gambling are part of the life and are not redeemed by the notes."],"contributions":"She widened the question from calculation to symbolic operation. Every later argument about what computers are for still passes that widening.","quotations":[{"text":"The Analytical Engine weaves algebraical patterns just as the Jacquard-loom weaves flowers and leaves.","source":"Ada Lovelace, Note G to her translation of L. F. Menabrea, 1843.","certainty":"verified","quoteType":"direct"}],"books":["Sketch of the Analytical Engine, notes (1843)"],"criticism":"Use the notes. Do not use her as a mascot who saves a panel from having to be specific. The algebraical-patterns sentence is hers; the rest of the myth needs a historian.","modernLessons":"When you say what a system is for, ask what other patterns the same operations could weave. Most strategies describe the flower they want and never notice they have built a loom.","sources":[{"label":"Note G, 1843","detail":"The notes are public domain and widely reproduced from the 1843 Scientific Memoirs text."}]},
-  {"slug":"elinor-ostrom","name":"Elinor Ostrom","epithet":"The political economist who showed commons are governable","era":"1933–2012","region":"United States","domains":["institutions","economics"],"bio":"Ostrom studied how communities actually manage shared resources — fisheries, forests, irrigation — without assuming that only the state or only the market can prevent ruin. In 2009 she shared the Nobel memorial prize in economics. Governing the Commons is the book.","background":"She worked for decades at Indiana University, often with Vincent Ostrom, building a workshop style of research: rules, case by case, rather than one tragedy told in advance.","principles":["‘The commons’ is not one problem. Rules, boundaries, and monitoring change the outcome.","People can design institutions. They are not only the prisoners of a dilemma.","Local knowledge is evidence, not colour."],"achievements":["Overturned the lazy reading of the tragedy of the commons as destiny.","Gave policy a vocabulary of design principles drawn from real communities, not from a blackboard alone."],"failures":["Her cases are not a claim that every community succeeds, or that local control is always just. Power inside a commons can be ugly.","The design principles became a checklist, which is a fate she would have recognised as a loss of the method."],"contributions":"She made institutional detail respectable. That is a gift to anyone whose strategy slide says ‘alignment’ where a rule should be.","quotations":[{"text":"Shared resources are not doomed. Outcomes depend on the rules people can actually monitor and enforce, which Ostrom documented rather than assumed.","source":"A sourced principle from Elinor Ostrom, Governing the Commons (Cambridge University Press, 1990). Not a single aphorism.","certainty":"verified","quoteType":"principle"}],"books":["Governing the Commons"],"criticism":"Do not cite her against all regulation or for all localism. She was a student of fit. A firm that says ‘we are a commons’ and has no boundary or sanction has not read her.","modernLessons":"If a shared thing is being ruined — attention, a codebase, a customer promise — write the rule, who monitors it, and the sanction. Hope is not an institution.","sources":[{"label":"Cambridge","detail":"Governing the Commons (1990).","url":"https://www.cambridge.org/core/books/governing-the-commons/7AB7AE11BADA84409C34815CC288CD79"}]},
-  {"slug":"chimamanda-ngozi-adichie","name":"Chimamanda Ngozi Adichie","epithet":"A novelist who showed how a single story flattens a person","era":"born 1977","region":"Nigeria and the United States","domains":["literature","culture"],"bio":"Adichie is a novelist — Purple Hibiscus, Half of a Yellow Sun, Americanah — who also gave the 2009 TED talk ‘The Danger of a Single Story.’ The talk is not a substitute for the novels. It is a precise account of how power and repetition produce a story that is not false so much as incomplete.","background":"She grew up in Nsukka, studied in the United States, and has written fiction, essays, and the pamphlet-length We Should All Be Feminists. The novels are the achievement. The talk is the door many readers use, and then fail to walk through.","principles":["A single story is dangerous because it is incomplete, not only because it may be untrue.","Who tells a story, and how often, is a question of power.","Fiction is a way of restoring the thickness a headline removes."],"achievements":["Half of a Yellow Sun is a major novel of the Biafran war.","The single-story argument gave a generation a tool that is harder to misuse than most TED lines, if one actually uses it."],"failures":["The talk circulates more easily than the novels, which reverses her own warning about thin stories.","Public controversy around later remarks is part of a living writer’s record. A tool can be right when its author is being argued with."],"contributions":"She made ‘incomplete’ a more useful accusation than ‘untrue.’ Stereotypes often survive fact-checking because they were never the whole claim.","quotations":[{"text":"The single story creates stereotypes, and the problem with stereotypes is not that they are untrue, but that they are incomplete.","source":"Chimamanda Ngozi Adichie, ‘The Danger of a Single Story,’ TED, 2009.","certainty":"verified","quoteType":"direct"}],"books":["Half of a Yellow Sun","Americanah","We Should All Be Feminists"],"criticism":"Do not put the TED line on a wall and keep a single story of your customer, your colleague, or a whole country. The sentence is a test of your own narration.","modernLessons":"When you brief a market or a person, ask which story you have repeated until the other stories became invisible. Add one you cannot use as a moral.","sources":[{"label":"TED 2009","detail":"‘The Danger of a Single Story.’","url":"https://www.ted.com/talks/chimamanda_ngozi_adichie_the_danger_of_a_single_story"}]},
-  {"slug":"jeff-bezos","name":"Jeff Bezos","epithet":"A founder who wrote the operating letters himself","era":"born 1964","region":"United States","domains":["strategy","operations"],"bio":"Bezos founded Amazon and, for years, the annual shareholder letter was the clearest public statement of how he wanted the company thought about: long term, customers, and a refusal of ‘Day 2.’ The letters are the text. The labour, tax, and market-power arguments about Amazon are the necessary other text.","background":"He left a hedge fund, started the bookstore in 1994, and expanded into a logistics and cloud company whose shape was not obvious at the start. The 1997 letter is attached to later ones on purpose. Read that choice as rhetoric and as a real constraint he kept reprinting.","principles":["It is all about the long term — the 1997 letter’s own heading.","Day 2, in the 2016 letter, is stasis on the way to irrelevance.","Type 1 decisions are hard to reverse. Type 2 decisions should not be run like Type 1. The 2015 letter draws that line."],"achievements":["Built a company that changed retail logistics and, through AWS, the default infrastructure of a great deal of the internet.","Left a sequence of letters specific enough to argue with, which is rarer than a vision statement."],"failures":["Warehouse pace, competitive conduct, and the concentration of power are documented controversies, not side notes.","The letters are a founder’s account. They are not a social audit, and quoting them as one is a mistake."],"contributions":"He made long-termism operational: which metrics, which decisions are reversible, which habits count as Day 2. The words are easy. The distinction is the contribution.","quotations":[{"text":"Day 2 is stasis. Followed by irrelevance. Followed by excruciating, painful decline. Followed by death. And that is why it is always Day 1.","source":"Jeff Bezos, Amazon shareholder letter, 2016.","certainty":"verified","quoteType":"direct"}],"books":["The shareholder letters, collected in various editions. Start with 1997 and 2016."],"criticism":"Day 1 can become a whip. A culture that calls exhaustion a customer obsession has left the letter and entered a different moral world. Argue with the record, not only with the prose.","modernLessons":"Separate the decisions you can undo this quarter from the ones you cannot. Speed belongs to the first. Ceremony, if anywhere, belongs to the second. That is the usable Bezos, and it does not require his politics.","sources":[{"label":"Amazon 2016 letter","detail":"Shareholder letters published by Amazon.","url":"https://ir.aboutamazon.com/annual-reports-proxies-and-shareholder-letters/default.aspx"}]},
-  {"slug":"richard-feynman","name":"Richard P. Feynman","epithet":"A physicist with a low tolerance for self-deception","era":"1918–1988","region":"United States","domains":["physics","method"],"bio":"Feynman remade parts of quantum electrodynamics, taught like a man who wanted you to see the trick, and used the 1986 Challenger inquiry to show what happens when an institution cannot say what it knows. The Cargo Cult address is the short ethic.","background":"He worked on the Manhattan Project, taught at Caltech, and became a public figure through lectures and two volumes of anecdotes that are charming and incomplete. The physics is the work. The anecdotes are a persona.","principles":["You must not fool yourself, and you are the easiest person to fool.","If you cannot build it or compute it, be careful what you claim to understand.","A pleasant explanation that cannot be checked is not yet science."],"achievements":["Nobel work on quantum electrodynamics, shared with Schwinger and Tomonaga.","The Challenger appendix is a model of how to explain a technical failure without mystique."],"failures":["The anecdotal books sand the edges of a person, including his conduct toward other people. Charm is not a peer review.","‘Cargo cult’ is a phrase with its own colonial history. The 1974 point about fake rigour survives; the metaphor deserves care."],"contributions":"He made integrity a methodological demand: report the thing that does not fit. Institutions fail, in his account, when status outranks that demand.","quotations":[{"text":"The first principle is that you must not fool yourself — and you are the easiest person to fool.","source":"Richard Feynman, ‘Cargo Cult Science,’ Caltech commencement address, 1974.","certainty":"verified","quoteType":"direct"}],"books":["Surely You're Joking, Mr. Feynman","The Feynman Lectures on Physics","The 1974 Cargo Cult Science address"],"criticism":"Do not borrow the bongo-playing genius to avoid the discipline. The address is about results that do not replicate and about honesty in reporting. A founder who ‘speaks like Feynman’ and hides the failed test has inverted him.","modernLessons":"In the next review, include the result that hurts the story, in the same size type as the result that helps it. That is the whole teaching, and it is enough.","sources":[{"label":"Caltech 1974","detail":"Cargo Cult Science, published in Engineering and Science, June 1974."}]},
-  {"slug":"indra-nooyi","name":"Indra Nooyi","epithet":"A chief executive who tried to hold performance and purpose in one sentence","era":"born 1955","region":"India and the United States","domains":["leadership","strategy"],"bio":"Nooyi was chief executive of PepsiCo from 2006 to 2018 and made ‘Performance with Purpose’ the company’s public strategy: growth alongside shifts in portfolio, water, and packaging. The record is mixed, specific, and more interesting than the keynote version.","background":"She grew up in Madras, studied in India and at Yale, and rose through strategy roles before the top job. My Life in Full is her account. It is a memoir, so it is a source and a defence.","principles":["A large food company cannot pretend the health and environmental consequences of the portfolio are someone else’s subject.","Performance without a purpose she was willing to name looked, to her, like a weaker long-term strategy.","Representation at the top is not a vibe. It changes which costs are visible."],"achievements":["Shifted PepsiCo’s public portfolio and its stated environmental targets while holding a global operator’s job.","She made the tradeoff discussable inside a company whose profits were tied to products critics were attacking."],"failures":["PepsiCo remained a company built substantially on salty snacks and sweet drinks. Critics argued the purpose language outran the mix.","A memoir will underweight the people who lost arguments. Read the financials and the critics beside it."],"contributions":"She showed that ‘purpose’ inside a real P&L is a portfolio argument, not a foundation. That is a higher standard than the word usually gets, and she can still be judged by it.","quotations":[{"text":"Performance with Purpose was Nooyi’s name for a strategy that tried to keep financial results and long-term social costs in the same conversation. It is a programme, not a proverb.","source":"PepsiCo strategy under Indra Nooyi, 2006–2018, described in company reporting and in her memoir My Life in Full.","certainty":"verified","quoteType":"principle"}],"books":["My Life in Full"],"criticism":"Purpose language is cheap, and PepsiCo’s critics were not imaginary. Judge the portfolio shift, the targets, and what did not move. Do not judge the adjectives.","modernLessons":"If you attach a social aim to a business, name the product or cost that will actually change, and the year. Otherwise you have a speech she spent a decade trying to be more than.","sources":[{"label":"PepsiCo reporting","detail":"Company annual reports through her tenure, plus My Life in Full (Portfolio, 2021)."}]}
+  {
+    "slug": "benjamin-graham",
+    "name": "Benjamin Graham",
+    "epithet": "The teacher who separated investment from speculation",
+    "era": "1894–1976",
+    "region": "United States",
+    "domains": [
+      "investing"
+    ],
+    "bio": "Graham wrote the books that taught security analysis as a discipline with a margin of safety. Buffett was his student and spent a career both using him and outgrowing the cheapest version of his screens.",
+    "background": "He taught at Columbia, worked through the 1929 crash, and published Security Analysis with David Dodd and then The Intelligent Investor. The crash is the biography inside the method.",
+    "principles": [
+      "Price and value are different questions.",
+      "The margin of safety is a cushion against being wrong.",
+      "The investor’s chief enemy is often himself."
+    ],
+    "achievements": [
+      "Made financial analysis a teachable craft rather than a tip.",
+      "The margin of safety remains the cleanest sentence in the field."
+    ],
+    "failures": [
+      "Mechanical net-net screens belonged to a market that has partly disappeared.",
+      "He can be read as a brake only, which misses the later lesson Buffett drew about quality."
+    ],
+    "contributions": "He gave ordinary investors a way to refuse a story. That refusal is the contribution, more than any formula.",
+    "quotations": [
+      {
+        "text": "The investor's chief problem — and even his worst enemy — is likely to be himself.",
+        "source": "Benjamin Graham, The Intelligent Investor.",
+        "certainty": "verified",
+        "quoteType": "direct"
+      }
+    ],
+    "books": [
+      "The Intelligent Investor",
+      "Security Analysis"
+    ],
+    "criticism": "A discount to a fantasy is not a Graham margin. People use his name to bless purchases he would not have recognised. Read the chapter, not the aura.",
+    "modernLessons": "Write what you can lose if your thesis is decent and still wrong. If the answer is ‘the position,’ you do not have a margin of safety. You have a hope.",
+    "sources": [
+      {
+        "label": "Harper",
+        "detail": "The Intelligent Investor.",
+        "url": "https://www.harpercollins.com/products/the-intelligent-investor-rev-ed-benjamin-graham"
+      }
+    ],
+    "plainWords": {
+      "meaning": "Graham wrote the books that taught security analysis as a discipline with a margin of safety. Buffett was his student and spent a career both using him and outgrowing the cheapest version of his screens.",
+      "example": "For example, write what you can lose if your thesis is decent and still wrong."
+    }
+  },
+  {
+    "slug": "daniel-kahneman",
+    "name": "Daniel Kahneman",
+    "epithet": "The psychologist who made error measurable",
+    "era": "1934–2024",
+    "region": "Israel and the United States",
+    "domains": [
+      "psychology",
+      "judgment"
+    ],
+    "bio": "With Amos Tversky, Kahneman built the research programme behind heuristics and prospect theory, then spent Thinking, Fast and Slow telling the rest of us what it meant. He was unusually willing, later, to say which findings had weakened.",
+    "background": "A Nobel laureate in economics despite being a psychologist, he worked on attention, judgment, and well-being. Tversky died in 1996. The joint work is the centre; the later book is the door.",
+    "principles": [
+      "Ease is not evidence.",
+      "Losses loom larger than equivalent gains, in the prospect-theory finding.",
+      "Expert intuition is trustworthy only in regular environments with fast feedback."
+    ],
+    "achievements": [
+      "Prospect theory changed how economics could talk about choice.",
+      "He made bias a subject for operators, not only for laboratories, while marking the limits of that translation."
+    ],
+    "failures": [
+      "Thinking, Fast and Slow cites priming studies he later treated as much weaker. The correction is part of his record and should be part of yours.",
+      "The two-system language is a teaching device that readers keep mistaking for brain parts."
+    ],
+    "contributions": "He gave decision-makers a way to distrust their fluency without distrusting every piece of experience. That distinction, worked out with Gary Klein, is as important as the list of biases.",
+    "quotations": [
+      {
+        "text": "Nothing in life is as important as you think it is, while you are thinking about it.",
+        "source": "Daniel Kahneman, Thinking, Fast and Slow (2011), on the focusing illusion.",
+        "certainty": "verified",
+        "quoteType": "direct"
+      }
+    ],
+    "books": [
+      "Thinking, Fast and Slow",
+      "Judgment Under Uncertainty, with Tversky and Slovic"
+    ],
+    "criticism": "A bias checklist can become a way to win arguments. Kahneman’s own standard was a better test, not a label. Replication trouble is real. Do not quote a 2011 page as if the literature froze there.",
+    "modernLessons": "When a conclusion feels smooth, design the observation that would embarrass it. Fluency is the cue that the slow system was not invited.",
+    "sources": [
+      {
+        "label": "FSG",
+        "detail": "Thinking, Fast and Slow.",
+        "url": "https://us.macmillan.com/books/9780374533557/thinkingfastandslow"
+      }
+    ],
+    "plainWords": {
+      "meaning": "With Amos Tversky, Kahneman built the research programme behind heuristics and prospect theory, then spent Thinking, Fast and Slow telling the rest of us what it meant. He was unusually willing, later, to say which findings had weakened.",
+      "example": "For example, when a conclusion feels smooth, design the observation that would embarrass it."
+    }
+  },
+  {
+    "slug": "viktor-frankl",
+    "name": "Viktor E. Frankl",
+    "epithet": "A psychiatrist who would not let suffering become a slogan",
+    "era": "1905–1997",
+    "region": "Vienna",
+    "domains": [
+      "psychotherapy",
+      "meaning"
+    ],
+    "bio": "Frankl survived the Nazi camps and wrote Man’s Search for Meaning, then spent decades teaching logotherapy: a will to meaning as a clinical idea. The book is constantly softened into optimism. The camps are not a backdrop.",
+    "background": "A Viennese neurologist and psychiatrist, he was deported, lost his family, and after the war led the Vienna neurological policlinic. The theoretical chapter of the book is not the same thing as the testimony, and both need to be read as what they are.",
+    "principles": [
+      "When a situation cannot be changed, a stance toward it remains.",
+      "Meaning is not comfort, and suffering is not automatically a lesson.",
+      "A why, borrowed here from Nietzsche, can reorganise endurance. He says he is quoting."
+    ],
+    "achievements": [
+      "Put the question of meaning into clinical conversation without pretending it was a technique that dissolves horror.",
+      "The testimony remains a primary document of the camps, alongside many others that do not say the same thing."
+    ],
+    "failures": [
+      "Readers use him to tell other people that their pain has a purpose. That is a misuse.",
+      "Logotherapy is not a settled science, and a single survivor’s interpretation is not every survivor’s."
+    ],
+    "contributions": "He insisted that the last human freedom he had seen was the choice of stance. The sentence is famous because the condition was extreme. It does not make ordinary inconvenience a camp.",
+    "quotations": [
+      {
+        "text": "Everything can be taken from a man but one thing: the last of the human freedoms — to choose one's attitude in any given set of circumstances, to choose one's own way.",
+        "source": "Viktor E. Frankl, Man’s Search for Meaning (1946 and later Beacon editions).",
+        "certainty": "verified",
+        "quoteType": "direct"
+      }
+    ],
+    "books": [
+      "Man's Search for Meaning"
+    ],
+    "criticism": "Do not prescribe this book at someone in fresh grief. The argument was earned in a specific hell. Borrowing its authority for a corporate resilience campaign is obscene.",
+    "modernLessons": "Ask what a hard role is for, if it is for anything. If you cannot say, do not invent a redemption. Frankl’s respect for meaning included the right not to counterfeit it.",
+    "sources": [
+      {
+        "label": "Beacon",
+        "detail": "Man’s Search for Meaning.",
+        "url": "https://www.beacon.org/Mans-Search-for-Meaning-P1633.aspx"
+      }
+    ],
+    "plainWords": {
+      "meaning": "Frankl survived the Nazi camps and wrote Man’s Search for Meaning, then spent decades teaching logotherapy: a will to meaning as a clinical idea. The book is constantly softened into optimism.",
+      "example": "For example, ask what a hard role is for, if it is for anything."
+    }
+  },
+  {
+    "slug": "nassim-taleb",
+    "name": "Nassim Nicholas Taleb",
+    "epithet": "A trader-philosopher of ruin, volatility, and unearned confidence",
+    "era": "born 1960",
+    "region": "Lebanon, France, and the United States",
+    "domains": [
+      "risk",
+      "probability"
+    ],
+    "bio": "Taleb has argued, across a series of books, that rare events dominate some domains, that payoff shapes matter more than narratives, and that people who do not bear downside should be discounted. He is as easy to imitate badly as he is hard to ignore.",
+    "background": "A former options trader who became an essayist and researcher. Fooled by Randomness, The Black Swan, Antifragile, and Skin in the Game are one project. The tone is part of the method and part of the problem.",
+    "principles": [
+      "In some domains a single event dominates the total. Do not average it away.",
+      "Wind puts a candle out and feeds a fire. Exposure to volatility is not one thing.",
+      "Advice without downside is cheap."
+    ],
+    "achievements": [
+      "Forced finance and policy readers to talk about tails and fragility in public.",
+      "Optionality and via negativa are usable even if you reject the feuds."
+    ],
+    "failures": [
+      "The attacks on whole fields are often broader than the evidence, and specialists have answered.",
+      "‘Antifragile’ is now a costume. He is partly responsible for a vocabulary that outran its tests."
+    ],
+    "contributions": "He made ruin a separate category from variance. That single distinction changes leverage, concentration, and whose forecast you trust.",
+    "quotations": [
+      {
+        "text": "Wind extinguishes a candle and energizes fire.",
+        "source": "Nassim Nicholas Taleb, Antifragile (Random House, 2012), the book’s opening image. The following sentences apply it to randomness.",
+        "certainty": "verified",
+        "quoteType": "direct"
+      }
+    ],
+    "books": [
+      "Antifragile",
+      "The Black Swan",
+      "Skin in the Game"
+    ],
+    "criticism": "Read him for the shape of payoffs, then read a critic on the particular science he is dismissing. A fan who only collects the insults has learned the least interesting part.",
+    "modernLessons": "Write the loss you cannot cap before you write the expected value. If nobody in the room bears that loss, you are not deciding. You are transferring.",
+    "sources": [
+      {
+        "label": "Random House",
+        "detail": "Antifragile (2012).",
+        "url": "https://www.penguinrandomhouse.com/books/176227/antifragile-by-nassim-nicholas-taleb/"
+      }
+    ],
+    "plainWords": {
+      "meaning": "Taleb has argued, across a series of books, that rare events dominate some domains, that payoff shapes matter more than narratives, and that people who do not bear downside should be discounted. He is as easy to imitate badly as he is hard to ignore.",
+      "example": "For example, write the loss you cannot cap before you write the expected value."
+    }
+  },
+  {
+    "slug": "ada-lovelace",
+    "name": "Ada Lovelace",
+    "epithet": "The writer who saw a calculating engine as more than arithmetic",
+    "era": "1815–1852",
+    "region": "England",
+    "domains": [
+      "mathematics",
+      "computing"
+    ],
+    "bio": "Augusta Ada King, Countess of Lovelace, translated and annotated Menabrea’s account of Charles Babbage’s Analytical Engine. Her notes, especially Note G, see that a machine manipulating symbols might weave patterns other than numbers. That is the contribution. The myth of her as a lone inventor of the computer is not.",
+    "background": "Byron’s daughter, trained in mathematics against the grain of her class and gender, she worked with Babbage and died young. The notes of 1843 are the text. Later reputations have both recovered her and over-claimed her.",
+    "principles": [
+      "A machine’s reach depends on what we can express as operations, not only on what we first had in mind.",
+      "Notation is a creative act.",
+      "Credit should follow the document, not the legend."
+    ],
+    "achievements": [
+      "Note G is a real landmark in the prehistory of computing.",
+      "She made the Jacquard loom a serious analogy for programmed pattern, in her own prose."
+    ],
+    "failures": [
+      "She did not build the Engine. Babbage’s machine was not completed as imagined. A partnership can be told so that either name disappears; both distortions happen.",
+      "Ill health, debt, and gambling are part of the life and are not redeemed by the notes."
+    ],
+    "contributions": "She widened the question from calculation to symbolic operation. Every later argument about what computers are for still passes that widening.",
+    "quotations": [
+      {
+        "text": "The Analytical Engine weaves algebraical patterns just as the Jacquard-loom weaves flowers and leaves.",
+        "source": "Ada Lovelace, Note G to her translation of L. F. Menabrea, 1843.",
+        "certainty": "verified",
+        "quoteType": "direct"
+      }
+    ],
+    "books": [
+      "Sketch of the Analytical Engine, notes (1843)"
+    ],
+    "criticism": "Use the notes. Do not use her as a mascot who saves a panel from having to be specific. The algebraical-patterns sentence is hers; the rest of the myth needs a historian.",
+    "modernLessons": "When you say what a system is for, ask what other patterns the same operations could weave. Most strategies describe the flower they want and never notice they have built a loom.",
+    "sources": [
+      {
+        "label": "Note G, 1843",
+        "detail": "The notes are public domain and widely reproduced from the 1843 Scientific Memoirs text."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Augusta Ada King, Countess of Lovelace, translated and annotated Menabrea’s account of Charles Babbage’s Analytical Engine. Her notes, especially Note G, see that a machine manipulating symbols might weave patterns other than numbers.",
+      "example": "For example, when you say what a system is for, ask what other patterns the same operations could weave."
+    }
+  },
+  {
+    "slug": "elinor-ostrom",
+    "name": "Elinor Ostrom",
+    "epithet": "The political economist who showed commons are governable",
+    "era": "1933–2012",
+    "region": "United States",
+    "domains": [
+      "institutions",
+      "economics"
+    ],
+    "bio": "Ostrom studied how communities actually manage shared resources — fisheries, forests, irrigation — without assuming that only the state or only the market can prevent ruin. In 2009 she shared the Nobel memorial prize in economics. Governing the Commons is the book.",
+    "background": "She worked for decades at Indiana University, often with Vincent Ostrom, building a workshop style of research: rules, case by case, rather than one tragedy told in advance.",
+    "principles": [
+      "‘The commons’ is not one problem. Rules, boundaries, and monitoring change the outcome.",
+      "People can design institutions. They are not only the prisoners of a dilemma.",
+      "Local knowledge is evidence, not colour."
+    ],
+    "achievements": [
+      "Overturned the lazy reading of the tragedy of the commons as destiny.",
+      "Gave policy a vocabulary of design principles drawn from real communities, not from a blackboard alone."
+    ],
+    "failures": [
+      "Her cases are not a claim that every community succeeds, or that local control is always just. Power inside a commons can be ugly.",
+      "The design principles became a checklist, which is a fate she would have recognised as a loss of the method."
+    ],
+    "contributions": "She made institutional detail respectable. That is a gift to anyone whose strategy slide says ‘alignment’ where a rule should be.",
+    "quotations": [
+      {
+        "text": "Shared resources are not doomed. Outcomes depend on the rules people can actually monitor and enforce, which Ostrom documented rather than assumed.",
+        "source": "A sourced principle from Elinor Ostrom, Governing the Commons (Cambridge University Press, 1990). Not a single aphorism.",
+        "certainty": "verified",
+        "quoteType": "principle"
+      }
+    ],
+    "books": [
+      "Governing the Commons"
+    ],
+    "criticism": "Do not cite her against all regulation or for all localism. She was a student of fit. A firm that says ‘we are a commons’ and has no boundary or sanction has not read her.",
+    "modernLessons": "If a shared thing is being ruined — attention, a codebase, a customer promise — write the rule, who monitors it, and the sanction. Hope is not an institution.",
+    "sources": [
+      {
+        "label": "Cambridge",
+        "detail": "Governing the Commons (1990).",
+        "url": "https://www.cambridge.org/core/books/governing-the-commons/7AB7AE11BADA84409C34815CC288CD79"
+      }
+    ],
+    "plainWords": {
+      "meaning": "Ostrom studied how communities actually manage shared resources — fisheries, forests, irrigation — without assuming that only the state or only the market can prevent ruin. In 2009 she shared the Nobel memorial prize in economics.",
+      "example": "For example, if a shared thing is being ruined — attention, a codebase, a customer promise — write the rule, who monitors it, and the sanction."
+    }
+  },
+  {
+    "slug": "chimamanda-ngozi-adichie",
+    "name": "Chimamanda Ngozi Adichie",
+    "epithet": "A novelist who showed how a single story flattens a person",
+    "era": "born 1977",
+    "region": "Nigeria and the United States",
+    "domains": [
+      "literature",
+      "culture"
+    ],
+    "bio": "Adichie is a novelist — Purple Hibiscus, Half of a Yellow Sun, Americanah — who also gave the 2009 TED talk ‘The Danger of a Single Story.’ The talk is not a substitute for the novels. It is a precise account of how power and repetition produce a story that is not false so much as incomplete.",
+    "background": "She grew up in Nsukka, studied in the United States, and has written fiction, essays, and the pamphlet-length We Should All Be Feminists. The novels are the achievement. The talk is the door many readers use, and then fail to walk through.",
+    "principles": [
+      "A single story is dangerous because it is incomplete, not only because it may be untrue.",
+      "Who tells a story, and how often, is a question of power.",
+      "Fiction is a way of restoring the thickness a headline removes."
+    ],
+    "achievements": [
+      "Half of a Yellow Sun is a major novel of the Biafran war.",
+      "The single-story argument gave a generation a tool that is harder to misuse than most TED lines, if one actually uses it."
+    ],
+    "failures": [
+      "The talk circulates more easily than the novels, which reverses her own warning about thin stories.",
+      "Public controversy around later remarks is part of a living writer’s record. A tool can be right when its author is being argued with."
+    ],
+    "contributions": "She made ‘incomplete’ a more useful accusation than ‘untrue.’ Stereotypes often survive fact-checking because they were never the whole claim.",
+    "quotations": [
+      {
+        "text": "The single story creates stereotypes, and the problem with stereotypes is not that they are untrue, but that they are incomplete.",
+        "source": "Chimamanda Ngozi Adichie, ‘The Danger of a Single Story,’ TED, 2009.",
+        "certainty": "verified",
+        "quoteType": "direct"
+      }
+    ],
+    "books": [
+      "Half of a Yellow Sun",
+      "Americanah",
+      "We Should All Be Feminists"
+    ],
+    "criticism": "Do not put the TED line on a wall and keep a single story of your customer, your colleague, or a whole country. The sentence is a test of your own narration.",
+    "modernLessons": "When you brief a market or a person, ask which story you have repeated until the other stories became invisible. Add one you cannot use as a moral.",
+    "sources": [
+      {
+        "label": "TED 2009",
+        "detail": "‘The Danger of a Single Story.’",
+        "url": "https://www.ted.com/talks/chimamanda_ngozi_adichie_the_danger_of_a_single_story"
+      }
+    ],
+    "plainWords": {
+      "meaning": "Adichie is a novelist — Purple Hibiscus, Half of a Yellow Sun, Americanah — who also gave the 2009 TED talk ‘The Danger of a Single Story.’ The talk is not a substitute for the novels. It is a precise account of how power and repetition produce a story that is not false so much as incomplete.",
+      "example": "For example, when you brief a market or a person, ask which story you have repeated until the other stories became invisible."
+    }
+  },
+  {
+    "slug": "jeff-bezos",
+    "name": "Jeff Bezos",
+    "epithet": "A founder who wrote the operating letters himself",
+    "era": "born 1964",
+    "region": "United States",
+    "domains": [
+      "strategy",
+      "operations"
+    ],
+    "bio": "Bezos founded Amazon and, for years, the annual shareholder letter was the clearest public statement of how he wanted the company thought about: long term, customers, and a refusal of ‘Day 2.’ The letters are the text. The labour, tax, and market-power arguments about Amazon are the necessary other text.",
+    "background": "He left a hedge fund, started the bookstore in 1994, and expanded into a logistics and cloud company whose shape was not obvious at the start. The 1997 letter is attached to later ones on purpose. Read that choice as rhetoric and as a real constraint he kept reprinting.",
+    "principles": [
+      "It is all about the long term — the 1997 letter’s own heading.",
+      "Day 2, in the 2016 letter, is stasis on the way to irrelevance.",
+      "Type 1 decisions are hard to reverse. Type 2 decisions should not be run like Type 1. The 2015 letter draws that line."
+    ],
+    "achievements": [
+      "Built a company that changed retail logistics and, through AWS, the default infrastructure of a great deal of the internet.",
+      "Left a sequence of letters specific enough to argue with, which is rarer than a vision statement."
+    ],
+    "failures": [
+      "Warehouse pace, competitive conduct, and the concentration of power are documented controversies, not side notes.",
+      "The letters are a founder’s account. They are not a social audit, and quoting them as one is a mistake."
+    ],
+    "contributions": "He made long-termism operational: which metrics, which decisions are reversible, which habits count as Day 2. The words are easy. The distinction is the contribution.",
+    "quotations": [
+      {
+        "text": "Day 2 is stasis. Followed by irrelevance. Followed by excruciating, painful decline. Followed by death. And that is why it is always Day 1.",
+        "source": "Jeff Bezos, Amazon shareholder letter, 2016.",
+        "certainty": "verified",
+        "quoteType": "direct"
+      }
+    ],
+    "books": [
+      "The shareholder letters, collected in various editions. Start with 1997 and 2016."
+    ],
+    "criticism": "Day 1 can become a whip. A culture that calls exhaustion a customer obsession has left the letter and entered a different moral world. Argue with the record, not only with the prose.",
+    "modernLessons": "Separate the decisions you can undo this quarter from the ones you cannot. Speed belongs to the first. Ceremony, if anywhere, belongs to the second. That is the usable Bezos, and it does not require his politics.",
+    "sources": [
+      {
+        "label": "Amazon 2016 letter",
+        "detail": "Shareholder letters published by Amazon.",
+        "url": "https://ir.aboutamazon.com/annual-reports-proxies-and-shareholder-letters/default.aspx"
+      }
+    ],
+    "plainWords": {
+      "meaning": "Bezos founded Amazon and, for years, the annual shareholder letter was the clearest public statement of how he wanted the company thought about: long term, customers, and a refusal of ‘Day 2.’ The letters are the text. The labour, tax, and market-power arguments about Amazon are the necessary other text.",
+      "example": "For example, separate the decisions you can undo this quarter from the ones you cannot."
+    }
+  },
+  {
+    "slug": "richard-feynman",
+    "name": "Richard P. Feynman",
+    "epithet": "A physicist with a low tolerance for self-deception",
+    "era": "1918–1988",
+    "region": "United States",
+    "domains": [
+      "physics",
+      "method"
+    ],
+    "bio": "Feynman remade parts of quantum electrodynamics, taught like a man who wanted you to see the trick, and used the 1986 Challenger inquiry to show what happens when an institution cannot say what it knows. The Cargo Cult address is the short ethic.",
+    "background": "He worked on the Manhattan Project, taught at Caltech, and became a public figure through lectures and two volumes of anecdotes that are charming and incomplete. The physics is the work. The anecdotes are a persona.",
+    "principles": [
+      "You must not fool yourself, and you are the easiest person to fool.",
+      "If you cannot build it or compute it, be careful what you claim to understand.",
+      "A pleasant explanation that cannot be checked is not yet science."
+    ],
+    "achievements": [
+      "Nobel work on quantum electrodynamics, shared with Schwinger and Tomonaga.",
+      "The Challenger appendix is a model of how to explain a technical failure without mystique."
+    ],
+    "failures": [
+      "The anecdotal books sand the edges of a person, including his conduct toward other people. Charm is not a peer review.",
+      "‘Cargo cult’ is a phrase with its own colonial history. The 1974 point about fake rigour survives; the metaphor deserves care."
+    ],
+    "contributions": "He made integrity a methodological demand: report the thing that does not fit. Institutions fail, in his account, when status outranks that demand.",
+    "quotations": [
+      {
+        "text": "The first principle is that you must not fool yourself — and you are the easiest person to fool.",
+        "source": "Richard Feynman, ‘Cargo Cult Science,’ Caltech commencement address, 1974.",
+        "certainty": "verified",
+        "quoteType": "direct"
+      }
+    ],
+    "books": [
+      "Surely You're Joking, Mr. Feynman",
+      "The Feynman Lectures on Physics",
+      "The 1974 Cargo Cult Science address"
+    ],
+    "criticism": "Do not borrow the bongo-playing genius to avoid the discipline. The address is about results that do not replicate and about honesty in reporting. A founder who ‘speaks like Feynman’ and hides the failed test has inverted him.",
+    "modernLessons": "In the next review, include the result that hurts the story, in the same size type as the result that helps it. That is the whole teaching, and it is enough.",
+    "sources": [
+      {
+        "label": "Caltech 1974",
+        "detail": "Cargo Cult Science, published in Engineering and Science, June 1974."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Feynman remade parts of quantum electrodynamics, taught like a man who wanted you to see the trick, and used the 1986 Challenger inquiry to show what happens when an institution cannot say what it knows. The Cargo Cult address is the short ethic.",
+      "example": "For example, in the next review, include the result that hurts the story, in the same size type as the result that helps it."
+    }
+  },
+  {
+    "slug": "indra-nooyi",
+    "name": "Indra Nooyi",
+    "epithet": "A chief executive who tried to hold performance and purpose in one sentence",
+    "era": "born 1955",
+    "region": "India and the United States",
+    "domains": [
+      "leadership",
+      "strategy"
+    ],
+    "bio": "Nooyi was chief executive of PepsiCo from 2006 to 2018 and made ‘Performance with Purpose’ the company’s public strategy: growth alongside shifts in portfolio, water, and packaging. The record is mixed, specific, and more interesting than the keynote version.",
+    "background": "She grew up in Madras, studied in India and at Yale, and rose through strategy roles before the top job. My Life in Full is her account. It is a memoir, so it is a source and a defence.",
+    "principles": [
+      "A large food company cannot pretend the health and environmental consequences of the portfolio are someone else’s subject.",
+      "Performance without a purpose she was willing to name looked, to her, like a weaker long-term strategy.",
+      "Representation at the top is not a vibe. It changes which costs are visible."
+    ],
+    "achievements": [
+      "Shifted PepsiCo’s public portfolio and its stated environmental targets while holding a global operator’s job.",
+      "She made the tradeoff discussable inside a company whose profits were tied to products critics were attacking."
+    ],
+    "failures": [
+      "PepsiCo remained a company built substantially on salty snacks and sweet drinks. Critics argued the purpose language outran the mix.",
+      "A memoir will underweight the people who lost arguments. Read the financials and the critics beside it."
+    ],
+    "contributions": "She showed that ‘purpose’ inside a real P&L is a portfolio argument, not a foundation. That is a higher standard than the word usually gets, and she can still be judged by it.",
+    "quotations": [
+      {
+        "text": "Performance with Purpose was Nooyi’s name for a strategy that tried to keep financial results and long-term social costs in the same conversation. It is a programme, not a proverb.",
+        "source": "PepsiCo strategy under Indra Nooyi, 2006–2018, described in company reporting and in her memoir My Life in Full.",
+        "certainty": "verified",
+        "quoteType": "principle"
+      }
+    ],
+    "books": [
+      "My Life in Full"
+    ],
+    "criticism": "Purpose language is cheap, and PepsiCo’s critics were not imaginary. Judge the portfolio shift, the targets, and what did not move. Do not judge the adjectives.",
+    "modernLessons": "If you attach a social aim to a business, name the product or cost that will actually change, and the year. Otherwise you have a speech she spent a decade trying to be more than.",
+    "sources": [
+      {
+        "label": "PepsiCo reporting",
+        "detail": "Company annual reports through her tenure, plus My Life in Full (Portfolio, 2021)."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Nooyi was chief executive of PepsiCo from 2006 to 2018 and made ‘Performance with Purpose’ the company’s public strategy: growth alongside shifts in portfolio, water, and packaging. The record is mixed, specific, and more interesting than the keynote version.",
+      "example": "For example, if you attach a social aim to a business, name the product or cost that will actually change, and the year."
+    }
+  }
 ]

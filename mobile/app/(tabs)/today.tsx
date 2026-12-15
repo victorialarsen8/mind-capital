@@ -56,6 +56,12 @@ export default function Today() {
     return <View style={styles.screen}><Text style={styles.quiet}>{error || "Preparing today's card."}</Text></View>;
   }
   const face = user?.theme === "dark" ? look.dark : look.light;
+  const fontStyle = user?.profile.fontStyle || "classic";
+  const textSize = user?.profile.textSize || "standard";
+  const cardFinish = user?.profile.cardFinish || "gold";
+  const quoteSize = textSize === "small" ? 26 : textSize === "large" ? 40 : 32;
+  const quoteFont = fontStyle === "clean" ? "Inter_500Medium" : fontStyle === "modern" ? "Georgia" : "CormorantGaramond_500Medium";
+  const borderColor = cardFinish === "none" ? "transparent" : cardFinish === "gold" ? face.accent : face.line;
   const thought = daily.thought as { id: string; text: string; attribution?: string; sourceDetail?: string; quoteType?: string; subtopic?: string };
   const edition = String(daily.edition || "");
   const dateLabel = String(daily.dateLabel || "");
@@ -75,18 +81,18 @@ export default function Today() {
       {look.artwork ? <Ground uri={`${API_URL}${look.artwork}`} /> : null}
       <FlipCard
         front={
-          <View ref={shot as never} collapsable={false} style={[styles.card, { backgroundColor: face.cardFront, borderColor: face.line }]}>
+          <View ref={shot as never} collapsable={false} style={[styles.card, { backgroundColor: face.cardFront, borderColor }]}>
             {look.ornament === "greek-key" ? <Key /> : null}
             <Image source={require("../../assets/monogram-ivory.png")} style={styles.crest} />
             <Text style={[styles.meta, { color: face.cardFrontMuted }]}>{edition}   {dateLabel}</Text>
-            <Text style={[styles.quote, { color: face.cardFrontInk }]}>{thought.text}</Text>
+            <Text style={[styles.quote, { color: face.cardFrontInk, fontFamily: quoteFont, fontSize: quoteSize, lineHeight: quoteSize + 6 }]}>{thought.text}</Text>
             {look.ornament !== "none" && look.ornament !== "greek-key" ? <View style={[styles.rule, { backgroundColor: face.accent }]} /> : null}
             <Text style={[styles.author, { color: face.cardFrontMuted }]}>{(thought.attribution || "Mind Capital").toUpperCase()}</Text>
             <Text style={[styles.cue, { color: face.cardFrontMuted }]}>Tap to turn</Text>
           </View>
         }
         back={
-          <View style={[styles.card, { backgroundColor: face.cardBack, borderColor: face.line }]}>
+          <View style={[styles.card, { backgroundColor: face.cardBack, borderColor }]}>
             <Image source={require("../../assets/monogram-burgundy.png")} style={styles.crest} />
             <Text style={[styles.kicker, { color: face.cardBackMuted }]}>Perspective</Text>
             <Text style={[styles.body, { color: face.cardBackInk }]}>{String(daily.perspective || "")}</Text>
@@ -96,6 +102,7 @@ export default function Today() {
             <Text style={[styles.source, { color: face.cardBackMuted }]}>{themeName} · {thought.subtopic}</Text>
             <View style={styles.row}>
               <Pressable onPress={() => router.push({ pathname: "/deeper", params: { date: String(daily.date || "") } })}><Text style={styles.link}>Go deeper</Text></Pressable>
+              <Pressable onPress={() => router.push({ pathname: "/discussion", params: { thoughtId: thought.id, date: String(daily.date || "") } })}><Text style={styles.link}>Discussion</Text></Pressable>
               <Pressable onPress={() => setMenu(true)}><Text style={styles.more}>···</Text></Pressable>
             </View>
             <Text style={[styles.cue, { color: face.cardBackMuted }]}>Tap to turn back</Text>

@@ -43,10 +43,20 @@ export function resetDbForTests(client: Client | null) {
   globalForDb.__dpReady = undefined;
 }
 
+const PLAIN_TABLES = ["thinkers", "thoughts", "models", "books", "contrasts", "challenges"];
+
 export async function ensureReady() {
   if (!globalForDb.__dpReady) {
     const client = getDb();
-    globalForDb.__dpReady = client.executeMultiple(SCHEMA).then(() => undefined);
+    globalForDb.__dpReady = client.executeMultiple(SCHEMA).then(async () => {
+      for (const table of PLAIN_TABLES) {
+        const info = await client.execute(`PRAGMA table_info(${table})`);
+        const names = info.rows.map((row) => String(row.name));
+        if (!names.includes("plain_words")) {
+          await client.execute(`ALTER TABLE ${table} ADD COLUMN plain_words TEXT NOT NULL DEFAULT ''`);
+        }
+      }
+    });
   }
   return globalForDb.__dpReady;
 }

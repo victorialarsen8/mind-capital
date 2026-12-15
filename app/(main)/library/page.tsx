@@ -1,16 +1,20 @@
 import Link from "next/link";
 import { createListAction } from "@/app/actions";
 import { PageTitle, SearchForm } from "@/components/bits";
+import { Elsewhere, EmptySearch } from "@/components/search-form";
 import { LibraryNav } from "@/components/section-nav";
 import { requireUser } from "@/lib/guard";
+import { elsewhere, matchesQuery } from "@/lib/library-search";
+import { shelfHitCounts } from "@/lib/shelf-hits";
 import { listBooks, listReadingLists, listReadingProgress } from "@/lib/store";
 
 export const dynamic = "force-dynamic";
 
 export default async function LibraryPage({ searchParams }: { searchParams: Promise<{ q?: string }> }) {
   const user = await requireUser();
-  const { q } = await searchParams;
-  const books = await listBooks(q);
+  const { q = "" } = await searchParams;
+  const books = (await listBooks()).filter((book) => matchesQuery([book.title, book.authors, book.summary, book.domains], q));
+  const links = elsewhere("books", await shelfHitCounts(q), q);
   const progress = new Map((await listReadingProgress(user.id)).map((item) => [item.bookId, item.status]));
   const lists = await listReadingLists(user.id);
   return (
@@ -20,6 +24,8 @@ export default async function LibraryPage({ searchParams }: { searchParams: Prom
         Summaries are written for this library. They are not reproductions of the books.
       </PageTitle>
       <SearchForm placeholder="Search titles, authors, ideas" value={q} />
+      <Elsewhere links={links} />
+      <EmptySearch show={Boolean(q.trim()) && books.length === 0} />
       <form action={createListAction} className="row" style={{ margin: "1rem 0" }}>
         <label style={{ flex: 1 }}>New reading list<input name="name" type="text" placeholder="Capital allocation" /></label>
         <button className="btn" type="submit">Create list</button>

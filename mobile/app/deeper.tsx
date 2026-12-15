@@ -12,12 +12,16 @@ export default function Deeper() {
   useEffect(() => {
     if (!token) return;
     api<Record<string, unknown>>(`today?date=${date || ""}`, { token }).then((daily) => {
-      const thought = daily.thought as { text: string; goDeeper: Record<string, unknown> };
+      const thought = daily.thought as { text: string; plainWords?: { meaning: string; example: string }; goDeeper: Record<string, unknown> };
       setQuote(thought.text);
       const deeper = thought.goDeeper;
       const readings = (deeper.readings as { title: string; author: string; note: string }[]).map((item) => `${item.title}, ${item.author}. ${item.note}`).join("\n");
       const sources = (deeper.sources as { label: string; detail: string }[]).map((item) => `${item.label}. ${item.detail}`).join("\n");
+      const plain = thought.plainWords?.meaning && thought.plainWords.example
+        ? [["In plain words", `${thought.plainWords.meaning}\n\n${thought.plainWords.example}`] as [string, string]]
+        : [];
       setSections([
+        ...plain,
         ["Origin", String(deeper.origin)],
         ["The thinker", String(deeper.aboutThinker)],
         ["The idea", String(deeper.theory)],

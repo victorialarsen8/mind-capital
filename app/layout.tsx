@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Cormorant_Garamond, Inter } from "next/font/google";
+import { Cormorant_Garamond, Inter, Libre_Baskerville } from "next/font/google";
 import "./globals.css";
 
 const serif = Cormorant_Garamond({
@@ -12,6 +12,13 @@ const serif = Cormorant_Garamond({
 const sans = Inter({
   subsets: ["latin"],
   variable: "--font-inter",
+  display: "swap",
+});
+
+const modern = Libre_Baskerville({
+  subsets: ["latin"],
+  weight: ["400", "700"],
+  variable: "--font-libre",
   display: "swap",
 });
 
@@ -59,7 +66,7 @@ const themeScript = `try{var t=localStorage.getItem("dp-theme");var d=t==="dark"
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${serif.variable} ${sans.variable}`} suppressHydrationWarning>
+    <html lang="en" className={`${serif.variable} ${sans.variable} ${modern.variable}`} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>

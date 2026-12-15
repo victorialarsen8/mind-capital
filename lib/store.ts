@@ -17,6 +17,21 @@ function n(row: Row, key: string) {
   return typeof value === "number" ? value : Number(value ?? 0);
 }
 
+function parsePlain(raw: string): { meaning: string; example: string } | undefined {
+  if (!raw) return undefined;
+  try {
+    const data = JSON.parse(raw) as { meaning?: string; example?: string };
+    if (!data.meaning || !data.example) return undefined;
+    return { meaning: data.meaning, example: data.example };
+  } catch {
+    return undefined;
+  }
+}
+
+function plainJson(value?: { meaning: string; example: string }) {
+  return value ? JSON.stringify(value) : "";
+}
+
 export type UserRecord = {
   id: string;
   email: string;
@@ -188,15 +203,16 @@ export async function upsertThoughts(thoughts: ThoughtInput[], origin = "curated
     await run(
       `INSERT INTO thoughts (
         id, slug, theme, subtopic, difficulty, quote_type, text, attribution, source_detail, certainty,
-        perspective, question, angles, go_deeper, thinker_slug, related_models, verification_status, origin, search_text, created_at
-      ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+        perspective, question, angles, go_deeper, thinker_slug, related_models,         verification_status, origin, search_text, plain_words, created_at
+      ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
       ON CONFLICT(slug) DO UPDATE SET
         theme = excluded.theme, subtopic = excluded.subtopic, difficulty = excluded.difficulty,
         quote_type = excluded.quote_type, text = excluded.text, attribution = excluded.attribution,
         source_detail = excluded.source_detail, certainty = excluded.certainty, perspective = excluded.perspective,
         question = excluded.question, angles = excluded.angles, go_deeper = excluded.go_deeper,
         thinker_slug = excluded.thinker_slug, related_models = excluded.related_models,
-        verification_status = excluded.verification_status, origin = excluded.origin, search_text = excluded.search_text`,
+        verification_status = excluded.verification_status, origin = excluded.origin, search_text = excluded.search_text,
+        plain_words = excluded.plain_words`,
       [
         id,
         thought.slug,
@@ -217,6 +233,7 @@ export async function upsertThoughts(thoughts: ThoughtInput[], origin = "curated
         thought.verificationStatus,
         origin,
         searchBlob([thought.text, thought.perspective, thought.question, thought.attribution, thought.subtopic, thought.theme]),
+        plainJson(thought.plainWords),
         now,
       ],
     );
@@ -228,14 +245,15 @@ export async function upsertThinkers(thinkers: ThinkerInput[]) {
     await run(
       `INSERT INTO thinkers (
         id, slug, name, epithet, era, region, domains, bio, background, principles, achievements, failures,
-        contributions, quotations, books, criticism, modern_lessons, sources, search_text
-      ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+        contributions, quotations, books, criticism, modern_lessons, sources, search_text, plain_words
+      ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
       ON CONFLICT(slug) DO UPDATE SET
         name = excluded.name, epithet = excluded.epithet, era = excluded.era, region = excluded.region,
         domains = excluded.domains, bio = excluded.bio, background = excluded.background, principles = excluded.principles,
         achievements = excluded.achievements, failures = excluded.failures, contributions = excluded.contributions,
         quotations = excluded.quotations, books = excluded.books, criticism = excluded.criticism,
-        modern_lessons = excluded.modern_lessons, sources = excluded.sources, search_text = excluded.search_text`,
+        modern_lessons = excluded.modern_lessons, sources = excluded.sources, search_text = excluded.search_text,
+        plain_words = excluded.plain_words`,
       [
         thinker.slug,
         thinker.slug,
@@ -256,6 +274,7 @@ export async function upsertThinkers(thinkers: ThinkerInput[]) {
         thinker.modernLessons,
         JSON.stringify(thinker.sources),
         searchBlob([thinker.name, thinker.epithet, thinker.bio, thinker.domains, thinker.region]),
+        plainJson(thinker.plainWords),
       ],
     );
   }
@@ -266,14 +285,15 @@ export async function upsertModels(models: ModelInput[]) {
     await run(
       `INSERT INTO models (
         id, slug, name, meaning, why_it_matters, when_to_use, when_misleading, business_example, personal_example,
-        exercise_prompt, exercise_steps, sources, related_slugs, search_text
-      ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+        exercise_prompt, exercise_steps, sources, related_slugs, search_text, plain_words
+      ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
       ON CONFLICT(slug) DO UPDATE SET
         name = excluded.name, meaning = excluded.meaning, why_it_matters = excluded.why_it_matters,
         when_to_use = excluded.when_to_use, when_misleading = excluded.when_misleading,
         business_example = excluded.business_example, personal_example = excluded.personal_example,
         exercise_prompt = excluded.exercise_prompt, exercise_steps = excluded.exercise_steps,
-        sources = excluded.sources, related_slugs = excluded.related_slugs, search_text = excluded.search_text`,
+        sources = excluded.sources, related_slugs = excluded.related_slugs, search_text = excluded.search_text,
+        plain_words = excluded.plain_words`,
       [
         model.slug,
         model.slug,
@@ -289,6 +309,7 @@ export async function upsertModels(models: ModelInput[]) {
         JSON.stringify(model.sources),
         JSON.stringify(model.relatedSlugs),
         searchBlob([model.name, model.meaning, model.whyItMatters]),
+        plainJson(model.plainWords),
       ],
     );
   }
@@ -299,14 +320,14 @@ export async function upsertBooks(books: BookInput[]) {
     await run(
       `INSERT INTO books (
         id, slug, title, authors, year, publisher, publisher_url, domains, difficulty, summary, principles,
-        applications, critiques, related_thinkers, related_models, sources, search_text
-      ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+        applications, critiques, related_thinkers, related_models, sources, search_text, plain_words
+      ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
       ON CONFLICT(slug) DO UPDATE SET
         title = excluded.title, authors = excluded.authors, year = excluded.year, publisher = excluded.publisher,
         publisher_url = excluded.publisher_url, domains = excluded.domains, difficulty = excluded.difficulty,
         summary = excluded.summary, principles = excluded.principles, applications = excluded.applications,
         critiques = excluded.critiques, related_thinkers = excluded.related_thinkers, related_models = excluded.related_models,
-        sources = excluded.sources, search_text = excluded.search_text`,
+        sources = excluded.sources, search_text = excluded.search_text, plain_words = excluded.plain_words`,
       [
         book.slug,
         book.slug,
@@ -325,6 +346,7 @@ export async function upsertBooks(books: BookInput[]) {
         JSON.stringify(book.relatedModels),
         JSON.stringify(book.sources),
         searchBlob([book.title, book.authors, book.summary, book.domains]),
+        plainJson(book.plainWords),
       ],
     );
   }
@@ -335,18 +357,19 @@ export async function upsertContrasts(contrasts: ContrastInput[]) {
     await run(
       `INSERT INTO contrasts (
         id, slug, title, side_a_title, side_a_body, side_a_merits, side_a_limits, side_b_title, side_b_body,
-        side_b_merits, side_b_limits, thinkers_a, thinkers_b, prompt, sources
-      ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+        side_b_merits, side_b_limits, thinkers_a, thinkers_b, prompt, sources, plain_words
+      ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
       ON CONFLICT(slug) DO UPDATE SET
         title = excluded.title, side_a_title = excluded.side_a_title, side_a_body = excluded.side_a_body,
         side_a_merits = excluded.side_a_merits, side_a_limits = excluded.side_a_limits,
         side_b_title = excluded.side_b_title, side_b_body = excluded.side_b_body,
         side_b_merits = excluded.side_b_merits, side_b_limits = excluded.side_b_limits,
-        thinkers_a = excluded.thinkers_a, thinkers_b = excluded.thinkers_b, prompt = excluded.prompt, sources = excluded.sources`,
+        thinkers_a = excluded.thinkers_a, thinkers_b = excluded.thinkers_b, prompt = excluded.prompt, sources = excluded.sources,
+        plain_words = excluded.plain_words`,
       [
         item.slug, item.slug, item.title, item.sideATitle, item.sideABody, item.sideAMerits, item.sideALimits,
         item.sideBTitle, item.sideBBody, item.sideBMerits, item.sideBLimits, JSON.stringify(item.thinkersA),
-        JSON.stringify(item.thinkersB), item.prompt, JSON.stringify(item.sources),
+        JSON.stringify(item.thinkersB), item.prompt, JSON.stringify(item.sources), plainJson(item.plainWords),
       ],
     );
   }
@@ -355,12 +378,12 @@ export async function upsertContrasts(contrasts: ContrastInput[]) {
 export async function upsertChallenges(challenges: ChallengeInput[]) {
   for (const item of challenges) {
     await run(
-      `INSERT INTO challenges (id, slug, cadence, kind, title, prompt, body, options_json, themes)
-       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
+      `INSERT INTO challenges (id, slug, cadence, kind, title, prompt, body, options_json, themes, plain_words)
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
        ON CONFLICT(slug) DO UPDATE SET
         cadence = excluded.cadence, kind = excluded.kind, title = excluded.title, prompt = excluded.prompt,
-        body = excluded.body, options_json = excluded.options_json, themes = excluded.themes`,
-      [item.slug, item.slug, item.cadence, item.kind, item.title, item.prompt, item.body, JSON.stringify(item.options), JSON.stringify(item.themes)],
+        body = excluded.body, options_json = excluded.options_json, themes = excluded.themes, plain_words = excluded.plain_words`,
+      [item.slug, item.slug, item.cadence, item.kind, item.title, item.prompt, item.body, JSON.stringify(item.options), JSON.stringify(item.themes), plainJson(item.plainWords)],
     );
   }
 }
@@ -396,6 +419,7 @@ export function mapThought(row: Row): ThoughtRecord {
     verificationStatus: s(row, "verification_status") as ThoughtRecord["verificationStatus"],
     origin: s(row, "origin"),
     createdAt: s(row, "created_at"),
+    plainWords: parsePlain(s(row, "plain_words")),
   };
 }
 
@@ -419,6 +443,7 @@ export function mapThinker(row: Row): ThinkerRecord {
     criticism: s(row, "criticism"),
     modernLessons: s(row, "modern_lessons"),
     sources: parseJson(s(row, "sources"), []),
+    plainWords: parsePlain(s(row, "plain_words")),
   };
 }
 
@@ -470,6 +495,7 @@ function mapModel(row: Row): ModelRecord {
     exerciseSteps: parseJson(s(row, "exercise_steps"), []),
     sources: parseJson(s(row, "sources"), []),
     relatedSlugs: parseJson(s(row, "related_slugs"), []),
+    plainWords: parsePlain(s(row, "plain_words")),
   };
 }
 
@@ -503,6 +529,7 @@ function mapBook(row: Row): BookRecord {
     relatedThinkers: parseJson(s(row, "related_thinkers"), []),
     relatedModels: parseJson(s(row, "related_models"), []),
     sources: parseJson(s(row, "sources"), []),
+    plainWords: parsePlain(s(row, "plain_words")),
   };
 }
 
@@ -535,6 +562,7 @@ function mapContrast(row: Row): ContrastRecord {
     thinkersB: parseJson(s(row, "thinkers_b"), []),
     prompt: s(row, "prompt"),
     sources: parseJson(s(row, "sources"), []),
+    plainWords: parsePlain(s(row, "plain_words")),
   };
 }
 
@@ -559,6 +587,7 @@ function mapChallenge(row: Row): ChallengeRecord {
     body: s(row, "body"),
     options: parseJson(s(row, "options_json"), []),
     themes: parseJson(s(row, "themes"), []),
+    plainWords: parsePlain(s(row, "plain_words")),
   };
 }
 
@@ -569,6 +598,30 @@ export async function listChallenges() {
 export async function getChallenge(slug: string) {
   const row = await one<Row>("SELECT * FROM challenges WHERE slug = ? OR id = ?", [slug, slug]);
   return row ? mapChallenge(row) : null;
+}
+
+export async function syncPlainWords(library: {
+  thoughts: ThoughtInput[];
+  thinkers: ThinkerInput[];
+  models: ModelInput[];
+  books: BookInput[];
+  contrasts: ContrastInput[];
+  challenges: ChallengeInput[];
+}) {
+  const sets = [
+    ["thoughts", library.thoughts],
+    ["thinkers", library.thinkers],
+    ["models", library.models],
+    ["books", library.books],
+    ["contrasts", library.contrasts],
+    ["challenges", library.challenges],
+  ] as const;
+  for (const [table, items] of sets) {
+    for (const item of items) {
+      if (!item.plainWords) continue;
+      await run(`UPDATE ${table} SET plain_words = ? WHERE slug = ?`, [plainJson(item.plainWords), item.slug]);
+    }
+  }
 }
 
 export async function contentCounts() {

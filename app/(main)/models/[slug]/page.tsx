@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { bookmarkAction } from "@/app/actions";
 import { Sources } from "@/components/bits";
+import { PlainWords } from "@/components/plain-words";
 import { ExerciseForm } from "@/components/exercise-form";
 import { requireUser } from "@/lib/guard";
 import { getModel, getModelResponse, isBookmarked } from "@/lib/store";
@@ -20,6 +21,7 @@ export default async function ModelPage({ params }: { params: Promise<{ slug: st
       <p className="kicker">Mental model</p>
       <h1 className="serif" style={{ fontSize: "3rem", margin: "0 0 1rem" }}>{model.name}</h1>
       <form action={bookmarkAction}><input type="hidden" name="contentType" value="model" /><input type="hidden" name="contentId" value={model.id} /><button className="btn" type="submit">{saved ? "Saved" : "Save"}</button></form>
+      <PlainWords plain={model.plainWords} />
       <section><h2 className="serif">Meaning</h2><p>{model.meaning}</p></section>
       <section><h2 className="serif">Why it matters</h2><p>{model.whyItMatters}</p></section>
       <div className="split">

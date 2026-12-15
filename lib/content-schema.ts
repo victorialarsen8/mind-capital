@@ -15,6 +15,11 @@ const quoteSchema = z.object({
   quoteType: z.enum(["direct", "paraphrase", "principle", "original_observation"]),
 });
 
+export const plainWordsSchema = z.object({
+  meaning: z.string().trim().min(40),
+  example: z.string().trim().min(12),
+});
+
 export const goDeeperSchema = z.object({
   origin: z.string().trim().min(20),
   aboutThinker: z.string().trim().min(20),
@@ -56,6 +61,7 @@ export const thoughtSchema = z
     thinkerSlug: z.string().trim().default(""),
     relatedModels: z.array(z.string()).default([]),
     verificationStatus: z.enum(["verified", "needs_review", "ai_unverified"]).default("verified"),
+    plainWords: plainWordsSchema.optional(),
   })
   .superRefine((thought, ctx) => {
     const words = messageWordCount(thought.text, thought.perspective, thought.question);
@@ -119,6 +125,7 @@ export const thinkerSchema = z.object({
   criticism: z.string().trim().min(40),
   modernLessons: z.string().trim().min(40),
   sources: z.array(sourceSchema).min(1),
+  plainWords: plainWordsSchema.optional(),
 });
 
 export const modelSchema = z.object({
@@ -134,6 +141,7 @@ export const modelSchema = z.object({
   exerciseSteps: z.array(z.string().min(8)).min(2),
   sources: z.array(sourceSchema).min(1),
   relatedSlugs: z.array(z.string()).default([]),
+  plainWords: plainWordsSchema.optional(),
 });
 
 export const bookSchema = z.object({
@@ -152,6 +160,7 @@ export const bookSchema = z.object({
   relatedThinkers: z.array(z.string()).default([]),
   relatedModels: z.array(z.string()).default([]),
   sources: z.array(sourceSchema).min(1),
+  plainWords: plainWordsSchema.optional(),
 });
 
 export const contrastSchema = z.object({
@@ -169,6 +178,7 @@ export const contrastSchema = z.object({
   thinkersB: z.array(z.string()).min(1),
   prompt: z.string().trim().min(20),
   sources: z.array(sourceSchema).min(1),
+  plainWords: plainWordsSchema.optional(),
 });
 
 const caseOptionSchema = z.object({
@@ -187,6 +197,7 @@ export const challengeSchema = z.object({
   body: z.string().trim().default(""),
   options: z.array(caseOptionSchema).default([]),
   themes: z.array(z.string()).default([]),
+  plainWords: plainWordsSchema.optional(),
 }).superRefine((challenge, ctx) => {
   if (challenge.kind === "case" && challenge.options.length < 2) {
     ctx.addIssue({ code: "custom", message: `${challenge.slug} needs at least two decision paths.`, path: ["options"] });

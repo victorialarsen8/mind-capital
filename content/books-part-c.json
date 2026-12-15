@@ -1,10 +1,336 @@
 [
-  {"slug":"the-psychology-of-money","title":"The Psychology of Money","authors":"Morgan Housel","year":"2020","publisher":"Harriman House","publisherUrl":"https://www.harriman-house.com/the-psychology-of-money","domains":["investing","psychology"],"difficulty":"foundational","summary":"Housel’s argument is that financial outcomes are driven less by what people know than by how they behave under uncertainty, status, and luck. The essays are short and deliberately untechnical. The useful claim is that reasonable behaviour, repeated, beats a brilliant behaviour you cannot stick to, and that ‘enough’ is a financial concept rather than a failure of ambition. It is not a manual for security selection.","principles":["Behaviour survives contact with volatility more often than IQ does.","Wealth is what you do not see spent.","Luck and risk are siblings, and both are unevenly distributed."],"applications":["Separate a result you envy from the risk that came with it.","Define enough before a bull market defines it for you."],"critiques":"The stories are illustrative, not studies. A reader can leave feeling wise and still hold a reckless portfolio. The book is lighter than Graham and should not replace him.","relatedThinkers":["morgan-housel"],"relatedModels":["compounding","loss-aversion"],"sources":[{"label":"Harriman House","detail":"Morgan Housel, The Psychology of Money (2020).","url":"https://www.harriman-house.com/the-psychology-of-money"}]},
-  {"slug":"the-most-important-thing","title":"The Most Important Thing","authors":"Howard Marks","year":"2011","publisher":"Columbia Business School Publishing","publisherUrl":"https://cup.columbia.edu/book/the-most-important-thing/9780231153683","domains":["investing","decision-making"],"difficulty":"intermediate","summary":"Marks’s memos, arranged as a book about second-level thinking, risk, and cycles. The title is a joke he sustains: there are many ‘most important’ things, because investing is a chain of judgments. Risk, in his account, is the probability of loss, not a volatility statistic. Cycles are not clocks. The book is calm and repetitive on purpose, which is either a virtue or a reason to read the original memos instead.","principles":["The consensus view is often already in the price.","Risk is not the same thing as volatility.","Superior results require a view that is both different and correct."],"applications":["Ask what is already priced in before you call a fact insight.","Write the loss case, not only the base case."],"critiques":"Oaktree’s credit specialism is the soil of the advice. It travels less cleanly to early-stage venture or to macro heroism. Marks is also, by design, better at avoiding ruin than at describing glory.","relatedThinkers":["howard-marks"],"relatedModels":["second-order-thinking","asymmetric-risk"],"sources":[{"label":"Columbia University Press","detail":"Howard Marks, The Most Important Thing (2011).","url":"https://cup.columbia.edu/book/the-most-important-thing/9780231153683"}]},
-  {"slug":"principles-life-and-work","title":"Principles: Life and Work","authors":"Ray Dalio","year":"2017","publisher":"Simon & Schuster","publisherUrl":"https://www.simonandschuster.com/books/Principles/Ray-Dalio/9781501124020","domains":["decision-making","leadership"],"difficulty":"intermediate","summary":"Dalio’s attempt to turn Bridgewater’s culture into a set of principles: radical transparency, believability-weighted decisions, and the formula that pain plus reflection equals progress. The life half is a memoir of building a hedge fund. The work half is an operating system. Both are more particular, and more aggressive, than the packaged quotes suggest. The idea of writing principles down so they can be tested is the part that survives disagreement with the culture.","principles":["Write the rule you think you are using, so it can fail in public.","Pain is information only if you reflect before you rewrite history.","Not every opinion deserves the same weight, including yours."],"applications":["After a mistake, write the principle you now hold, in a sentence someone else could apply.","Separate a cultural export of Bridgewater from a principle you have actually tested."],"critiques":"Reporting on Bridgewater has described a culture that many people experienced as harsher than the book’s language. Believability weighting can also become a new hierarchy. The macro templates in Dalio’s other work are contested.","relatedThinkers":["ray-dalio"],"relatedModels":["feedback-loops","second-order-thinking"],"sources":[{"label":"Simon & Schuster","detail":"Ray Dalio, Principles (2017).","url":"https://www.simonandschuster.com/books/Principles/Ray-Dalio/9781501124020"}]},
-  {"slug":"the-innovators-dilemma","title":"The Innovator's Dilemma","authors":"Clayton M. Christensen","year":"1997","publisher":"Harvard Business Review Press","publisherUrl":"https://www.hbsp.harvard.edu/product/1016-PBK-ENG","domains":["innovation","strategy"],"difficulty":"intermediate","summary":"Christensen’s account of how well-run companies fail by listening to their best customers. Disruptive innovations, in his specific sense, start worse on the dimensions incumbents value and better on dimensions new customers will accept — often cheaper, smaller, or simpler — and then move up. The disk-drive history is the core evidence. The term ‘disruption’ has since been stretched until it means any new thing. The book’s definition is narrower and more useful than the slogan.","principles":["Good management can cause the failure, because it allocates resources to current customers.","A worse product on the old metric can be the relevant product on a new one.","Separate sustaining improvement from the disruptive pattern. Do not use one word for both."],"applications":["Ask which customer your roadmap is forbidden to disappoint.","If you call something disruptive, say which performance dimension it is worse on."],"critiques":"Jill Lepore and others have challenged the case selection and the predictive record. Some of Christensen’s favourite examples aged badly. Use the mechanism. Do not treat the book as prophecy.","relatedThinkers":["clayton-christensen"],"relatedModels":["second-order-thinking","sunk-cost"],"sources":[{"label":"Harvard Business Review Press","detail":"Clayton M. Christensen, The Innovator’s Dilemma (1997).","url":"https://www.hbsp.harvard.edu/product/1016-PBK-ENG"}]},
-  {"slug":"competitive-strategy","title":"Competitive Strategy","authors":"Michael E. Porter","year":"1980","publisher":"Free Press","publisherUrl":"https://www.simonandschuster.com/books/Competitive-Strategy/Michael-E-Porter/9780684841489","domains":["strategy"],"difficulty":"advanced","summary":"Porter’s full statement of industry analysis and of generic strategies: cost leadership, differentiation, and focus. The five forces are the part everyone remembers. The more demanding claim is that strategy is a choice of position, which means choosing what not to do. The book is dry, taxonomic, and still the cleanest vocabulary for why some industries are poor homes for profit. It is a product of 1980 industrial organisation, and it shows.","principles":["Industry structure pushes on profit before talent does.","A strategy that does not refuse something is a list of goals.","Stuck in the middle is a position, and usually a bad one."],"applications":["Fill the five forces with facts before a market-entry memo.","Name the customer you will not serve."],"critiques":"Later strategy writing, including Rumelt’s, finds the generic strategies too static. Ecosystems and rapid technological change fit the 1980 frames awkwardly. Porter’s own firm’s later consulting work is not an argument for or against the theory.","relatedThinkers":["michael-porter"],"relatedModels":["porters-five-forces"],"sources":[{"label":"Free Press","detail":"Michael E. Porter, Competitive Strategy (1980).","url":"https://www.simonandschuster.com/books/Competitive-Strategy/Michael-E-Porter/9780684841489"}]},
-  {"slug":"the-effective-executive","title":"The Effective Executive","authors":"Peter F. Drucker","year":"1967","publisher":"Harper Business","publisherUrl":"https://www.harpercollins.com/products/the-effective-executive-peter-f-drucker","domains":["leadership","decision-making"],"difficulty":"foundational","summary":"Drucker on effectiveness as a habit of knowledge workers: managing time, focusing on contribution, making strength productive, concentrating, and making decisions with dissent built in. The famous claim that there is nothing so useless as doing efficiently what should not be done at all sits in this neighbourhood of his work, and readers should check the wording in context rather than on a poster. The book is practical and pre-digital. Its insistence on concentration has not aged.","principles":["Effectiveness is a practice, not a trait you either have or lack.","Time is the scarce resource, and most of it is not under your control until you measure it.","A decision without disagreement has not been tested."],"applications":["Record a week of time before you redesign the role.","Require one serious dissent in any decision above a threshold you write down."],"critiques":"Drucker’s later reputation as a guru smoothed the edges. The book assumes an executive with real discretion. Many jobs called leadership do not have it. Some of the corporate examples are of their era.","relatedThinkers":["peter-drucker"],"relatedModels":["opportunity-cost","eisenhower-matrix"],"sources":[{"label":"Harper","detail":"Peter F. Drucker, The Effective Executive (1967).","url":"https://www.harpercollins.com/products/the-effective-executive-peter-f-drucker"}]},
-  {"slug":"antifragile","title":"Antifragile","authors":"Nassim Nicholas Taleb","year":"2012","publisher":"Random House","publisherUrl":"https://www.penguinrandomhouse.com/books/176227/antifragile-by-nassim-nicholas-taleb/","domains":["decision-making","philosophy"],"difficulty":"advanced","summary":"Taleb’s argument that some systems gain from volatility, and that modern institutions harm themselves by suppressing small stresses until a large one arrives. The opening image — wind puts out a candle and feeds a fire — is his, and it organises the book. Optionality, skin in the game, and via negativa (improve by removing) are the practical tools. The tone is combative, the targets are many, and the reader has to separate a sharp distinction from a feud.","principles":["Suppressing all volatility can increase fragility.","Prefer options with limited downside when you cannot forecast.","Removal is often a better intervention than addition."],"applications":["Find the small stress your system currently hides.","Put a cap on the downside of any experiment you call an option."],"critiques":"The book attacks fields in broad strokes, and specialists have answered on medicine, academia, and history. ‘Antifragile’ is easy to claim and hard to demonstrate. Read the definition before you use the word about a startup.","relatedThinkers":["nassim-taleb"],"relatedModels":["antifragility","optionality"],"sources":[{"label":"Random House","detail":"Nassim Nicholas Taleb, Antifragile (2012).","url":"https://www.penguinrandomhouse.com/books/176227/antifragile-by-nassim-nicholas-taleb/"}]},
-  {"slug":"skin-in-the-game","title":"Skin in the Game","authors":"Nassim Nicholas Taleb","year":"2018","publisher":"Random House","publisherUrl":"https://www.penguinrandomhouse.com/books/537828/skin-in-the-game-by-nassim-nicholas-taleb/","domains":["decision-making","ethics"],"difficulty":"intermediate","summary":"Taleb’s moral and epistemic claim that people who do not bear the downside of their advice should not be trusted with the upside of being heard. Symmetry, in his account, is an ethical filter and a way of producing better knowledge. The book ranges across traders, bureaucrats, religion, and inequality. It is sharper as a test — who pays if this is wrong? — than as a complete politics.","principles":["Advice without downside is cheap.","Symmetry between gain and loss disciplines talk.","Some risks are transferred, not reduced, by people who will not be there when they arrive."],"applications":["On any proposal, write the name of the person who pays if it fails.","Be suspicious of a strategy whose advocate has a bonus for the attempt and no cost for the miss."],"critiques":"The symmetry test can be crude. Limited liability and insurance exist for reasons he underweights. The polemical chapters will persuade readers who already like the enemies he has chosen.","relatedThinkers":["nassim-taleb"],"relatedModels":["asymmetric-risk","inversion"],"sources":[{"label":"Random House","detail":"Nassim Nicholas Taleb, Skin in the Game (2018).","url":"https://www.penguinrandomhouse.com/books/537828/skin-in-the-game-by-nassim-nicholas-taleb/"}]}
+  {
+    "slug": "the-psychology-of-money",
+    "title": "The Psychology of Money",
+    "authors": "Morgan Housel",
+    "year": "2020",
+    "publisher": "Harriman House",
+    "publisherUrl": "https://www.harriman-house.com/the-psychology-of-money",
+    "domains": [
+      "investing",
+      "psychology"
+    ],
+    "difficulty": "foundational",
+    "summary": "Housel’s argument is that financial outcomes are driven less by what people know than by how they behave under uncertainty, status, and luck. The essays are short and deliberately untechnical. The useful claim is that reasonable behaviour, repeated, beats a brilliant behaviour you cannot stick to, and that ‘enough’ is a financial concept rather than a failure of ambition. It is not a manual for security selection.",
+    "principles": [
+      "Behaviour survives contact with volatility more often than IQ does.",
+      "Wealth is what you do not see spent.",
+      "Luck and risk are siblings, and both are unevenly distributed."
+    ],
+    "applications": [
+      "Separate a result you envy from the risk that came with it.",
+      "Define enough before a bull market defines it for you."
+    ],
+    "critiques": "The stories are illustrative, not studies. A reader can leave feeling wise and still hold a reckless portfolio. The book is lighter than Graham and should not replace him.",
+    "relatedThinkers": [
+      "morgan-housel"
+    ],
+    "relatedModels": [
+      "compounding",
+      "loss-aversion"
+    ],
+    "sources": [
+      {
+        "label": "Harriman House",
+        "detail": "Morgan Housel, The Psychology of Money (2020).",
+        "url": "https://www.harriman-house.com/the-psychology-of-money"
+      }
+    ],
+    "plainWords": {
+      "meaning": "Housel’s argument is that financial outcomes are driven less by what people know than by how they behave under uncertainty, status, and luck. The essays are short and deliberately untechnical.",
+      "example": "For example, separate a result you envy from the risk that came with it."
+    }
+  },
+  {
+    "slug": "the-most-important-thing",
+    "title": "The Most Important Thing",
+    "authors": "Howard Marks",
+    "year": "2011",
+    "publisher": "Columbia Business School Publishing",
+    "publisherUrl": "https://cup.columbia.edu/book/the-most-important-thing/9780231153683",
+    "domains": [
+      "investing",
+      "decision-making"
+    ],
+    "difficulty": "intermediate",
+    "summary": "Marks’s memos, arranged as a book about second-level thinking, risk, and cycles. The title is a joke he sustains: there are many ‘most important’ things, because investing is a chain of judgments. Risk, in his account, is the probability of loss, not a volatility statistic. Cycles are not clocks. The book is calm and repetitive on purpose, which is either a virtue or a reason to read the original memos instead.",
+    "principles": [
+      "The consensus view is often already in the price.",
+      "Risk is not the same thing as volatility.",
+      "Superior results require a view that is both different and correct."
+    ],
+    "applications": [
+      "Ask what is already priced in before you call a fact insight.",
+      "Write the loss case, not only the base case."
+    ],
+    "critiques": "Oaktree’s credit specialism is the soil of the advice. It travels less cleanly to early-stage venture or to macro heroism. Marks is also, by design, better at avoiding ruin than at describing glory.",
+    "relatedThinkers": [
+      "howard-marks"
+    ],
+    "relatedModels": [
+      "second-order-thinking",
+      "asymmetric-risk"
+    ],
+    "sources": [
+      {
+        "label": "Columbia University Press",
+        "detail": "Howard Marks, The Most Important Thing (2011).",
+        "url": "https://cup.columbia.edu/book/the-most-important-thing/9780231153683"
+      }
+    ],
+    "plainWords": {
+      "meaning": "Marks’s memos, arranged as a book about second-level thinking, risk, and cycles. The title is a joke he sustains: there are many ‘most important’ things, because investing is a chain of judgments.",
+      "example": "For example, ask what is already priced in before you call a fact insight."
+    }
+  },
+  {
+    "slug": "principles-life-and-work",
+    "title": "Principles: Life and Work",
+    "authors": "Ray Dalio",
+    "year": "2017",
+    "publisher": "Simon & Schuster",
+    "publisherUrl": "https://www.simonandschuster.com/books/Principles/Ray-Dalio/9781501124020",
+    "domains": [
+      "decision-making",
+      "leadership"
+    ],
+    "difficulty": "intermediate",
+    "summary": "Dalio’s attempt to turn Bridgewater’s culture into a set of principles: radical transparency, believability-weighted decisions, and the formula that pain plus reflection equals progress. The life half is a memoir of building a hedge fund. The work half is an operating system. Both are more particular, and more aggressive, than the packaged quotes suggest. The idea of writing principles down so they can be tested is the part that survives disagreement with the culture.",
+    "principles": [
+      "Write the rule you think you are using, so it can fail in public.",
+      "Pain is information only if you reflect before you rewrite history.",
+      "Not every opinion deserves the same weight, including yours."
+    ],
+    "applications": [
+      "After a mistake, write the principle you now hold, in a sentence someone else could apply.",
+      "Separate a cultural export of Bridgewater from a principle you have actually tested."
+    ],
+    "critiques": "Reporting on Bridgewater has described a culture that many people experienced as harsher than the book’s language. Believability weighting can also become a new hierarchy. The macro templates in Dalio’s other work are contested.",
+    "relatedThinkers": [
+      "ray-dalio"
+    ],
+    "relatedModels": [
+      "feedback-loops",
+      "second-order-thinking"
+    ],
+    "sources": [
+      {
+        "label": "Simon & Schuster",
+        "detail": "Ray Dalio, Principles (2017).",
+        "url": "https://www.simonandschuster.com/books/Principles/Ray-Dalio/9781501124020"
+      }
+    ],
+    "plainWords": {
+      "meaning": "Dalio’s attempt to turn Bridgewater’s culture into a set of principles: radical transparency, believability-weighted decisions, and the formula that pain plus reflection equals progress. The life half is a memoir of building a hedge fund.",
+      "example": "For example, after a mistake, write the principle you now hold, in a sentence someone else could apply."
+    }
+  },
+  {
+    "slug": "the-innovators-dilemma",
+    "title": "The Innovator's Dilemma",
+    "authors": "Clayton M. Christensen",
+    "year": "1997",
+    "publisher": "Harvard Business Review Press",
+    "publisherUrl": "https://www.hbsp.harvard.edu/product/1016-PBK-ENG",
+    "domains": [
+      "innovation",
+      "strategy"
+    ],
+    "difficulty": "intermediate",
+    "summary": "Christensen’s account of how well-run companies fail by listening to their best customers. Disruptive innovations, in his specific sense, start worse on the dimensions incumbents value and better on dimensions new customers will accept — often cheaper, smaller, or simpler — and then move up. The disk-drive history is the core evidence. The term ‘disruption’ has since been stretched until it means any new thing. The book’s definition is narrower and more useful than the slogan.",
+    "principles": [
+      "Good management can cause the failure, because it allocates resources to current customers.",
+      "A worse product on the old metric can be the relevant product on a new one.",
+      "Separate sustaining improvement from the disruptive pattern. Do not use one word for both."
+    ],
+    "applications": [
+      "Ask which customer your roadmap is forbidden to disappoint.",
+      "If you call something disruptive, say which performance dimension it is worse on."
+    ],
+    "critiques": "Jill Lepore and others have challenged the case selection and the predictive record. Some of Christensen’s favourite examples aged badly. Use the mechanism. Do not treat the book as prophecy.",
+    "relatedThinkers": [
+      "clayton-christensen"
+    ],
+    "relatedModels": [
+      "second-order-thinking",
+      "sunk-cost"
+    ],
+    "sources": [
+      {
+        "label": "Harvard Business Review Press",
+        "detail": "Clayton M. Christensen, The Innovator’s Dilemma (1997).",
+        "url": "https://www.hbsp.harvard.edu/product/1016-PBK-ENG"
+      }
+    ],
+    "plainWords": {
+      "meaning": "Christensen’s account of how well-run companies fail by listening to their best customers. Disruptive innovations, in his specific sense, start worse on the dimensions incumbents value and better on dimensions new customers will accept — often cheaper, smaller, or simpler — and then move up.",
+      "example": "For example, ask which customer your roadmap is forbidden to disappoint."
+    }
+  },
+  {
+    "slug": "competitive-strategy",
+    "title": "Competitive Strategy",
+    "authors": "Michael E. Porter",
+    "year": "1980",
+    "publisher": "Free Press",
+    "publisherUrl": "https://www.simonandschuster.com/books/Competitive-Strategy/Michael-E-Porter/9780684841489",
+    "domains": [
+      "strategy"
+    ],
+    "difficulty": "advanced",
+    "summary": "Porter’s full statement of industry analysis and of generic strategies: cost leadership, differentiation, and focus. The five forces are the part everyone remembers. The more demanding claim is that strategy is a choice of position, which means choosing what not to do. The book is dry, taxonomic, and still the cleanest vocabulary for why some industries are poor homes for profit. It is a product of 1980 industrial organisation, and it shows.",
+    "principles": [
+      "Industry structure pushes on profit before talent does.",
+      "A strategy that does not refuse something is a list of goals.",
+      "Stuck in the middle is a position, and usually a bad one."
+    ],
+    "applications": [
+      "Fill the five forces with facts before a market-entry memo.",
+      "Name the customer you will not serve."
+    ],
+    "critiques": "Later strategy writing, including Rumelt’s, finds the generic strategies too static. Ecosystems and rapid technological change fit the 1980 frames awkwardly. Porter’s own firm’s later consulting work is not an argument for or against the theory.",
+    "relatedThinkers": [
+      "michael-porter"
+    ],
+    "relatedModels": [
+      "porters-five-forces"
+    ],
+    "sources": [
+      {
+        "label": "Free Press",
+        "detail": "Michael E. Porter, Competitive Strategy (1980).",
+        "url": "https://www.simonandschuster.com/books/Competitive-Strategy/Michael-E-Porter/9780684841489"
+      }
+    ],
+    "plainWords": {
+      "meaning": "Porter’s full statement of industry analysis and of generic strategies: cost leadership, differentiation, and focus. The five forces are the part everyone remembers.",
+      "example": "For example, fill the five forces with facts before a market-entry memo."
+    }
+  },
+  {
+    "slug": "the-effective-executive",
+    "title": "The Effective Executive",
+    "authors": "Peter F. Drucker",
+    "year": "1967",
+    "publisher": "Harper Business",
+    "publisherUrl": "https://www.harpercollins.com/products/the-effective-executive-peter-f-drucker",
+    "domains": [
+      "leadership",
+      "decision-making"
+    ],
+    "difficulty": "foundational",
+    "summary": "Drucker on effectiveness as a habit of knowledge workers: managing time, focusing on contribution, making strength productive, concentrating, and making decisions with dissent built in. The famous claim that there is nothing so useless as doing efficiently what should not be done at all sits in this neighbourhood of his work, and readers should check the wording in context rather than on a poster. The book is practical and pre-digital. Its insistence on concentration has not aged.",
+    "principles": [
+      "Effectiveness is a practice, not a trait you either have or lack.",
+      "Time is the scarce resource, and most of it is not under your control until you measure it.",
+      "A decision without disagreement has not been tested."
+    ],
+    "applications": [
+      "Record a week of time before you redesign the role.",
+      "Require one serious dissent in any decision above a threshold you write down."
+    ],
+    "critiques": "Drucker’s later reputation as a guru smoothed the edges. The book assumes an executive with real discretion. Many jobs called leadership do not have it. Some of the corporate examples are of their era.",
+    "relatedThinkers": [
+      "peter-drucker"
+    ],
+    "relatedModels": [
+      "opportunity-cost",
+      "eisenhower-matrix"
+    ],
+    "sources": [
+      {
+        "label": "Harper",
+        "detail": "Peter F. Drucker, The Effective Executive (1967).",
+        "url": "https://www.harpercollins.com/products/the-effective-executive-peter-f-drucker"
+      }
+    ],
+    "plainWords": {
+      "meaning": "Drucker on effectiveness as a habit of knowledge workers: managing time, focusing on contribution, making strength productive, concentrating, and making decisions with dissent built in. The famous claim that there is nothing so useless as doing efficiently what should not be done at all sits in this neighbourhood of his work, and readers should check the wording in context rather than on a poster.",
+      "example": "For example, record a week of time before you redesign the role."
+    }
+  },
+  {
+    "slug": "antifragile",
+    "title": "Antifragile",
+    "authors": "Nassim Nicholas Taleb",
+    "year": "2012",
+    "publisher": "Random House",
+    "publisherUrl": "https://www.penguinrandomhouse.com/books/176227/antifragile-by-nassim-nicholas-taleb/",
+    "domains": [
+      "decision-making",
+      "philosophy"
+    ],
+    "difficulty": "advanced",
+    "summary": "Taleb’s argument that some systems gain from volatility, and that modern institutions harm themselves by suppressing small stresses until a large one arrives. The opening image — wind puts out a candle and feeds a fire — is his, and it organises the book. Optionality, skin in the game, and via negativa (improve by removing) are the practical tools. The tone is combative, the targets are many, and the reader has to separate a sharp distinction from a feud.",
+    "principles": [
+      "Suppressing all volatility can increase fragility.",
+      "Prefer options with limited downside when you cannot forecast.",
+      "Removal is often a better intervention than addition."
+    ],
+    "applications": [
+      "Find the small stress your system currently hides.",
+      "Put a cap on the downside of any experiment you call an option."
+    ],
+    "critiques": "The book attacks fields in broad strokes, and specialists have answered on medicine, academia, and history. ‘Antifragile’ is easy to claim and hard to demonstrate. Read the definition before you use the word about a startup.",
+    "relatedThinkers": [
+      "nassim-taleb"
+    ],
+    "relatedModels": [
+      "antifragility",
+      "optionality"
+    ],
+    "sources": [
+      {
+        "label": "Random House",
+        "detail": "Nassim Nicholas Taleb, Antifragile (2012).",
+        "url": "https://www.penguinrandomhouse.com/books/176227/antifragile-by-nassim-nicholas-taleb/"
+      }
+    ],
+    "plainWords": {
+      "meaning": "Taleb’s argument that some systems gain from volatility, and that modern institutions harm themselves by suppressing small stresses until a large one arrives. The opening image — wind puts out a candle and feeds a fire — is his, and it organises the book.",
+      "example": "For example, find the small stress your system currently hides."
+    }
+  },
+  {
+    "slug": "skin-in-the-game",
+    "title": "Skin in the Game",
+    "authors": "Nassim Nicholas Taleb",
+    "year": "2018",
+    "publisher": "Random House",
+    "publisherUrl": "https://www.penguinrandomhouse.com/books/537828/skin-in-the-game-by-nassim-nicholas-taleb/",
+    "domains": [
+      "decision-making",
+      "ethics"
+    ],
+    "difficulty": "intermediate",
+    "summary": "Taleb’s moral and epistemic claim that people who do not bear the downside of their advice should not be trusted with the upside of being heard. Symmetry, in his account, is an ethical filter and a way of producing better knowledge. The book ranges across traders, bureaucrats, religion, and inequality. It is sharper as a test — who pays if this is wrong? — than as a complete politics.",
+    "principles": [
+      "Advice without downside is cheap.",
+      "Symmetry between gain and loss disciplines talk.",
+      "Some risks are transferred, not reduced, by people who will not be there when they arrive."
+    ],
+    "applications": [
+      "On any proposal, write the name of the person who pays if it fails.",
+      "Be suspicious of a strategy whose advocate has a bonus for the attempt and no cost for the miss."
+    ],
+    "critiques": "The symmetry test can be crude. Limited liability and insurance exist for reasons he underweights. The polemical chapters will persuade readers who already like the enemies he has chosen.",
+    "relatedThinkers": [
+      "nassim-taleb"
+    ],
+    "relatedModels": [
+      "asymmetric-risk",
+      "inversion"
+    ],
+    "sources": [
+      {
+        "label": "Random House",
+        "detail": "Nassim Nicholas Taleb, Skin in the Game (2018).",
+        "url": "https://www.penguinrandomhouse.com/books/537828/skin-in-the-game-by-nassim-nicholas-taleb/"
+      }
+    ],
+    "plainWords": {
+      "meaning": "Taleb’s moral and epistemic claim that people who do not bear the downside of their advice should not be trusted with the upside of being heard. Symmetry, in his account, is an ethical filter and a way of producing better knowledge.",
+      "example": "For example, on any proposal, write the name of the person who pays if it fails."
+    }
+  }
 ]

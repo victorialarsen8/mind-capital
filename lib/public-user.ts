@@ -1,8 +1,10 @@
+import { hasAvatar } from "./avatar";
 import { greeting, memberNumber, memberSince } from "./membership";
 import type { UserRecord } from "./store";
 
-export function publicUser(user: UserRecord) {
+export async function publicUser(user: UserRecord) {
   return {
+    hasPhoto: await hasAvatar(user.id),
     id: user.id,
     email: user.email,
     name: user.name,

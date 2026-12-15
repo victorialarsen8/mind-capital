@@ -9,6 +9,7 @@ export default function ShelfItem() {
   const { token } = useSession();
   const [title, setTitle] = useState("");
   const [body, setBody] = useState("");
+  const [plain, setPlain] = useState("");
   const [note, setNote] = useState("");
   useEffect(() => {
     const path = kind === "perspectives" ? `perspectives/${slug}` : kind === "cases" ? "cases" : `${kind}/${slug}`;
@@ -22,11 +23,14 @@ export default function ShelfItem() {
       const record = (data[kind.slice(0, -1)] || data.model || data.book || data.thinker || data.perspective || data.challenge || data) as Record<string, unknown>;
       setTitle(String(record.name || record.title || record.text || slug));
       setBody(String(record.meaning || record.summary || record.bio || record.sideABody || record.prompt || record.body || ""));
+      const words = record.plainWords as { meaning?: string; example?: string } | undefined;
+      setPlain(words?.meaning && words.example ? `${words.meaning}\n\n${words.example}` : "");
     }).catch((reason: Error) => setBody(reason.message));
   }, [kind, slug, token]);
   return (
     <ScrollView style={styles.screen} contentContainerStyle={styles.content}>
       <Text style={styles.title}>{title}</Text>
+      {plain ? <Text style={styles.body}>In plain words{"\n"}{plain}</Text> : null}
       <Text style={styles.body}>{body}</Text>
       {kind === "models" || kind === "perspectives" ? (
         <>

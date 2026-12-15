@@ -10,10 +10,25 @@
     "sideBBody": "Contentment is the judgment that more would not improve the thing that matters, and might damage it. Stoic and Daoist texts treat the chase itself as a disorder. In capital allocation, ‘enough’ is what stops a sound compounder from becoming a reckless one. Morgan Housel’s writing on enough is a modern, non-spiritual version of the same brake.",
     "sideBMerits": "It protects attention, relationships, and downside. It makes a definition of success that a person can actually inhabit.",
     "sideBLimits": "It can be privilege speaking. People with security preach contentment to people who are still exposed. It can also freeze a firm that needed one more act of nerve.",
-    "thinkersA": ["Aristotle", "Andrew Grove"],
-    "thinkersB": ["Seneca", "Lao Tzu"],
+    "thinkersA": [
+      "Aristotle",
+      "Andrew Grove"
+    ],
+    "thinkersB": [
+      "Seneca",
+      "Lao Tzu"
+    ],
     "prompt": "Where, in your actual work, would one more unit of ambition improve the result, and where would it only feed a status game? Write the boundary as a number or a refusal, not as a mood.",
-    "sources": [{"label": "Seneca and Housel", "detail": "Seneca, De Brevitate Vitae, on time wasted in the appearance of occupation. Morgan Housel, The Psychology of Money (2020), on ‘enough’ as a financial skill."}]
+    "sources": [
+      {
+        "label": "Seneca and Housel",
+        "detail": "Seneca, De Brevitate Vitae, on time wasted in the appearance of occupation. Morgan Housel, The Psychology of Money (2020), on ‘enough’ as a financial skill."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Ambition is the refusal to treat the present arrangement as the measure of a life or a firm. Contentment is the judgment that more would not improve the thing that matters, and might damage it.",
+      "example": "For example, a decision that only hears “Ambition” and never “Contentment” has only taken half of this argument."
+    }
   },
   {
     "slug": "loyalty-and-self-interest",
@@ -26,10 +41,23 @@
     "sideBBody": "Self-interest, cleanly named, is not villainy. Adam Smith’s point, often caricatured, was that people pursuing their own affairs can serve others through exchange. Inside a firm, a person who will not examine their own interest will be used by someone who has examined it for them. Munger’s line of thought on incentives belongs here.",
     "sideBMerits": "It is legible. Incentives you can see are safer than sacrifices you only romanticise. It forces a fair bargain into the open.",
     "sideBLimits": "Narrow self-interest defects in repeated games, strips institutions, and cannot explain why anyone keeps a promise when detection is unlikely.",
-    "thinkersA": ["Confucius"],
-    "thinkersB": ["Charlie Munger"],
+    "thinkersA": [
+      "Confucius"
+    ],
+    "thinkersB": [
+      "Charlie Munger"
+    ],
     "prompt": "Name one loyalty you are keeping out of principle and one you are keeping out of fear. What would a self-interested reading of each actually recommend?",
-    "sources": [{"label": "Incentives", "detail": "Charlie Munger’s talk ‘The Psychology of Human Misjudgment,’ collected in Poor Charlie’s Almanack, on the force of incentives. The Analects, on duty within relationships."}]
+    "sources": [
+      {
+        "label": "Incentives",
+        "detail": "Charlie Munger’s talk ‘The Psychology of Human Misjudgment,’ collected in Poor Charlie’s Almanack, on the force of incentives. The Analects, on duty within relationships."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Loyalty is a commitment that outlasts the day’s calculation. Self-interest, cleanly named, is not villainy.",
+      "example": "For example, a decision that only hears “Loyalty” and never “Self-interest” has only taken half of this argument."
+    }
   },
   {
     "slug": "discipline-and-flexibility",
@@ -42,10 +70,23 @@
     "sideBBody": "Flexibility is the willingness to change a plan when the facts change, without treating the change as a moral collapse. Bezos’s shareholder-letter distinction — stubborn on vision, flexible on details — is a reported theme of Amazon’s letters and interviews; the exact wording should be checked against the 2016 and nearby letters rather than a poster. Boyd’s orientation step is the military version: update the lens, then act.",
     "sideBMerits": "It prevents a sunk-cost march. It is how a strategy survives contact with a customer.",
     "sideBLimits": "Flexibility can be a lack of nerve. If every quarter produces a new thesis, nothing compounds and no one can tell what you believe.",
-    "thinkersA": ["Aristotle"],
-    "thinkersB": ["John Boyd"],
+    "thinkersA": [
+      "Aristotle"
+    ],
+    "thinkersB": [
+      "John Boyd"
+    ],
     "prompt": "Which of your current rules deserves to be boring and repeated, and which is due for a revision because the world it assumed has moved?",
-    "sources": [{"label": "Aristotle; Boyd", "detail": "Nicomachean Ethics II on learning by doing. John Boyd’s OODA briefings, as discussed by Robert Coram, Boyd (2002)."}]
+    "sources": [
+      {
+        "label": "Aristotle; Boyd",
+        "detail": "Nicomachean Ethics II on learning by doing. John Boyd’s OODA briefings, as discussed by Robert Coram, Boyd (2002)."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Discipline is action that does not renegotiate itself every morning. Flexibility is the willingness to change a plan when the facts change, without treating the change as a moral collapse.",
+      "example": "For example, a decision that only hears “Discipline” and never “Flexibility” has only taken half of this argument."
+    }
   },
   {
     "slug": "execution-and-patience",
@@ -58,10 +99,24 @@
     "sideBBody": "Patience is the refusal to spend an advantage just because you can. Buffett’s preference for waiting, and Marks’s insistence that cycles are not on your calendar, are the investing versions. In strategy, patience is how you avoid fighting on the rival’s timing.",
     "sideBMerits": "It keeps dry powder and reputation for the moment they are worth more. It lets compounding work.",
     "sideBLimits": "Patience is indistinguishable from avoidance until you can say what you are waiting to see. ‘We are being thoughtful’ is often fear.",
-    "thinkersA": ["Andrew Grove"],
-    "thinkersB": ["Howard Marks", "Warren Buffett"],
+    "thinkersA": [
+      "Andrew Grove"
+    ],
+    "thinkersB": [
+      "Howard Marks",
+      "Warren Buffett"
+    ],
     "prompt": "For the decision in front of you, what irreversible harm does speed risk, and what irreversible harm does delay risk? Answer with the harm, not with your temperament.",
-    "sources": [{"label": "Grove; Marks", "detail": "Andrew S. Grove, High Output Management (1983) and Only the Paranoid Survive (1996). Howard Marks, The Most Important Thing (2011), on cycles and waiting."}]
+    "sources": [
+      {
+        "label": "Grove; Marks",
+        "detail": "Andrew S. Grove, High Output Management (1983) and Only the Paranoid Survive (1996). Howard Marks, The Most Important Thing (2011), on cycles and waiting."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Speed is a competitive fact when a window closes: a hire, a regulatory moment, a customer who will not wait. Patience is the refusal to spend an advantage just because you can.",
+      "example": "For example, a decision that only hears “Rapid execution” and never “Strategic patience” has only taken half of this argument."
+    }
   },
   {
     "slug": "specialisation-and-diversification",
@@ -74,10 +129,24 @@
     "sideBBody": "Diversification is a way of not needing to be right about one bet. In a portfolio it is almost a duty when you do not have a real edge. In a company it can be resilience: more than one product, more than one supplier. It is not, by itself, a strategy.",
     "sideBMerits": "It caps the damage of being wrong. It keeps optionality alive.",
     "sideBLimits": "Diworsification — a word Peter Lynch used for expanding into what you do not understand — destroys the edge specialisation built. A diversified mediocrity has many ways to be average.",
-    "thinkersA": ["Michael Porter"],
-    "thinkersB": ["Peter Lynch", "Charlie Munger"],
+    "thinkersA": [
+      "Michael Porter"
+    ],
+    "thinkersB": [
+      "Peter Lynch",
+      "Charlie Munger"
+    ],
     "prompt": "Where are you specialised by design, and where are you merely narrow? Where are you diversified, and where are you only unfocused?",
-    "sources": [{"label": "Porter; Lynch", "detail": "Michael E. Porter, Competitive Strategy (1980), on focus. Peter Lynch, One Up on Wall Street (1989), including his warning against diworsification."}]
+    "sources": [
+      {
+        "label": "Porter; Lynch",
+        "detail": "Michael E. Porter, Competitive Strategy (1980), on focus. Peter Lynch, One Up on Wall Street (1989), including his warning against diworsification."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Specialisation is how skill becomes deep enough to be rare. Diversification is a way of not needing to be right about one bet.",
+      "example": "For example, a decision that only hears “Specialisation” and never “Diversification” has only taken half of this argument."
+    }
   },
   {
     "slug": "perfectionism-and-progress",
@@ -90,10 +159,23 @@
     "sideBBody": "Progress is a smaller true thing in the world, early enough to be corrected. Software, writing, and most management benefit from a version someone else can react to. The Stoic practice of returning to the work tomorrow assumes you produced something today.",
     "sideBMerits": "It creates information and momentum. It keeps the standard in contact with reality.",
     "sideBLimits": "A culture of perpetual beta can smuggle carelessness. Some domains do not get a second release.",
-    "thinkersA": ["Donella Meadows"],
-    "thinkersB": ["Jeff Bezos"],
+    "thinkersA": [
+      "Donella Meadows"
+    ],
+    "thinkersB": [
+      "Jeff Bezos"
+    ],
     "prompt": "Is the thing you are holding back in a domain where a flaw is reversible? If it is not, say what the flaw would cost. If it is, ship the next true increment this week.",
-    "sources": [{"label": "Practice", "detail": "This contrast is an original editorial frame. It draws on the distinction between reversible and irreversible decisions, a theme of Jeff Bezos’s 2015 Amazon shareholder letter (Type 1 and Type 2 decisions), and on ordinary safety engineering."}]
+    "sources": [
+      {
+        "label": "Practice",
+        "detail": "This contrast is an original editorial frame. It draws on the distinction between reversible and irreversible decisions, a theme of Jeff Bezos’s 2015 Amazon shareholder letter (Type 1 and Type 2 decisions), and on ordinary safety engineering."
+      }
+    ],
+    "plainWords": {
+      "meaning": "A standard that will not ship a known defect is not a neurosis in a bridge, a drug, or a promise you cannot retract. Progress is a smaller true thing in the world, early enough to be corrected.",
+      "example": "For example, a decision that only hears “Perfectionism” and never “Progress” has only taken half of this argument."
+    }
   },
   {
     "slug": "risk-and-preservation",
@@ -106,10 +188,24 @@
     "sideBBody": "Graham’s margin of safety and Buffett’s public emphasis on not losing are this side. Preservation is not timidity. It is the decision to stay in the game so that compounding has a vehicle. Cash, redundancy, and the refusal of leverage you do not understand are tools, not personalities.",
     "sideBMerits": "It survives the bet that was wrong. It keeps reputation and dry powder together.",
     "sideBLimits": "Preservation can become a hoard. Inflation, obsolescence, and a competitor who did take the risk are also ways of losing.",
-    "thinkersA": ["Nassim Taleb"],
-    "thinkersB": ["Benjamin Graham", "Warren Buffett"],
+    "thinkersA": [
+      "Nassim Taleb"
+    ],
+    "thinkersB": [
+      "Benjamin Graham",
+      "Warren Buffett"
+    ],
     "prompt": "Which of your current risks can end the game, and which can only embarrass you? Preserve against the first. Do not use the first as an excuse to avoid the second.",
-    "sources": [{"label": "Graham; Taleb", "detail": "Benjamin Graham, The Intelligent Investor, on margin of safety. Nassim Nicholas Taleb, Antifragile (2012), on optionality and ruin."}]
+    "sources": [
+      {
+        "label": "Graham; Taleb",
+        "detail": "Benjamin Graham, The Intelligent Investor, on margin of safety. Nassim Nicholas Taleb, Antifragile (2012), on optionality and ruin."
+      }
+    ],
+    "plainWords": {
+      "meaning": "A return requires exposure. Graham’s margin of safety and Buffett’s public emphasis on not losing are this side.",
+      "example": "For example, a decision that only hears “Risk-taking” and never “Capital preservation” has only taken half of this argument."
+    }
   },
   {
     "slug": "logic-and-intuition",
@@ -122,10 +218,24 @@
     "sideBBody": "Intuition is compressed experience. Kahneman and Gary Klein’s later exchange agreed, roughly, that it can be trusted where the environment is regular and the person has had real feedback. A firefighter’s feel for a room is not the same object as a founder’s feel for a market they have never lost money in.",
     "sideBMerits": "It is fast, and in a kind environment it holds information the model dropped.",
     "sideBLimits": "It is also where bias hides, because it arrives as certainty rather than as a draft. Unkind environments reward the person who feels sure.",
-    "thinkersA": ["Daniel Kahneman"],
-    "thinkersB": ["Gary Klein", "Daniel Kahneman"],
+    "thinkersA": [
+      "Daniel Kahneman"
+    ],
+    "thinkersB": [
+      "Gary Klein",
+      "Daniel Kahneman"
+    ],
     "prompt": "Is the environment you are judging kind — frequent, clear feedback — or unkind? Trust the trained intuition only in the first. In the second, write the argument down.",
-    "sources": [{"label": "Kahneman", "detail": "Daniel Kahneman, Thinking, Fast and Slow (2011). Kahneman and Klein, ‘Conditions for Intuitive Expertise,’ American Psychologist 64 (2009)."}]
+    "sources": [
+      {
+        "label": "Kahneman",
+        "detail": "Daniel Kahneman, Thinking, Fast and Slow (2011). Kahneman and Klein, ‘Conditions for Intuitive Expertise,’ American Psychologist 64 (2009)."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Logic and explicit models force assumptions into a sentence. Intuition is compressed experience.",
+      "example": "For example, a decision that only hears “Logic” and never “Intuition” has only taken half of this argument."
+    }
   },
   {
     "slug": "growth-and-profitability",
@@ -138,10 +248,23 @@
     "sideBBody": "Profit is the test that a customer values the thing more than it costs to provide, without a permanent sponsor. Drucker’s claim that the purpose of a business is to create a customer still needs a second sentence: a customer who can be served at a surplus. Profit funds the next experiment without asking permission.",
     "sideBMerits": "It is independence. It reveals whether the value is real.",
     "sideBLimits": "A profitable firm can shrink into irrelevance by refusing the investment growth required. Short-term margin targets have killed more than one franchise.",
-    "thinkersA": ["Jeff Bezos"],
-    "thinkersB": ["Peter Drucker"],
+    "thinkersA": [
+      "Jeff Bezos"
+    ],
+    "thinkersB": [
+      "Peter Drucker"
+    ],
     "prompt": "Is your growth creating a customer who would stay if the subsidy ended? If you are profitable, what investment are you refusing that the customer will eventually notice?",
-    "sources": [{"label": "Bezos; Drucker", "detail": "Jeff Bezos, Amazon shareholder letter, 1997. Peter Drucker, The Practice of Management (1954), on the purpose of a business."}]
+    "sources": [
+      {
+        "label": "Bezos; Drucker",
+        "detail": "Jeff Bezos, Amazon shareholder letter, 1997. Peter Drucker, The Practice of Management (1954), on the purpose of a business."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Growth is how a model that works reaches the people it is for, and how scale can lower a real cost. Profit is the test that a customer values the thing more than it costs to provide, without a permanent sponsor.",
+      "example": "For example, a decision that only hears “Growth” and never “Profitability” has only taken half of this argument."
+    }
   },
   {
     "slug": "persistence-and-quitting",
@@ -154,10 +277,23 @@
     "sideBBody": "Quitting is a decision about the future, not a confession about the past. Annie Duke has argued in Quit (2022) that good quitters have kill-criteria set in advance, so the decision is not made by ego in the moment. A stopped project returns time to something that can still work.",
     "sideBMerits": "It caps loss and restores opportunity. It is often the more courageous memo, because it is the one that looks like failure.",
     "sideBLimits": "A habit of quitting at the first discomfort never finds out what the work was. Other people also bear the cost when you leave a commitment you talked them into.",
-    "thinkersA": ["Donella Meadows"],
-    "thinkersB": ["Annie Duke"],
+    "thinkersA": [
+      "Donella Meadows"
+    ],
+    "thinkersB": [
+      "Annie Duke"
+    ],
     "prompt": "What evidence, stated now, would make you stop? If you cannot name it, you are not persisting. You are drifting.",
-    "sources": [{"label": "Duke; Meadows", "detail": "Annie Duke, Quit (Portfolio, 2022). Donella Meadows, Thinking in Systems (2008), on delays."}]
+    "sources": [
+      {
+        "label": "Duke; Meadows",
+        "detail": "Annie Duke, Quit (Portfolio, 2022). Donella Meadows, Thinking in Systems (2008), on delays."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Some work pays only after a long stretch of no signal. Quitting is a decision about the future, not a confession about the past.",
+      "example": "For example, a decision that only hears “Persistence” and never “Quitting” has only taken half of this argument."
+    }
   },
   {
     "slug": "transparency-and-discretion",
@@ -170,10 +306,23 @@
     "sideBBody": "Discretion is the judgment that not every fact belongs to every audience. Negotiations, personnel, security, and half-formed ideas need a room with a door. Confidentiality is what makes some truths sayable at all. It is not the same thing as secrecy used to avoid accountability.",
     "sideBMerits": "It protects people and unfinished thought. It lets a negotiation move.",
     "sideBLimits": "Discretion is the oldest hiding place for fraud and for decisions that would not survive daylight. If you cannot say who is excluded and why, you are probably hiding the decision from the people it binds.",
-    "thinkersA": ["Ray Dalio"],
-    "thinkersB": ["Hannah Arendt"],
+    "thinkersA": [
+      "Ray Dalio"
+    ],
+    "thinkersB": [
+      "Hannah Arendt"
+    ],
     "prompt": "Which facts in your current work would be improved by a wider audience, and which would harm a specific person without improving the decision? Name both.",
-    "sources": [{"label": "Dalio; Arendt", "detail": "Ray Dalio, Principles (2017). Hannah Arendt, The Human Condition (1958), on public and private. Reporting on Bridgewater’s culture is part of using Dalio critically."}]
+    "sources": [
+      {
+        "label": "Dalio; Arendt",
+        "detail": "Ray Dalio, Principles (2017). Hannah Arendt, The Human Condition (1958), on public and private. Reporting on Bridgewater’s culture is part of using Dalio critically."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Shared facts let other people correct you. Discretion is the judgment that not every fact belongs to every audience.",
+      "example": "For example, a decision that only hears “Transparency” and never “Discretion” has only taken half of this argument."
+    }
   },
   {
     "slug": "independence-and-collaboration",
@@ -186,9 +335,22 @@
     "sideBBody": "Most serious work is beyond one person’s information. Collaboration, when it is real, is a designed argument: different skills, the right to dissent, and a decision rule. It is not a meeting. Ostrom’s work on how communities actually govern a commons is a better picture than the slogan ‘teamwork.’",
     "sideBMerits": "It multiplies what can be noticed and what can be built. It creates a record of reasons.",
     "sideBLimits": "Groups hide, diffuse responsibility, and punish the person who slows a false consensus. Social proof is not a method.",
-    "thinkersA": ["Richard Feynman"],
-    "thinkersB": ["Elinor Ostrom"],
+    "thinkersA": [
+      "Richard Feynman"
+    ],
+    "thinkersB": [
+      "Elinor Ostrom"
+    ],
     "prompt": "Where do you need a view the room does not share, and where are you refusing help that would make the view less wrong? Design one dissent into the next collaborative decision.",
-    "sources": [{"label": "Feynman; Ostrom", "detail": "Richard Feynman, ‘Cargo Cult Science,’ Caltech commencement address, 1974. Elinor Ostrom, Governing the Commons (Cambridge University Press, 1990)."}]
+    "sources": [
+      {
+        "label": "Feynman; Ostrom",
+        "detail": "Richard Feynman, ‘Cargo Cult Science,’ Caltech commencement address, 1974. Elinor Ostrom, Governing the Commons (Cambridge University Press, 1990)."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Independence is the ability to see a thing before the room agrees, and to bear the period when you look wrong. Most serious work is beyond one person’s information.",
+      "example": "For example, a decision that only hears “Independence” and never “Collaboration” has only taken half of this argument."
+    }
   }
 ]

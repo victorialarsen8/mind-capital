@@ -5,18 +5,50 @@
     "epithet": "A teacher of cultivated authority",
     "era": "551–479 BCE",
     "region": "Lu, in what is now China",
-    "domains": ["ethics", "government"],
+    "domains": [
+      "ethics",
+      "government"
+    ],
     "bio": "Confucius taught that public authority depends on cultivated character, ritual, and a reciprocity that can be checked. The Analects are later disciples’ records, not an autobiography, and they have been used by empires he might not have recognised.",
     "background": "He sought office, often failed to hold it, and taught. The sayings were compiled over generations. Treating a single English sentence as ‘what Confucius said’ without a passage number is how the tradition gets turned into a calendar.",
-    "principles": ["Do not impose on others what you would not want imposed on you.", "Learning without thought is wasted; thought without learning is dangerous.", "A ruler’s example teaches more than a ruler’s slogans."],
-    "achievements": ["Gave East Asian political culture a durable language of duty, study, and ritual.", "The reciprocity saying is a practical ethical test that does not require a metaphysical system."],
-    "failures": ["The tradition built in his name often hardened into hierarchy and filial obedience that left little room for dissent.", "We do not have his unmediated voice. Confidence should match the text we actually have."],
+    "principles": [
+      "Do not impose on others what you would not want imposed on you.",
+      "Learning without thought is wasted; thought without learning is dangerous.",
+      "A ruler’s example teaches more than a ruler’s slogans."
+    ],
+    "achievements": [
+      "Gave East Asian political culture a durable language of duty, study, and ritual.",
+      "The reciprocity saying is a practical ethical test that does not require a metaphysical system."
+    ],
+    "failures": [
+      "The tradition built in his name often hardened into hierarchy and filial obedience that left little room for dissent.",
+      "We do not have his unmediated voice. Confidence should match the text we actually have."
+    ],
     "contributions": "He tied legitimacy to self-cultivation. That is a demand on anyone who wants to be obeyed, and it is still an uncomfortable one.",
-    "quotations": [{"text": "What you do not want done to yourself, do not do to others.", "source": "Analects 15.24, translated by James Legge.", "certainty": "verified", "quoteType": "direct"}],
-    "books": ["The Analects"],
+    "quotations": [
+      {
+        "text": "What you do not want done to yourself, do not do to others.",
+        "source": "Analects 15.24, translated by James Legge.",
+        "certainty": "verified",
+        "quoteType": "direct"
+      }
+    ],
+    "books": [
+      "The Analects"
+    ],
     "criticism": "Modern states have claimed him for order. Critics, including reformers inside the tradition, have argued that ritual can become a technology of deference. Read the reciprocity line as a constraint on power, not as a command to submit.",
     "modernLessons": "Before you announce a rule, run it backwards on yourself. If you would not accept it from your own manager, you are not leading. You are decorating a preference.",
-    "sources": [{"label": "Legge", "detail": "The Analects, James Legge translation.", "url": "https://www.gutenberg.org/ebooks/4094"}]
+    "sources": [
+      {
+        "label": "Legge",
+        "detail": "The Analects, James Legge translation.",
+        "url": "https://www.gutenberg.org/ebooks/4094"
+      }
+    ],
+    "plainWords": {
+      "meaning": "Confucius taught that public authority depends on cultivated character, ritual, and a reciprocity that can be checked. The Analects are later disciples’ records, not an autobiography, and they have been used by empires he might not have recognised.",
+      "example": "For example, before you announce a rule, run it backwards on yourself."
+    }
   },
   {
     "slug": "lao-tzu",
@@ -24,18 +56,50 @@
     "epithet": "A name attached to a book more certain than the man",
     "era": "Traditionally 6th century BCE; the text is later",
     "region": "China",
-    "domains": ["Daoism", "power"],
+    "domains": [
+      "Daoism",
+      "power"
+    ],
     "bio": "Lao Tzu is the traditional author of the Tao Te Ching. Scholars treat the figure as uncertain and the book as a composite. The text itself is what matters: a series of short, paradoxical arguments for power that does not strain, and for usefulness that looks like emptiness.",
     "background": "Legends of an archivist who left a book at a pass are not history. The chapters accumulated in the Warring States world. Translations diverge so far that a ‘quote’ should name its translator.",
-    "principles": ["Forced interference often creates the resistance it then has to crush.", "What is empty — a room, a hub, a pause — can be the working part.", "Knowing yourself is a different art from managing other people."],
-    "achievements": ["Gave Chinese and later world philosophy a serious alternative to activist statecraft.", "The image of the journey of a thousand li is still the best short argument for a real first step."],
-    "failures": ["‘Wu wei’ is constantly mistranslated as laziness. The text is harder than that, and the easy reading is a failure of his modern readers more than of him.", "A politics of non-interference can abandon people who needed an institution."],
+    "principles": [
+      "Forced interference often creates the resistance it then has to crush.",
+      "What is empty — a room, a hub, a pause — can be the working part.",
+      "Knowing yourself is a different art from managing other people."
+    ],
+    "achievements": [
+      "Gave Chinese and later world philosophy a serious alternative to activist statecraft.",
+      "The image of the journey of a thousand li is still the best short argument for a real first step."
+    ],
+    "failures": [
+      "‘Wu wei’ is constantly mistranslated as laziness. The text is harder than that, and the easy reading is a failure of his modern readers more than of him.",
+      "A politics of non-interference can abandon people who needed an institution."
+    ],
     "contributions": "He made restraint look like skill. Leaders who only know how to add will not understand him, which is why they should try.",
-    "quotations": [{"text": "The journey of a thousand li commenced with a single step.", "source": "Tao Te Ching, chapter 64, James Legge’s clause. The chapter also speaks of the tree and the tower; the step is not the whole thought.", "certainty": "verified", "quoteType": "direct"}],
-    "books": ["Tao Te Ching"],
+    "quotations": [
+      {
+        "text": "The journey of a thousand li commenced with a single step.",
+        "source": "Tao Te Ching, chapter 64, James Legge’s clause. The chapter also speaks of the tree and the tower; the step is not the whole thought.",
+        "certainty": "verified",
+        "quoteType": "direct"
+      }
+    ],
+    "books": [
+      "Tao Te Ching"
+    ],
     "criticism": "Quietism can flatter a person who does not want to decide. The text’s distrust of cleverness can also become anti-intellectual. Use it as a check on frenzy, not as a personality.",
     "modernLessons": "If every control you add creates a new way to hide, you are in the book’s territory. Remove one intervention and see what the system does when it is not being improved at.",
-    "sources": [{"label": "Legge", "detail": "Tao Te Ching, James Legge.", "url": "https://www.gutenberg.org/ebooks/216"}]
+    "sources": [
+      {
+        "label": "Legge",
+        "detail": "Tao Te Ching, James Legge.",
+        "url": "https://www.gutenberg.org/ebooks/216"
+      }
+    ],
+    "plainWords": {
+      "meaning": "Lao Tzu is the traditional author of the Tao Te Ching. Scholars treat the figure as uncertain and the book as a composite.",
+      "example": "For example, if every control you add creates a new way to hide, you are in the book’s territory."
+    }
   },
   {
     "slug": "soren-kierkegaard",
@@ -43,18 +107,51 @@
     "epithet": "A Christian writer who distrusted the crowd, including the pious crowd",
     "era": "1813–1855",
     "region": "Copenhagen",
-    "domains": ["existentialism", "faith"],
+    "domains": [
+      "existentialism",
+      "faith"
+    ],
     "bio": "Kierkegaard wrote under his own name and under masks, against Hegelian system-building and against a comfortable Danish Christendom. He insisted that a life is lived forward by a particular person, and only understood, partially, afterwards.",
     "background": "He broke an engagement, spent his inheritance on books, and fought the church and the press in public. The pseudonyms are a method: different voices get to say what a single doctrine would flatten.",
-    "principles": ["A life is understood backwards and lived forwards. The journal entry is more careful than the slogan.", "The crowd is not a substitute for a decision.", "Irony and anxiety are information, not moods to be cured first."],
-    "achievements": ["Opened the existential tradition later associated with Sartre and others, while remaining a Christian writer they did not follow.", "Showed that a system can be intellectually impressive and existentially evasive."],
-    "failures": ["The broken engagement with Regine Olsen is not a charming anecdote. It is a harm.", "The indirect style lets readers pick the mask they already like and ignore the religious demand he thought was the point."],
+    "principles": [
+      "A life is understood backwards and lived forwards. The journal entry is more careful than the slogan.",
+      "The crowd is not a substitute for a decision.",
+      "Irony and anxiety are information, not moods to be cured first."
+    ],
+    "achievements": [
+      "Opened the existential tradition later associated with Sartre and others, while remaining a Christian writer they did not follow.",
+      "Showed that a system can be intellectually impressive and existentially evasive."
+    ],
+    "failures": [
+      "The broken engagement with Regine Olsen is not a charming anecdote. It is a harm.",
+      "The indirect style lets readers pick the mask they already like and ignore the religious demand he thought was the point."
+    ],
     "contributions": "He made the single person, choosing, the unit of seriousness. Strategy that only speaks of ‘the organisation’ can use the correction.",
-    "quotations": [{"text": "It is perfectly true, as the philosophers say, that life must be understood backwards. But they forget the other proposition, that it must be lived forwards.", "source": "Kierkegaard’s journal, 1843 (JJ:167). The short slogan is a compression of this entry.", "certainty": "verified", "quoteType": "direct"}],
-    "books": ["Fear and Trembling", "The Sickness Unto Death", "The journals"],
+    "quotations": [
+      {
+        "text": "It is perfectly true, as the philosophers say, that life must be understood backwards. But they forget the other proposition, that it must be lived forwards.",
+        "source": "Kierkegaard’s journal, 1843 (JJ:167). The short slogan is a compression of this entry.",
+        "certainty": "verified",
+        "quoteType": "direct"
+      }
+    ],
+    "books": [
+      "Fear and Trembling",
+      "The Sickness Unto Death",
+      "The journals"
+    ],
     "criticism": "His attack on the crowd can become a romance of isolation. Later existentialism secularised him in ways he would have hated. Neither use exhausts the books, and both can distort them.",
     "modernLessons": "You will not have the whole interpretation before you have to choose. Waiting for a complete theory is one of the ways a life does not get lived. Decide with a named uncertainty, not with a fantasy of hindsight in advance.",
-    "sources": [{"label": "Journals", "detail": "The 1843 journal entry is standardly cited as JJ:167 in the Kierkegaard’s Journals and Notebooks edition."}]
+    "sources": [
+      {
+        "label": "Journals",
+        "detail": "The 1843 journal entry is standardly cited as JJ:167 in the Kierkegaard’s Journals and Notebooks edition."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Kierkegaard wrote under his own name and under masks, against Hegelian system-building and against a comfortable Danish Christendom. He insisted that a life is lived forward by a particular person, and only understood, partially, afterwards.",
+      "example": "For example, you will not have the whole interpretation before you have to choose."
+    }
   },
   {
     "slug": "hannah-arendt",
@@ -62,18 +159,52 @@
     "epithet": "A political thinker who refused to call every horror a mystery",
     "era": "1906–1975",
     "region": "Germany, France, and the United States",
-    "domains": ["politics", "thought"],
+    "domains": [
+      "politics",
+      "thought"
+    ],
     "bio": "Arendt fled Nazi Germany, reported on Eichmann’s trial, and spent her American career distinguishing political action from administration, labour, and violence. She is not a saint of liberalism or a villain of it. She is a writer who made distinctions people still trip over.",
     "background": "Trained in philosophy in the German tradition, including under Heidegger, she became a stateless refugee and then an American political thinker. The origins of totalitarianism and the Eichmann report are the books that made her public, and both remain argued over.",
-    "principles": ["Thoughtlessness, not only monstrous intention, can do enormous harm. That is the burden of ‘the banality of evil.’", "Labour, work, and action are different activities. Collapsing them makes a society hard to see.", "A public world requires people willing to appear and to speak, not only to administer."],
-    "achievements": ["The Human Condition gave political theory a set of distinctions that still organise argument.", "Eichmann in Jerusalem forced a conversation about bureaucracy and conscience that has never become comfortable."],
-    "failures": ["Her phrase ‘banality of evil’ was heard by some survivors and critics as a minimising of Eichmann. The argument is subtler than the phrase, and the phrase did damage.", "She could be severe about groups, including in her writing on schools and Black students in America, in ways that have not aged well."],
+    "principles": [
+      "Thoughtlessness, not only monstrous intention, can do enormous harm. That is the burden of ‘the banality of evil.’",
+      "Labour, work, and action are different activities. Collapsing them makes a society hard to see.",
+      "A public world requires people willing to appear and to speak, not only to administer."
+    ],
+    "achievements": [
+      "The Human Condition gave political theory a set of distinctions that still organise argument.",
+      "Eichmann in Jerusalem forced a conversation about bureaucracy and conscience that has never become comfortable."
+    ],
+    "failures": [
+      "Her phrase ‘banality of evil’ was heard by some survivors and critics as a minimising of Eichmann. The argument is subtler than the phrase, and the phrase did damage.",
+      "She could be severe about groups, including in her writing on schools and Black students in America, in ways that have not aged well."
+    ],
     "contributions": "She made ‘I was only doing the job’ a philosophical problem rather than an excuse. She also insisted that politics is not management with better lighting.",
-    "quotations": [{"text": "The banality of evil is Arendt’s term, from the subtitle and argument of Eichmann in Jerusalem, for harm done through thoughtlessness and cliché rather than through demonic depth.", "source": "Hannah Arendt, Eichmann in Jerusalem: A Report on the Banality of Evil (1963). This entry is a description of her term, not a single pulled sentence.", "certainty": "verified", "quoteType": "principle"}],
-    "books": ["The Human Condition", "Eichmann in Jerusalem", "The Origins of Totalitarianism"],
+    "quotations": [
+      {
+        "text": "The banality of evil is Arendt’s term, from the subtitle and argument of Eichmann in Jerusalem, for harm done through thoughtlessness and cliché rather than through demonic depth.",
+        "source": "Hannah Arendt, Eichmann in Jerusalem: A Report on the Banality of Evil (1963). This entry is a description of her term, not a single pulled sentence.",
+        "certainty": "verified",
+        "quoteType": "principle"
+      }
+    ],
+    "books": [
+      "The Human Condition",
+      "Eichmann in Jerusalem",
+      "The Origins of Totalitarianism"
+    ],
     "criticism": "Read the critics, especially on Eichmann and on race. A thinker who demands judgment should receive it. The demand for judgment is still the part worth keeping.",
     "modernLessons": "When a harmful outcome is described as a process nobody chose, ask where thought stopped. Processes have authors. Arendt’s point is not that authors are monsters. It is that thoughtlessness is already a choice.",
-    "sources": [{"label": "Chicago", "detail": "The Human Condition (University of Chicago Press, 1958).", "url": "https://press.uchicago.edu/ucp/books/book/chicago/H/bo29137972.html"}]
+    "sources": [
+      {
+        "label": "Chicago",
+        "detail": "The Human Condition (University of Chicago Press, 1958).",
+        "url": "https://press.uchicago.edu/ucp/books/book/chicago/H/bo29137972.html"
+      }
+    ],
+    "plainWords": {
+      "meaning": "Arendt fled Nazi Germany, reported on Eichmann’s trial, and spent her American career distinguishing political action from administration, labour, and violence. She is not a saint of liberalism or a villain of it.",
+      "example": "For example, when a harmful outcome is described as a process nobody chose, ask where thought stopped."
+    }
   },
   {
     "slug": "simone-de-beauvoir",
@@ -81,18 +212,52 @@
     "epithet": "The philosopher who asked who gets to be the subject",
     "era": "1908–1986",
     "region": "France",
-    "domains": ["feminism", "existentialism"],
+    "domains": [
+      "feminism",
+      "existentialism"
+    ],
     "bio": "Beauvoir argued that woman is made the Other — assigned a meaning that presents itself as nature. The Second Sex is the long version. She also wrote novels, memoirs, and ethics, and lived a public intellectual partnership with Sartre that later readers have refused to romanticise.",
     "background": "She was trained in philosophy in Paris, passed the agrégation, taught, and then lived by writing. The memoirs are a source and a performance. The letters, published later, complicate the legend of freedom she and Sartre offered the century.",
-    "principles": ["One is not born a finished social meaning; one becomes it, under pressure.", "Freedom is situated. Abstract liberty that ignores the situation is a story the comfortable tell.", "Myth organises work and desire, so myth is a political fact."],
-    "achievements": ["The Second Sex reset the questions feminist philosophy had to answer.", "She showed that an existential ethics could talk about oppression without collapsing into biology or into pure individual will."],
-    "failures": ["Her treatment of motherhood, the body, and other women’s experience has been criticised from inside feminism, including by later writers who needed her.", "The personal life, including the treatment of younger women around Sartre, is part of the record and not an advertisement for the ethics."],
+    "principles": [
+      "One is not born a finished social meaning; one becomes it, under pressure.",
+      "Freedom is situated. Abstract liberty that ignores the situation is a story the comfortable tell.",
+      "Myth organises work and desire, so myth is a political fact."
+    ],
+    "achievements": [
+      "The Second Sex reset the questions feminist philosophy had to answer.",
+      "She showed that an existential ethics could talk about oppression without collapsing into biology or into pure individual will."
+    ],
+    "failures": [
+      "Her treatment of motherhood, the body, and other women’s experience has been criticised from inside feminism, including by later writers who needed her.",
+      "The personal life, including the treatment of younger women around Sartre, is part of the record and not an advertisement for the ethics."
+    ],
     "contributions": "She made ‘this is simply how women are’ a sentence that has to name its author. That move applies, carefully, to any role a firm calls natural.",
-    "quotations": [{"text": "One is not born, but rather becomes, a woman.", "source": "The Second Sex (1949), the standard English of the French opening of Volume II. Later translations differ in shading; the claim is not in dispute.", "certainty": "verified", "quoteType": "direct"}],
-    "books": ["The Second Sex", "The Ethics of Ambiguity", "Memoirs of a Dutiful Daughter"],
+    "quotations": [
+      {
+        "text": "One is not born, but rather becomes, a woman.",
+        "source": "The Second Sex (1949), the standard English of the French opening of Volume II. Later translations differ in shading; the claim is not in dispute.",
+        "certainty": "verified",
+        "quoteType": "direct"
+      }
+    ],
+    "books": [
+      "The Second Sex",
+      "The Ethics of Ambiguity",
+      "Memoirs of a Dutiful Daughter"
+    ],
     "criticism": "Do not turn the famous sentence into a brand line. The book is an argument about situation, myth, and work. A slide that quotes her and then returns to an unchanged division of labour has not read her.",
     "modernLessons": "When a team describes a pattern as natural — who speaks, who takes notes, who is ‘commercial’ — ask how the pattern is produced. Beauvoir’s question is not only about gender, though gender is where she earned the right to ask it.",
-    "sources": [{"label": "The Second Sex", "detail": "Simone de Beauvoir, Le Deuxième Sexe (1949).", "url": "https://www.penguinrandomhouse.com/books/10445/the-second-sex-by-simone-de-beauvoir/"}]
+    "sources": [
+      {
+        "label": "The Second Sex",
+        "detail": "Simone de Beauvoir, Le Deuxième Sexe (1949).",
+        "url": "https://www.penguinrandomhouse.com/books/10445/the-second-sex-by-simone-de-beauvoir/"
+      }
+    ],
+    "plainWords": {
+      "meaning": "Beauvoir argued that woman is made the Other — assigned a meaning that presents itself as nature. The Second Sex is the long version.",
+      "example": "For example, when a team describes a pattern as natural — who speaks, who takes notes, who is ‘commercial’ — ask how the pattern is produced."
+    }
   },
   {
     "slug": "ibn-khaldun",
@@ -100,17 +265,49 @@
     "epithet": "A historian of solidarity and decay",
     "era": "1332–1406",
     "region": "Tunis, the Maghreb, and Cairo",
-    "domains": ["history", "political economy"],
+    "domains": [
+      "history",
+      "political economy"
+    ],
     "bio": "Ibn Khaldun wrote the Muqaddimah as a theory of how dynasties rise on group feeling and weaken in sedentary luxury. He was also a working official and judge, which means the theory was written by someone who had seen courts from the inside, including their disappointments.",
     "background": "Born in Tunis to a family of Andalusian origin, he served various North African and Andalusian rulers, was imprisoned, and later taught and judged in Cairo. The Muqaddimah is the introduction to a larger history. It is the part that changed how history could be argued.",
-    "principles": ["Solidarity — ʿasabiyyah — is a political resource, and it is spent.", "Luxury changes what a ruling group can still endure.", "History that ignores how people produce and tax will become court flattery."],
-    "achievements": ["Built one of the earliest systematic accounts of political economy and historical change.", "Refused to treat dynastic luck as a sufficient explanation."],
-    "failures": ["The cycle can be abused as fatalism, and the text shares its century’s limits on who counts as a full political actor.", "His own political career was full of switches of allegiance. The theory is sharper than the résumé, which is a reason to read the theory and not the legend."],
+    "principles": [
+      "Solidarity — ʿasabiyyah — is a political resource, and it is spent.",
+      "Luxury changes what a ruling group can still endure.",
+      "History that ignores how people produce and tax will become court flattery."
+    ],
+    "achievements": [
+      "Built one of the earliest systematic accounts of political economy and historical change.",
+      "Refused to treat dynastic luck as a sufficient explanation."
+    ],
+    "failures": [
+      "The cycle can be abused as fatalism, and the text shares its century’s limits on who counts as a full political actor.",
+      "His own political career was full of switches of allegiance. The theory is sharper than the résumé, which is a reason to read the theory and not the legend."
+    ],
     "contributions": "He made group feeling, taxation, and urban luxury into causes, not colour. Comparative history still lives downstream of that ambition, whether or not it accepts the cycle.",
-    "quotations": [{"text": "Dynasties, in Ibn Khaldun’s account, are carried by group feeling and weakened as that feeling is replaced by luxury, hired force, and the habits of the city.", "source": "A sourced principle from the Muqaddimah (1377), Franz Rosenthal’s translation. Not a single pulled aphorism.", "certainty": "verified", "quoteType": "principle"}],
-    "books": ["The Muqaddimah"],
+    "quotations": [
+      {
+        "text": "Dynasties, in Ibn Khaldun’s account, are carried by group feeling and weakened as that feeling is replaced by luxury, hired force, and the habits of the city.",
+        "source": "A sourced principle from the Muqaddimah (1377), Franz Rosenthal’s translation. Not a single pulled aphorism.",
+        "certainty": "verified",
+        "quoteType": "principle"
+      }
+    ],
+    "books": [
+      "The Muqaddimah"
+    ],
     "criticism": "Do not paste the cycle onto a modern state and call it analysis. The categories are fourteenth-century. They are a lens, and a lens can distort. Orientalist readers have also used him as a token. He is a thinker, not a mascot.",
     "modernLessons": "Ask what solidarity your institution is spending, and what comfort is replacing the capacity that solidarity once bought. The question is his. The answer has to be local, or it is costume.",
-    "sources": [{"label": "Princeton", "detail": "The Muqaddimah, trans. Franz Rosenthal.", "url": "https://press.princeton.edu/books/paperback/9780691166285/the-muqaddimah"}]
+    "sources": [
+      {
+        "label": "Princeton",
+        "detail": "The Muqaddimah, trans. Franz Rosenthal.",
+        "url": "https://press.princeton.edu/books/paperback/9780691166285/the-muqaddimah"
+      }
+    ],
+    "plainWords": {
+      "meaning": "Ibn Khaldun wrote the Muqaddimah as a theory of how dynasties rise on group feeling and weaken in sedentary luxury. He was also a working official and judge, which means the theory was written by someone who had seen courts from the inside, including their disappointments.",
+      "example": "For example, ask what solidarity your institution is spending, and what comfort is replacing the capacity that solidarity once bought."
+    }
   }
 ]

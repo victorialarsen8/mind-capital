@@ -11,13 +11,16 @@ export default function Appearance() {
   const { token, user, refresh } = useSession();
   const [themes, setThemes] = useState<Look[]>([]);
   const [selected, setSelected] = useState(user?.profile.cardTheme || "private-invitation");
+  const [font, setFont] = useState(user?.profile.fontStyle || "classic");
+  const [size, setSize] = useState(user?.profile.textSize || "standard");
+  const [finish, setFinish] = useState(user?.profile.cardFinish || "gold");
   useEffect(() => {
     api<{ themes: Look[] }>("appearance").then((data) => setThemes(data.themes)).catch(() => undefined);
   }, []);
   const look = themes.find((item) => item.id === selected) || themes[0];
   async function save() {
     if (!token) return;
-    await api("me", { method: "PATCH", token, body: { cardTheme: selected } });
+    await api("me", { method: "PATCH", token, body: { cardTheme: selected, profile: { fontStyle: font, textSize: size, cardFinish: finish } } });
     await refresh();
     router.replace("/today");
   }
@@ -28,6 +31,9 @@ export default function Appearance() {
         <WidgetFace payload={{ quote: "Learning without thought is labour lost.", author: "Confucius", front: look.light.cardFront, ink: look.light.cardFrontInk, muted: look.light.cardFrontMuted, next: "" }} />
       ) : null}
       <Text style={styles.quiet}>Add the Mind Capital widget from your home screen.</Text>
+      <Choice label="Font style" value={font} options={[["classic", "Classic serif"], ["modern", "Modern serif"], ["clean", "Clean sans"]]} onChange={(id) => setFont(id as typeof font)} />
+      <Choice label="Text size" value={size} options={[["small", "Small"], ["standard", "Standard"], ["large", "Large"]]} onChange={(id) => setSize(id as typeof size)} />
+      <Choice label="Card finish" value={finish} options={[["gold", "Gold border"], ["line", "Fine line"], ["none", "None"]]} onChange={(id) => setFinish(id as typeof finish)} />
       {themes.map((theme) => (
         <Pressable key={theme.id} onPress={() => setSelected(theme.id)} style={styles.option}>
           <View style={[styles.swatch, { backgroundColor: theme.light.cardFront }]} />
@@ -39,6 +45,19 @@ export default function Appearance() {
       ))}
       <Pressable onPress={() => void save()}><Text style={styles.link}>Save appearance</Text></Pressable>
     </ScrollView>
+  );
+}
+
+function Choice({ label, value, options, onChange }: { label: string; value: string; options: [string, string][]; onChange: (id: string) => void }) {
+  return (
+    <View style={{ gap: 6 }}>
+      <Text style={styles.quiet}>{label}</Text>
+      <View style={{ flexDirection: "row", flexWrap: "wrap", gap: 8 }}>
+        {options.map(([id, name]) => (
+          <Pressable key={id} onPress={() => onChange(id)}><Text style={{ color: id === value ? "#6e2433" : "#7a6e64" }}>{name}</Text></Pressable>
+        ))}
+      </View>
+    </View>
   );
 }
 

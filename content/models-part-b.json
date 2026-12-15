@@ -9,9 +9,26 @@
     "businessExample": "When a product’s usage falls after a redesign, the first sufficient explanation is often the redesign itself, not a sudden change in ‘the algorithm,’ the weather, and the sales team. You still test. You do not begin with five causes.",
     "personalExample": "An illustration: a colleague misses two deadlines. ‘They are political’ adds an entity. ‘They are overcommitted’ may already explain the facts. Add the darker story only when a fact refuses the simpler one.",
     "exercisePrompt": "Take an explanation you have been repeating.",
-    "exerciseSteps": ["Count the causes in it.", "Remove one and see whether the facts still fit.", "Keep the extra cause only if a specific fact requires it."],
-    "sources": [{"label": "William of Ockham", "detail": "The razor is a later name for Ockham’s parsimony. A reliable guide is the Stanford Encyclopedia of Philosophy entry on William of Ockham.", "url": "https://plato.stanford.edu/entries/ockham/"}],
-    "relatedSlugs": ["first-principles", "hanlons-razor"]
+    "exerciseSteps": [
+      "Count the causes in it.",
+      "Remove one and see whether the facts still fit.",
+      "Keep the extra cause only if a specific fact requires it."
+    ],
+    "sources": [
+      {
+        "label": "William of Ockham",
+        "detail": "The razor is a later name for Ockham’s parsimony. A reliable guide is the Stanford Encyclopedia of Philosophy entry on William of Ockham.",
+        "url": "https://plato.stanford.edu/entries/ockham/"
+      }
+    ],
+    "relatedSlugs": [
+      "first-principles",
+      "hanlons-razor"
+    ],
+    "plainWords": {
+      "meaning": "Occam’s razor, named for the fourteenth-century Franciscan William of Ockham, is a preference for the explanation that does not multiply entities without need. It is not a claim that the simplest story is true.",
+      "example": "For example, a colleague misses two deadlines."
+    }
   },
   {
     "slug": "hanlons-razor",
@@ -23,9 +40,25 @@
     "businessExample": "A late report from another department is often a calendar collision or an unclear owner. Treating it first as sabotage creates a political fight and leaves the missing owner in place. If the same names keep benefiting from the ‘mistakes,’ reopen the malice question with evidence.",
     "personalExample": "An illustration: a friend who does not reply may be drowning, not dismissing you. One unanswered message does not prove either story. The razor just stops you from spending the evening prosecuting the worse one.",
     "exercisePrompt": "Find one person you have recently called difficult.",
-    "exerciseSteps": ["Write the malice story in a sentence.", "Write the adequate non-malice story in a sentence.", "Name the fact that would tell you which one you are in."],
-    "sources": [{"label": "Robert J. Hanlon", "detail": "The formulation is widely traced to Robert J. Hanlon’s contribution to Murphy’s Law Book Two (1980). Treat the exact first printing as a reported attribution, and use the razor as a heuristic rather than as a proverb with a scripture."}],
-    "relatedSlugs": ["occams-razor", "confirmation-bias"]
+    "exerciseSteps": [
+      "Write the malice story in a sentence.",
+      "Write the adequate non-malice story in a sentence.",
+      "Name the fact that would tell you which one you are in."
+    ],
+    "sources": [
+      {
+        "label": "Robert J. Hanlon",
+        "detail": "The formulation is widely traced to Robert J. Hanlon’s contribution to Murphy’s Law Book Two (1980). Treat the exact first printing as a reported attribution, and use the razor as a heuristic rather than as a proverb with a scripture."
+      }
+    ],
+    "relatedSlugs": [
+      "occams-razor",
+      "confirmation-bias"
+    ],
+    "plainWords": {
+      "meaning": "Hanlon’s razor says: do not attribute to malice what is adequately explained by stupidity, or, more usefully, by overload, bad incentives, or a missing instruction. It is attributed to Robert J.",
+      "example": "For example, a friend who does not reply may be drowning, not dismissing you."
+    }
   },
   {
     "slug": "game-theory",
@@ -37,9 +70,26 @@
     "businessExample": "A price cut in a concentrated industry is a game, not a solo optimisation. If the rival can match by Friday, the first-order volume gain disappears and both margins are lower. Airlines have lived this repeatedly. The lesson is not ‘never cut price.’ It is ‘write down the rival’s reply before you celebrate the model.’",
     "personalExample": "An illustration: threatening to leave a negotiation changes the game only if the other side believes you can, and only if you can live with being taken at your word.",
     "exercisePrompt": "Sketch one live negotiation as a game without numbers.",
-    "exerciseSteps": ["Name the players who can actually move.", "State what each would count as a win.", "Say whether you will face them again, because repeated games reward different behaviour."],
-    "sources": [{"label": "von Neumann and Morgenstern", "detail": "John von Neumann and Oskar Morgenstern, Theory of Games and Economic Behavior (Princeton University Press, 1944).", "url": "https://press.princeton.edu/books/paperback/9780691130613/theory-of-games-and-economic-behavior"}],
-    "relatedSlugs": ["prisoners-dilemma", "second-order-thinking"]
+    "exerciseSteps": [
+      "Name the players who can actually move.",
+      "State what each would count as a win.",
+      "Say whether you will face them again, because repeated games reward different behaviour."
+    ],
+    "sources": [
+      {
+        "label": "von Neumann and Morgenstern",
+        "detail": "John von Neumann and Oskar Morgenstern, Theory of Games and Economic Behavior (Princeton University Press, 1944).",
+        "url": "https://press.princeton.edu/books/paperback/9780691130613/theory-of-games-and-economic-behavior"
+      }
+    ],
+    "relatedSlugs": [
+      "prisoners-dilemma",
+      "second-order-thinking"
+    ],
+    "plainWords": {
+      "meaning": "Game theory studies decisions in which the outcome depends on what other decision-makers do. John von Neumann and Oskar Morgenstern set out the modern theory in 1944.",
+      "example": "For example, threatening to leave a negotiation changes the game only if the other side believes you can, and only if you can live with being taken at your word."
+    }
   },
   {
     "slug": "systems-thinking",
@@ -51,9 +101,25 @@
     "businessExample": "A sales team paid only on new logos will rationally neglect renewals. The missed renewals then look like a customer-success failure. Meadows would tell you to look at the incentive stock, not at the latest quarrel. Change the pay, or stop being surprised.",
     "personalExample": "An illustration: a family that only discusses money during a crisis will keep having crises. The event is the unpaid bill. The structure is the silence between bills.",
     "exercisePrompt": "Pick a problem that has already happened twice.",
-    "exerciseSteps": ["Name the event everyone discusses.", "Name the rule, delay, or missing information that makes the event likely.", "Change one of those, or admit you are choosing not to."],
-    "sources": [{"label": "Donella Meadows", "detail": "Thinking in Systems: A Primer (Chelsea Green, 2008), edited after her death by Diana Wright. Her earlier essay ‘Leverage Points: Places to Intervene in a System’ (1997) is the short version of the same discipline."}],
-    "relatedSlugs": ["feedback-loops", "second-order-thinking"]
+    "exerciseSteps": [
+      "Name the event everyone discusses.",
+      "Name the rule, delay, or missing information that makes the event likely.",
+      "Change one of those, or admit you are choosing not to."
+    ],
+    "sources": [
+      {
+        "label": "Donella Meadows",
+        "detail": "Thinking in Systems: A Primer (Chelsea Green, 2008), edited after her death by Diana Wright. Her earlier essay ‘Leverage Points: Places to Intervene in a System’ (1997) is the short version of the same discipline."
+      }
+    ],
+    "relatedSlugs": [
+      "feedback-loops",
+      "second-order-thinking"
+    ],
+    "plainWords": {
+      "meaning": "Systems thinking looks at stocks, flows, feedback, and delays rather than at a single event. Donella Meadows argued that people manage events and miss the structure that produces them.",
+      "example": "For example, a family that only discusses money during a crisis will keep having crises."
+    }
   },
   {
     "slug": "compounding",
@@ -65,9 +131,25 @@
     "businessExample": "Buffett’s public record is the clearest business illustration, and he has been explicit that time, not a single coup, did the heavy lifting at Berkshire. The textile decade is the caution: compounding requires a vehicle that can actually reinvest at a decent rate. A poor business does not become a good one by waiting.",
     "personalExample": "An illustration: reading twenty pages a day is invisible in a month and obvious in a decade. The model does not make the pages wise. It only explains why the person who kept the appointment looks, later, like a different kind of mind.",
     "exercisePrompt": "Name one practice you keep restarting.",
-    "exerciseSteps": ["Write what a year of uninterrupted repetition would change.", "Write what would make the practice not worth compounding.", "If it is worth it, remove one interruption you control."],
-    "sources": [{"label": "Buffett on compounding", "detail": "Warren Buffett has returned to compounding across Berkshire Hathaway shareholder letters for decades. The arithmetic is ordinary; the discipline of leaving it alone is the subject. This entry does not attribute a specific aphorism beyond that documented theme."}],
-    "relatedSlugs": ["opportunity-cost", "circle-of-competence"]
+    "exerciseSteps": [
+      "Write what a year of uninterrupted repetition would change.",
+      "Write what would make the practice not worth compounding.",
+      "If it is worth it, remove one interruption you control."
+    ],
+    "sources": [
+      {
+        "label": "Buffett on compounding",
+        "detail": "Warren Buffett has returned to compounding across Berkshire Hathaway shareholder letters for decades. The arithmetic is ordinary; the discipline of leaving it alone is the subject. This entry does not attribute a specific aphorism beyond that documented theme."
+      }
+    ],
+    "relatedSlugs": [
+      "opportunity-cost",
+      "circle-of-competence"
+    ],
+    "plainWords": {
+      "meaning": "Compounding is growth on top of previous growth. In money it is interest on interest.",
+      "example": "For example, reading twenty pages a day is invisible in a month and obvious in a decade."
+    }
   },
   {
     "slug": "asymmetric-risk",
@@ -79,9 +161,26 @@
     "businessExample": "Selling insurance, or selling options, often pays a steady premium against a rare catastrophe. The premium looks like skill until the year the catastrophe arrives. The asymmetry was in the contract the whole time. LTCM’s 1998 collapse is one documented version: small, steady advantages against a loss that the fund’s structure could not survive.",
     "personalExample": "An illustration: driving tired to make a meeting saves an hour in the typical case and can cost a life in the tail. The asymmetry is the argument, not the probability you invent to comfort yourself.",
     "exercisePrompt": "Write one commitment in payoff form.",
-    "exerciseSteps": ["What do you gain if it goes well, in concrete terms?", "What do you lose if it goes badly, including what you cannot cap?", "If the loss is uncapped and the gain is modest, say so in the first line of the memo."],
-    "sources": [{"label": "Taleb", "detail": "Nassim Nicholas Taleb, Fooled by Randomness (2001) and Antifragile (2012), on payoff asymmetry. The LTCM episode is a matter of public record from 1998, including the fund’s rescue negotiations."}],
-    "relatedSlugs": ["optionality", "margin-of-safety", "antifragility"]
+    "exerciseSteps": [
+      "What do you gain if it goes well, in concrete terms?",
+      "What do you lose if it goes badly, including what you cannot cap?",
+      "If the loss is uncapped and the gain is modest, say so in the first line of the memo."
+    ],
+    "sources": [
+      {
+        "label": "Taleb",
+        "detail": "Nassim Nicholas Taleb, Fooled by Randomness (2001) and Antifragile (2012), on payoff asymmetry. The LTCM episode is a matter of public record from 1998, including the fund’s rescue negotiations."
+      }
+    ],
+    "relatedSlugs": [
+      "optionality",
+      "margin-of-safety",
+      "antifragility"
+    ],
+    "plainWords": {
+      "meaning": "An asymmetric risk is a bet whose upside and downside are not mirrors. You can lose a little and gain a lot, or — more often in real institutions — gain a little and lose a lot.",
+      "example": "For example, driving tired to make a meeting saves an hour in the typical case and can cost a life in the tail."
+    }
   },
   {
     "slug": "optionality",
@@ -93,9 +192,25 @@
     "businessExample": "Amazon’s early marketplace and AWS can be read, carefully, as options sitting beside the retail business: limited relative to the core, with upside the original retail model did not have to guarantee. That reading is an interpretation of a public history, not a claim about a secret plan. The discipline is the kill-criterion, which most ‘optional’ projects lack.",
     "personalExample": "An illustration: learning enough of a neighbouring craft to be employable is an option. Collecting courses with no practice is a receipt.",
     "exercisePrompt": "Design one option, not one plan.",
-    "exerciseSteps": ["State the small cost you will pay now.", "State the future condition under which you would exercise it.", "State the date on which you will kill it if that condition has not appeared."],
-    "sources": [{"label": "Taleb", "detail": "Nassim Nicholas Taleb, Antifragile (Random House, 2012), on optionality as a response to uncertainty. Financial options as a contract are older; Black, Scholes, and Merton formalised pricing in the 1970s."}],
-    "relatedSlugs": ["asymmetric-risk", "antifragility"]
+    "exerciseSteps": [
+      "State the small cost you will pay now.",
+      "State the future condition under which you would exercise it.",
+      "State the date on which you will kill it if that condition has not appeared."
+    ],
+    "sources": [
+      {
+        "label": "Taleb",
+        "detail": "Nassim Nicholas Taleb, Antifragile (Random House, 2012), on optionality as a response to uncertainty. Financial options as a contract are older; Black, Scholes, and Merton formalised pricing in the 1970s."
+      }
+    ],
+    "relatedSlugs": [
+      "asymmetric-risk",
+      "antifragility"
+    ],
+    "plainWords": {
+      "meaning": "Optionality is the right, but not the obligation, to take an action later. Financial options are the formal case.",
+      "example": "For example, learning enough of a neighbouring craft to be employable is an option."
+    }
   },
   {
     "slug": "sunk-cost",
@@ -107,9 +222,25 @@
     "businessExample": "Kodak’s long attachment to film profits is often told too neatly. The company did develop digital technology. What it could not do, for years, was let the economics of a still-profitable film business stop dictating the pace. The film cash flows were not exactly ‘sunk,’ but the identity built on them behaved like one. Arkes and Blumer’s 1985 paper is the experimental psychology; Kodak is the commercial caution, with the nuance intact.",
     "personalExample": "An illustration: finishing a book you hate because you paid for it spends the future evening to justify a past purchase. The purchase is over either way.",
     "exercisePrompt": "Name one commitment you are continuing mainly because of what you have already put in.",
-    "exerciseSteps": ["List the costs you cannot get back.", "List only the costs and benefits still ahead.", "Decide from the second list, and write the sentence you are afraid to say."],
-    "sources": [{"label": "Arkes and Blumer", "detail": "Hal R. Arkes and Catherine Blumer, ‘The Psychology of Sunk Cost,’ Organizational Behavior and Human Decision Processes 35 (1985). The economic distinction between sunk and prospective costs is older than the experiment."}],
-    "relatedSlugs": ["loss-aversion", "opportunity-cost"]
+    "exerciseSteps": [
+      "List the costs you cannot get back.",
+      "List only the costs and benefits still ahead.",
+      "Decide from the second list, and write the sentence you are afraid to say."
+    ],
+    "sources": [
+      {
+        "label": "Arkes and Blumer",
+        "detail": "Hal R. Arkes and Catherine Blumer, ‘The Psychology of Sunk Cost,’ Organizational Behavior and Human Decision Processes 35 (1985). The economic distinction between sunk and prospective costs is older than the experiment."
+      }
+    ],
+    "relatedSlugs": [
+      "loss-aversion",
+      "opportunity-cost"
+    ],
+    "plainWords": {
+      "meaning": "A sunk cost is already spent and cannot be recovered. The fallacy is letting that spent cost decide the next choice.",
+      "example": "For example, finishing a book you hate because you paid for it spends the future evening to justify a past purchase."
+    }
   },
   {
     "slug": "confirmation-bias",
@@ -121,9 +252,25 @@
     "businessExample": "A founder who interviews only customers who renewed will discover that the product is loved. Wason’s point was about the questions you do not ask. The customers who left are the disconfirming test. If you cannot name them, you do not have a finding.",
     "personalExample": "An illustration: rereading the message that offended you, and skipping the one that does not fit the offence, is the same structure as Wason’s subjects. Write the observation that would force you to revise.",
     "exercisePrompt": "State a belief you are acting on this month.",
-    "exerciseSteps": ["Write the evidence you have been collecting.", "Design one observation that would embarrass the belief if you saw it.", "Go and look for that observation before the next decision."],
-    "sources": [{"label": "Peter Wason", "detail": "P. C. Wason, ‘On the failure to eliminate hypotheses in a conceptual task,’ Quarterly Journal of Experimental Psychology 12 (1960). The 2-4-6 task is the classic demonstration."}],
-    "relatedSlugs": ["survivorship-bias", "hanlons-razor"]
+    "exerciseSteps": [
+      "Write the evidence you have been collecting.",
+      "Design one observation that would embarrass the belief if you saw it.",
+      "Go and look for that observation before the next decision."
+    ],
+    "sources": [
+      {
+        "label": "Peter Wason",
+        "detail": "P. C. Wason, ‘On the failure to eliminate hypotheses in a conceptual task,’ Quarterly Journal of Experimental Psychology 12 (1960). The 2-4-6 task is the classic demonstration."
+      }
+    ],
+    "relatedSlugs": [
+      "survivorship-bias",
+      "hanlons-razor"
+    ],
+    "plainWords": {
+      "meaning": "Confirmation bias is the tendency to search for, notice, and remember evidence that supports what you already think. Peter Wason demonstrated a version of it in the 1960s with his rule-discovery tasks: people tested cases expected to fit the rule, not cases that could break it.",
+      "example": "For example, rereading the message that offended you, and skipping the one that does not fit the offence, is the same structure as Wason’s subjects."
+    }
   },
   {
     "slug": "survivorship-bias",
@@ -135,8 +282,24 @@
     "businessExample": "A study of current market leaders will find boldness, because the timid ones that also survived are less famous and the bold ones that died are not in the sample. Wald’s Statistical Research Group looked at damage on aircraft that returned. The aircraft that did not return were the missing data. Mangel and Samaniego’s 1984 paper is the careful account, and it is less tidy than the slide.",
     "personalExample": "An illustration: the colleague who ‘always speaks up’ and was promoted is visible. The one who spoke up and was managed out is not in your sample. Ask who is missing before you adopt the style.",
     "exercisePrompt": "Take one success story you have been using as a model.",
-    "exerciseSteps": ["Name three others who tried a similar path.", "Say what happened to them, or admit you do not know.", "Rewrite the lesson so it survives the missing cases."],
-    "sources": [{"label": "Wald", "detail": "Marc Mangel and Francisco J. Samaniego, ‘Abraham Wald’s Work on Aircraft Survivability,’ Journal of the American Statistical Association 79, no. 386 (1984). The paper is the right source; the cartoon version of the bullet holes is a later teaching story."}],
-    "relatedSlugs": ["confirmation-bias", "lindy-effect"]
+    "exerciseSteps": [
+      "Name three others who tried a similar path.",
+      "Say what happened to them, or admit you do not know.",
+      "Rewrite the lesson so it survives the missing cases."
+    ],
+    "sources": [
+      {
+        "label": "Wald",
+        "detail": "Marc Mangel and Francisco J. Samaniego, ‘Abraham Wald’s Work on Aircraft Survivability,’ Journal of the American Statistical Association 79, no. 386 (1984). The paper is the right source; the cartoon version of the bullet holes is a later teaching story."
+      }
+    ],
+    "relatedSlugs": [
+      "confirmation-bias",
+      "lindy-effect"
+    ],
+    "plainWords": {
+      "meaning": "Survivorship bias is drawing conclusions from the people, companies, or machines you can still see, and forgetting the ones that disappeared. The wartime work of Abraham Wald is the serious source.",
+      "example": "For example, the colleague who ‘always speaks up’ and was promoted is visible."
+    }
   }
 ]

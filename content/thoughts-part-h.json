@@ -1,10 +1,468 @@
 [
-{"slug":"inversion-jacobi","theme":"decision","subtopic":"Inversion","difficulty":"intermediate","quoteType":"principle","text":"Invert the problem: ask what would reliably produce failure, and design against that, before you ask how to succeed.","attribution":"Carl Gustav Jacob Jacobi, as used by Charles T. Munger","sourceDetail":"Jacobi’s maxim ‘man muss immer umkehren’ (‘one must always invert’). Munger credits Jacobi and applies the habit in talks collected in Poor Charlie’s Almanack. This wording is a sourced principle, not a verbatim Jacobi sentence in English.","certainty":"verified","perspective":"Success has many paths and flatters the planner. Failure often has a short list. Avoiding that list is a strategy, not a mood of pessimism.","question":"What would make this fail even if you are talented and busy?","angles":[{"id":"launch","label":"A launch","perspective":"A launch fails reliably through a lie in the metric, a single supplier, or a customer you cannot afford to lose. Name those before the vision.","question":"Which of those three is already true?"}],"goDeeper":{"origin":"Jacobi told students of mathematics to invert. Munger took the habit into practical judgment and would not let an audience forget the source.","aboutThinker":"Munger is the populariser here, not the inventor. Treating the line as his proverb erases the mathematician and inflates the investor.","theory":"Forward planning starts from a desired end and invents a path. Inversion starts from ruin and removes the steps that lead there. The two together are stronger than either.","businessExample":"LTCM’s models asked how the trades would make money inside a normal range. The inverted question — what liquidity event ends the fund — was the one the structure could not survive in 1998.","personalExample":"An illustration: ‘How do I become trusted?’ produces slogans. ‘How would I reliably lose trust in ninety days?’ produces a list you can stop doing.","caseStudy":"Grove’s question to Moore — what would a new chief executive do about memory — is a kind of inversion: look at the firm as a stranger who does not love the identity. He tells it in Only the Paranoid Survive.","opposing":"A list of fears is not inversion. If it does not change a design, a kill-criterion, or a size, it is anxiety with a citation.","limitations":"Not every domain should be imagined from ruin first. A team that only inverts will never start. Use it before irreversible commitments.","applications":["Write three concrete ways this would fail.","Change the design so one of them is no longer available."],"readings":[{"title":"Poor Charlie's Almanack","author":"Peter D. Kaufman, ed.","note":"Munger’s use of Jacobi. Do not skip the attribution."}],"sources":[{"label":"Jacobi via Munger","detail":"The mathematical maxim is Jacobi’s. The investing application is Munger’s, in the talks Kaufman collects."}]},"thinkerSlug":"charlie-munger","relatedModels":["inversion"],"verificationStatus":"verified"},
-{"slug":"opportunity-cost-choice","theme":"decision","subtopic":"Trade-offs","difficulty":"foundational","quoteType":"original_observation","text":"The cost of a yes is the best other use of the same money, time, or people, not the figure on the invoice.","attribution":"Mind Capital","sourceDetail":"Original observation. The economic idea of opportunity cost is commonly traced to Friedrich von Wieser; Bastiat’s 1850 essay is the classical cousin about unseen costs.","certainty":"not_applicable","perspective":"Budgets record what was spent. They are silent on what was declined. A profitable use of a scarce team can still be the wrong use.","question":"What specific alternative dies if you say yes to this?","angles":[{"id":"attention","label":"Attention","perspective":"Your own attention is the scarcest line item and the one least written down. A yes that consumes it has a cost no invoice will show.","question":"What will you not think about if you take this on?"}],"goDeeper":{"origin":"This is an original observation about a standard economic concept, not a quotation. Wieser’s Social Economics is a usual scholarly origin of the term. Bastiat’s essay on the seen and the unseen is the older moral version.","aboutThinker":"No single author owns the idea. Treating it as a guru’s line is how a concept becomes a poster.","theory":"The relevant cost is the best plausible alternative, not a fantasy of perfection and not zero. If you cannot name the alternative, you have not done the analysis.","businessExample":"Buffett has described Berkshire’s textile persistence as capital that should have been elsewhere. The mill could look tolerable on its own books and still be a mistake against the alternative.","personalExample":"An illustration: an evening course is not cheap because the fee is small. The evenings are the price, spent against sleep, a customer, or a child.","caseStudy":"Public infrastructure debates that count only the construction invoice, and not the use of the same funds on maintenance, repeat Bastiat’s complaint. The unseen project is the cost.","opposing":"Inventing a glorious alternative to reject every real option is a misuse. The cost is the best option you would actually take, not a theoretical optimum.","limitations":"Some duties are not optional. A legal obligation or a person in your care is not an opportunity you may freely reallocate. Say so.","applications":["Name the best alternative in one sentence before you approve the spend.","If the alternative is ‘nothing,’ say why nothing is truly available."],"readings":[{"title":"That Which Is Seen and That Which Is Not Seen","author":"Frédéric Bastiat","note":"1850. A classical essay, not a textbook."}],"sources":[{"label":"Bastiat, 1850","detail":"On unseen costs. Opportunity cost as a term is later, often linked to Wieser."}]},"thinkerSlug":"","relatedModels":["opportunity-cost","cost-benefit"],"verificationStatus":"verified"},
-{"slug":"duke-outcomes","theme":"decision","subtopic":"Probabilities","difficulty":"foundational","quoteType":"principle","text":"A good decision can lose, and a bad decision can win. Judge the process by what was known at the time, not by the outcome alone.","attribution":"Annie Duke","sourceDetail":"The argument of Thinking in Bets (Portfolio, 2018). This is a sourced principle in Mind Capital’s words, not a verbatim sentence from the book.","certainty":"verified","perspective":"Outcomes are noisy. Promoting a method because it won once, or burying one because it lost once, teaches luck. The process has to be described before the result arrives.","question":"What, in your last success, was luck — and what would you repeat if the result had gone the other way?","angles":[{"id":"hire","label":"A hire","perspective":"A hire who worked out does not prove the interview. Write what you knew then. Otherwise you will copy a lucky afternoon.","question":"Which recent win are you about to turn into a policy?"}],"goDeeper":{"origin":"Duke, a former poker player, argues in Thinking in Bets that decision quality and outcome quality come apart. The wording above is ours. The claim is hers.","aboutThinker":"She is not saying life is poker. She is saying domains with luck need a way to talk about process that a single result cannot supply.","theory":"Confidence should be something you can update. A result is one draw. A process you cannot state cannot be improved. It can only be mythologised.","businessExample":"A product bet that fails for a reason you named in advance is a better decision than a bet that succeeds for a reason you do not understand. The second one will be copied. That is how firms learn the wrong lesson.","personalExample":"An illustration: arriving safely after driving tired does not vindicate the drive. The outcome was kind. The decision was the fatigue.","caseStudy":"Poker is her case, and it is a kind environment of repeated feedback. Most businesses get fewer hands. The principle still stops a board from firing a sound process after one unlucky quarter, or from canonising a reckless one after one lucky year.","opposing":"Process can be a shelter for a bad outcome you should own. ‘It was variance’ is sometimes true and sometimes a refusal to look at a flaw in the design.","limitations":"Not every domain gives repeated bets. A single irreversible decision still has to be judged, carefully, by more than the feeling afterwards.","applications":["Write the decision and the odds before the result, even in a sentence.","Separate luck from method in the last win you are tempted to scale."],"readings":[{"title":"Thinking in Bets","author":"Annie Duke","note":"2018. Quit (2022) is the companion on stopping."}],"sources":[{"label":"Portfolio, 2018","detail":"Annie Duke, Thinking in Bets. The wording in the daily line is Mind Capital’s summary of her argument.","url":"https://www.penguinrandomhouse.com/books/552885/thinking-in-bets-by-annie-duke/"}]},"thinkerSlug":"","relatedModels":["asymmetric-risk"],"verificationStatus":"verified"},
-{"slug":"second-order-price","theme":"decision","subtopic":"Consequences","difficulty":"intermediate","quoteType":"original_observation","text":"The obvious conclusion is often already in the price, the policy, or the rival’s reply. The next consequence is where the decision actually lives.","attribution":"Mind Capital","sourceDetail":"Original observation. Howard Marks’s The Most Important Thing (2011) develops second-level thinking for markets. This line applies that demand more broadly and is not a quotation.","certainty":"not_applicable","perspective":"First-order thinking stops at the immediate gain. Second-order thinking asks who copies you, who waits you out, and what the gain teaches people to expect next time.","question":"If you do this, what will a competent counterpart do within a month?","angles":[{"id":"discount","label":"A discount","perspective":"A discount wins this order and teaches every other buyer to ask. The second order is the price list you will actually have.","question":"What precedent does this yes publish?"}],"goDeeper":{"origin":"This is Mind Capital’s observation, indebted to Marks’s distinction between first- and second-level thinking, and to ordinary strategic practice. It is not a line from his book.","aboutThinker":"Marks is a credit investor. The broadening here is editorial. Where his memos are the source, they are named. This thought is not one of those sentences.","theory":"A move that is clever against a frozen world is often foolish against a live one. The second step includes imitation, gaming, and the habit you install.","businessExample":"A fare cut that a rival can match by Friday doubles nothing but the loss of margin. The first-order model shows volume. The second-order model shows the reply. Airlines have been the public classroom.","personalExample":"An illustration: telling a team that every mistake must be escalated feels like control. The next consequence can be silence, because small errors are now dangerous to mention.","caseStudy":"Marks’s writing on crowded trades is the market case: the obvious view is why the asset is expensive. Buying the first-order story is how thoughtful people overpay. Read the book for his version. This thought is the general form.","opposing":"You can invent an infinite chain and never act. Stop at the consequence that would change the decision, and label the rest as speculation.","limitations":"Second-order stories can be as self-flattering as first-order ones. Write the reply a sceptic would make, not only the reply that makes you look farsighted.","applications":["Write the first-order benefit in one line and the likely reply in the next.","If the reply erases the benefit, do not do it for the first-order reason."],"readings":[{"title":"The Most Important Thing","author":"Howard Marks","note":"2011, on second-level thinking. Distinguish his chapters from this observation."}],"sources":[{"label":"Marks, 2011","detail":"Howard Marks, The Most Important Thing. The daily line is an original observation, not a quote."}]},"thinkerSlug":"howard-marks","relatedModels":["second-order-thinking","game-theory"],"verificationStatus":"verified"},
-{"slug":"christensen-customers","theme":"innovation","subtopic":"Allocation","difficulty":"intermediate","quoteType":"principle","text":"A well-run firm can fail by giving its best resources to the customers it already has, and starving the offer those customers would initially find worse.","attribution":"Clayton M. Christensen","sourceDetail":"The argument of The Innovator’s Dilemma (1997). This is a sourced principle in Mind Capital’s words. Christensen’s definition is narrower than the way ‘disruption’ is now used.","certainty":"verified","perspective":"Good management is not a defence. Listening only to the best current customers allocates the future to them, including the future in which they are no longer the point.","question":"Which customer is your roadmap forbidden to disappoint, and what are you not building because of that?","angles":[{"id":"metric","label":"The metric","perspective":"If you cannot say on which old metric the new offer is worse, you are not using Christensen’s idea. You are using the word.","question":"On what dimension is the thing you fear actually worse?"}],"goDeeper":{"origin":"The Innovator’s Dilemma uses the disk-drive industry as the core evidence. The popular word ‘disruption’ has since stretched to mean any novelty. His mechanism is specific.","aboutThinker":"Christensen was a Harvard Business School professor. Jill Lepore and others have challenged the case selection and the predictive record. The mechanism can survive a weaker prophecy.","theory":"Incumbents improve what current customers value. A different offer starts worse on that metric and better on another — often price, simplicity, or a new user — and then moves up. Resource allocation, not stupidity, is the scene.","businessExample":"A disk-drive maker serving a lead customer’s demand for capacity will not volunteer the smaller, cheaper drive a new market wants. That pattern is his evidence. It is not a story about every industry since 1997.","personalExample":"An illustration: a craftsperson who only takes the work their best client applauds will not practise the cruder version that might become the next craft. The client is rational. The allocation is the risk.","caseStudy":"Lepore’s criticism in The New Yorker is part of using the book honestly. Some of Christensen’s later examples aged badly. Read the disk-drive chapters for the mechanism and the critics for the limit.","opposing":"Many incumbents survive by sustaining innovation and by buying the new offer. Failure is not a law. Customers are also sometimes right that the ‘worse’ product is simply worse.","limitations":"If you cannot name the performance dimension and the new customer, do not use the word. A startup is not disruptive because it is new.","applications":["Name the customer you are not allowed to disappoint.","Name the offer you are starving, and the metric on which it looks worse."],"readings":[{"title":"The Innovator's Dilemma","author":"Clayton M. Christensen","note":"1997. Then a serious criticism, not a pitch deck."}],"sources":[{"label":"HBR Press, 1997","detail":"Clayton M. Christensen, The Innovator’s Dilemma. The daily wording is a summary, not a quotation.","url":"https://www.hbsp.harvard.edu/product/1016-PBK-ENG"}]},"thinkerSlug":"clayton-christensen","relatedModels":["sunk-cost","second-order-thinking"],"verificationStatus":"verified"},
-{"slug":"grove-inflection","theme":"business","subtopic":"Inflection","difficulty":"advanced","quoteType":"principle","text":"A strategic inflection is the moment the old picture of the business no longer explains the results, and the identity attached to the old picture becomes the risk.","attribution":"Andrew S. Grove","sourceDetail":"The argument of Only the Paranoid Survive (1996), including his account of Intel’s exit from the memory business. This wording is Mind Capital’s, not a verbatim Grove sentence.","certainty":"verified","perspective":"Paranoia in Grove’s title is a command to notice, not a command to live in fear. The inflection is visible first as a result the old story cannot digest.","question":"Which result are you still explaining with a story that has stopped fitting?","angles":[{"id":"identity","label":"Identity","perspective":"The dangerous attachment is often the founding product. Grove’s question — what would a new chief executive do — is a way to see past the affection.","question":"What would a stranger do with the business you are sentimental about?"}],"goDeeper":{"origin":"Only the Paranoid Survive is Grove’s account of strategic inflection points, with Intel’s mid-1980s memory exit as the central story. High Output Management is the operating manual beside it.","aboutThinker":"Grove survived wartime Hungary, helped build Intel, and wrote specifically about meetings and indicators. The hardness of the culture is part of the method and not a universal good.","theory":"When the balance of forces shifts, effort inside the old picture produces confusion rather than recovery. The tell is explanatory: the story and the numbers part company.","businessExample":"Japanese memory producers were winning on price and quality while Intel’s identity was memory. The microprocessor was the less sentimental business. Grove describes asking Moore what a new chief executive would do, and answering: get out of memories.","personalExample":"An illustration: a career identity — ‘I am the person who does X’ — can outlive the market for X. The inflection is the quarter in which trying harder at X stops explaining your results.","caseStudy":"The Intel exit is documented in Grove’s book and in the company’s subsequent concentration on processors. Later success was not a certainty in the meeting. A fight to win memory back was a real alternative. The historical path is one path.","opposing":"Not every bad quarter is an inflection. Abandoning a sound business because a story feels old is fashion. The test is whether the forces changed, not whether you are bored.","limitations":"‘Only the paranoid survive’ as a slogan forgets the indicators and the one-on-ones. Paranoia without a detection system is anxiety with authority.","applications":["Write the result your old story cannot explain.","Ask what a new chief executive, with no affection, would stop."],"readings":[{"title":"Only the Paranoid Survive","author":"Andrew S. Grove","note":"1996. Pair it with High Output Management so the paranoia has a system."}],"sources":[{"label":"Currency, 1996","detail":"Andrew S. Grove, Only the Paranoid Survive. The daily wording is a summary."}]},"thinkerSlug":"andrew-grove","relatedModels":["ooda-loop","inversion"],"verificationStatus":"verified"},
-{"slug":"khaldun-solidarity","theme":"global","subtopic":"Institutions","difficulty":"advanced","quoteType":"principle","text":"A ruling group is carried by solidarity and weakened when luxury, hired force, and city habits replace the feeling that made the group able to bear rule.","attribution":"Ibn Khaldun","sourceDetail":"The argument of the Muqaddimah (1377), in Franz Rosenthal’s translation. This is a sourced principle, not a single pulled aphorism.","certainty":"verified","perspective":"Solidarity is a political resource, and it is spent. Comfort is not only a taste. In his account it changes what a group can still endure and still ask of itself.","question":"What solidarity is your institution spending, and what comfort is replacing the capacity that solidarity bought?","angles":[{"id":"firm","label":"A firm","perspective":"A company that outsources the hard work and keeps the privileges will look successful while the group that could bear a crisis is already gone.","question":"Who still does the work that made the place, and are they still inside the group that decides?"}],"goDeeper":{"origin":"The Muqaddimah is the introduction to Ibn Khaldun’s history. ʿAsabiyyah, group feeling, is his name for the bond that founds a dynasty. Rosenthal’s translation is the standard English door.","aboutThinker":"He was a fourteenth-century official and judge, not a modern political scientist. His career included switches of allegiance. The theory is sharper than the résumé.","theory":"Dynasties rise on solidarity, then settle, tax, hire others to fight, and lose the hardness that made rule possible. It is a theory of a kind of state, not a cycle you may paste onto every country.","businessExample":"A founder group that once did the unpleasant work, and now hires the unpleasant work while keeping the rewards, is spending ʿasabiyyah under another name. The analogy is limited. The question is not.","personalExample":"An illustration: a family that can no longer ask anything hard of its members, and calls that peace, may have traded solidarity for comfort. Peace and emptiness can look alike.","caseStudy":"Ibn Khaldun’s examples are North African and Islamic dynasties of his world. Using him to ‘explain’ a modern election is usually costume. The respectful use is to learn the mechanism, then do the local history properly.","opposing":"Luxury and cities also produce science, law, and art. A theory that treats settlement only as decay will miss the goods of civilisation. He is more subtle than that caricature, and the caricature is common.","limitations":"The text shares its century’s limits on who counts as a political actor. Do not promote a fourteenth-century cycle into a universal law of nations.","applications":["Name the hard thing your group used to be willing to do together.","Ask whether that willingness is still real, or only remembered."],"readings":[{"title":"The Muqaddimah","author":"Ibn Khaldun, trans. Franz Rosenthal","note":"Read him as a historian of his world before you borrow him for yours."}],"sources":[{"label":"Princeton","detail":"The Muqaddimah, trans. Rosenthal.","url":"https://press.princeton.edu/books/paperback/9780691166285/the-muqaddimah"}]},"thinkerSlug":"ibn-khaldun","relatedModels":["systems-thinking","lindy-effect"],"verificationStatus":"verified"},
-{"slug":"ostrom-commons","theme":"global","subtopic":"Rules","difficulty":"advanced","quoteType":"principle","text":"A shared resource is not doomed. What happens depends on boundaries, monitoring, and sanctions people can actually use, not on a speech about community.","attribution":"Elinor Ostrom","sourceDetail":"The argument of Governing the Commons (Cambridge University Press, 1990). This wording is Mind Capital’s summary of her findings, not a quotation.","certainty":"verified","perspective":"The tragedy of the commons is a model, not a destiny. Ostrom showed communities governing fisheries, forests, and water with rules. Hope is not one of the rules.","question":"For the shared thing you are watching fail, who monitors it, and what happens when someone takes too much?","angles":[{"id":"attention","label":"Attention","perspective":"A team’s attention is a commons. Without a boundary on meetings and a sanction for theft of the calendar, the speech about focus will not survive Friday.","question":"What is the sanction, if any, for consuming the shared calendar?"}],"goDeeper":{"origin":"Governing the Commons reports how some communities avoid ruin without pure state control or pure private ownership. In 2009 Ostrom shared the Nobel memorial prize in economics.","aboutThinker":"She worked for decades at Indiana University, often with Vincent Ostrom, on rules case by case. The design principles became a checklist, which is a fate the method does not deserve.","theory":"Boundaries, local fit, monitoring, graduated sanctions, and a way to resolve conflict change the game. ‘The commons’ is not one problem. The rules are the difference.","businessExample":"An open codebase or a shared customer promise with no owner and no consequence for breakage will be overgrazed. A platform’s community guidelines are an institution only if someone enforces them unevenly and visibly.","personalExample":"An illustration: a household fridge is a tiny commons. It works when people know what is whose and what happens if you finish the milk. It fails when everyone is ‘considerate’ and nobody is responsible.","caseStudy":"Her cases include irrigation and fisheries, not parables. Read one case before you cite her against all regulation or for all localism. Power inside a commons can be ugly. She did not deny it.","opposing":"Some resources are too large, too mobile, or too unequal for the local design she studied. A global atmosphere is not a village fishery. The findings do not abolish states.","limitations":"A firm that says ‘we are a commons’ and has no boundary or sanction has not read her. The word is not the institution.","applications":["Write the boundary of the shared thing.","Write the sanction. If you will not use it, you do not have a rule."],"readings":[{"title":"Governing the Commons","author":"Elinor Ostrom","note":"1990. Start with one empirical case."}],"sources":[{"label":"Cambridge, 1990","detail":"Elinor Ostrom, Governing the Commons. The daily wording is a summary.","url":"https://www.cambridge.org/core/books/governing-the-commons/7AB7AE11BADA84409C34815CC288CD79"}]},"thinkerSlug":"elinor-ostrom","relatedModels":["prisoners-dilemma","systems-thinking"],"verificationStatus":"verified"}
+  {
+    "slug": "inversion-jacobi",
+    "theme": "decision",
+    "subtopic": "Inversion",
+    "difficulty": "intermediate",
+    "quoteType": "principle",
+    "text": "Invert the problem: ask what would reliably produce failure, and design against that, before you ask how to succeed.",
+    "attribution": "Carl Gustav Jacob Jacobi, as used by Charles T. Munger",
+    "sourceDetail": "Jacobi’s maxim ‘man muss immer umkehren’ (‘one must always invert’). Munger credits Jacobi and applies the habit in talks collected in Poor Charlie’s Almanack. This wording is a sourced principle, not a verbatim Jacobi sentence in English.",
+    "certainty": "verified",
+    "perspective": "Success has many paths and flatters the planner. Failure often has a short list. Avoiding that list is a strategy, not a mood of pessimism.",
+    "question": "What would make this fail even if you are talented and busy?",
+    "angles": [
+      {
+        "id": "launch",
+        "label": "A launch",
+        "perspective": "A launch fails reliably through a lie in the metric, a single supplier, or a customer you cannot afford to lose. Name those before the vision.",
+        "question": "Which of those three is already true?"
+      }
+    ],
+    "goDeeper": {
+      "origin": "Jacobi told students of mathematics to invert. Munger took the habit into practical judgment and would not let an audience forget the source.",
+      "aboutThinker": "Munger is the populariser here, not the inventor. Treating the line as his proverb erases the mathematician and inflates the investor.",
+      "theory": "Forward planning starts from a desired end and invents a path. Inversion starts from ruin and removes the steps that lead there. The two together are stronger than either.",
+      "businessExample": "LTCM’s models asked how the trades would make money inside a normal range. The inverted question — what liquidity event ends the fund — was the one the structure could not survive in 1998.",
+      "personalExample": "An illustration: ‘How do I become trusted?’ produces slogans. ‘How would I reliably lose trust in ninety days?’ produces a list you can stop doing.",
+      "caseStudy": "Grove’s question to Moore — what would a new chief executive do about memory — is a kind of inversion: look at the firm as a stranger who does not love the identity. He tells it in Only the Paranoid Survive.",
+      "opposing": "A list of fears is not inversion. If it does not change a design, a kill-criterion, or a size, it is anxiety with a citation.",
+      "limitations": "Not every domain should be imagined from ruin first. A team that only inverts will never start. Use it before irreversible commitments.",
+      "applications": [
+        "Write three concrete ways this would fail.",
+        "Change the design so one of them is no longer available."
+      ],
+      "readings": [
+        {
+          "title": "Poor Charlie's Almanack",
+          "author": "Peter D. Kaufman, ed.",
+          "note": "Munger’s use of Jacobi. Do not skip the attribution."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Jacobi via Munger",
+          "detail": "The mathematical maxim is Jacobi’s. The investing application is Munger’s, in the talks Kaufman collects."
+        }
+      ]
+    },
+    "thinkerSlug": "charlie-munger",
+    "relatedModels": [
+      "inversion"
+    ],
+    "verificationStatus": "verified",
+    "plainWords": {
+      "meaning": "Instead of asking only how to succeed, ask what would reliably make you fail, and stop doing that. Failure often has a shorter list than success.",
+      "example": "For example, “How do I become trusted?” produces slogans. “How would I lose trust in ninety days?” produces a list you can stop."
+    }
+  },
+  {
+    "slug": "opportunity-cost-choice",
+    "theme": "decision",
+    "subtopic": "Trade-offs",
+    "difficulty": "foundational",
+    "quoteType": "original_observation",
+    "text": "The cost of a yes is the best other use of the same money, time, or people, not the figure on the invoice.",
+    "attribution": "Mind Capital",
+    "sourceDetail": "Original observation. The economic idea of opportunity cost is commonly traced to Friedrich von Wieser; Bastiat’s 1850 essay is the classical cousin about unseen costs.",
+    "certainty": "not_applicable",
+    "perspective": "Budgets record what was spent. They are silent on what was declined. A profitable use of a scarce team can still be the wrong use.",
+    "question": "What specific alternative dies if you say yes to this?",
+    "angles": [
+      {
+        "id": "attention",
+        "label": "Attention",
+        "perspective": "Your own attention is the scarcest line item and the one least written down. A yes that consumes it has a cost no invoice will show.",
+        "question": "What will you not think about if you take this on?"
+      }
+    ],
+    "goDeeper": {
+      "origin": "This is an original observation about a standard economic concept, not a quotation. Wieser’s Social Economics is a usual scholarly origin of the term. Bastiat’s essay on the seen and the unseen is the older moral version.",
+      "aboutThinker": "No single author owns the idea. Treating it as a guru’s line is how a concept becomes a poster.",
+      "theory": "The relevant cost is the best plausible alternative, not a fantasy of perfection and not zero. If you cannot name the alternative, you have not done the analysis.",
+      "businessExample": "Buffett has described Berkshire’s textile persistence as capital that should have been elsewhere. The mill could look tolerable on its own books and still be a mistake against the alternative.",
+      "personalExample": "An illustration: an evening course is not cheap because the fee is small. The evenings are the price, spent against sleep, a customer, or a child.",
+      "caseStudy": "Public infrastructure debates that count only the construction invoice, and not the use of the same funds on maintenance, repeat Bastiat’s complaint. The unseen project is the cost.",
+      "opposing": "Inventing a glorious alternative to reject every real option is a misuse. The cost is the best option you would actually take, not a theoretical optimum.",
+      "limitations": "Some duties are not optional. A legal obligation or a person in your care is not an opportunity you may freely reallocate. Say so.",
+      "applications": [
+        "Name the best alternative in one sentence before you approve the spend.",
+        "If the alternative is ‘nothing,’ say why nothing is truly available."
+      ],
+      "readings": [
+        {
+          "title": "That Which Is Seen and That Which Is Not Seen",
+          "author": "Frédéric Bastiat",
+          "note": "1850. A classical essay, not a textbook."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bastiat, 1850",
+          "detail": "On unseen costs. Opportunity cost as a term is later, often linked to Wieser."
+        }
+      ]
+    },
+    "thinkerSlug": "",
+    "relatedModels": [
+      "opportunity-cost",
+      "cost-benefit"
+    ],
+    "verificationStatus": "verified",
+    "plainWords": {
+      "meaning": "The cost of a yes is the best other use of the same time, money, or people. The number on the bill is only part of the price.",
+      "example": "For example, an evening course is not cheap because the fee is small. The evenings are the price."
+    }
+  },
+  {
+    "slug": "duke-outcomes",
+    "theme": "decision",
+    "subtopic": "Probabilities",
+    "difficulty": "foundational",
+    "quoteType": "principle",
+    "text": "A good decision can lose, and a bad decision can win. Judge the process by what was known at the time, not by the outcome alone.",
+    "attribution": "Annie Duke",
+    "sourceDetail": "The argument of Thinking in Bets (Portfolio, 2018). This is a sourced principle in Mind Capital’s words, not a verbatim sentence from the book.",
+    "certainty": "verified",
+    "perspective": "Outcomes are noisy. Promoting a method because it won once, or burying one because it lost once, teaches luck. The process has to be described before the result arrives.",
+    "question": "What, in your last success, was luck — and what would you repeat if the result had gone the other way?",
+    "angles": [
+      {
+        "id": "hire",
+        "label": "A hire",
+        "perspective": "A hire who worked out does not prove the interview. Write what you knew then. Otherwise you will copy a lucky afternoon.",
+        "question": "Which recent win are you about to turn into a policy?"
+      }
+    ],
+    "goDeeper": {
+      "origin": "Duke, a former poker player, argues in Thinking in Bets that decision quality and outcome quality come apart. The wording above is ours. The claim is hers.",
+      "aboutThinker": "She is not saying life is poker. She is saying domains with luck need a way to talk about process that a single result cannot supply.",
+      "theory": "Confidence should be something you can update. A result is one draw. A process you cannot state cannot be improved. It can only be mythologised.",
+      "businessExample": "A product bet that fails for a reason you named in advance is a better decision than a bet that succeeds for a reason you do not understand. The second one will be copied. That is how firms learn the wrong lesson.",
+      "personalExample": "An illustration: arriving safely after driving tired does not vindicate the drive. The outcome was kind. The decision was the fatigue.",
+      "caseStudy": "Poker is her case, and it is a kind environment of repeated feedback. Most businesses get fewer hands. The principle still stops a board from firing a sound process after one unlucky quarter, or from canonising a reckless one after one lucky year.",
+      "opposing": "Process can be a shelter for a bad outcome you should own. ‘It was variance’ is sometimes true and sometimes a refusal to look at a flaw in the design.",
+      "limitations": "Not every domain gives repeated bets. A single irreversible decision still has to be judged, carefully, by more than the feeling afterwards.",
+      "applications": [
+        "Write the decision and the odds before the result, even in a sentence.",
+        "Separate luck from method in the last win you are tempted to scale."
+      ],
+      "readings": [
+        {
+          "title": "Thinking in Bets",
+          "author": "Annie Duke",
+          "note": "2018. Quit (2022) is the companion on stopping."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Portfolio, 2018",
+          "detail": "Annie Duke, Thinking in Bets. The wording in the daily line is Mind Capital’s summary of her argument.",
+          "url": "https://www.penguinrandomhouse.com/books/552885/thinking-in-bets-by-annie-duke/"
+        }
+      ]
+    },
+    "thinkerSlug": "",
+    "relatedModels": [
+      "asymmetric-risk"
+    ],
+    "verificationStatus": "verified",
+    "plainWords": {
+      "meaning": "A good decision can lose, and a bad one can win. Judge what was known at the time, not only how the story ended.",
+      "example": "For example, arriving safely after driving tired does not make the drive wise. The outcome was kind. The decision was the fatigue."
+    }
+  },
+  {
+    "slug": "second-order-price",
+    "theme": "decision",
+    "subtopic": "Consequences",
+    "difficulty": "intermediate",
+    "quoteType": "original_observation",
+    "text": "The obvious conclusion is often already in the price, the policy, or the rival’s reply. The next consequence is where the decision actually lives.",
+    "attribution": "Mind Capital",
+    "sourceDetail": "Original observation. Howard Marks’s The Most Important Thing (2011) develops second-level thinking for markets. This line applies that demand more broadly and is not a quotation.",
+    "certainty": "not_applicable",
+    "perspective": "First-order thinking stops at the immediate gain. Second-order thinking asks who copies you, who waits you out, and what the gain teaches people to expect next time.",
+    "question": "If you do this, what will a competent counterpart do within a month?",
+    "angles": [
+      {
+        "id": "discount",
+        "label": "A discount",
+        "perspective": "A discount wins this order and teaches every other buyer to ask. The second order is the price list you will actually have.",
+        "question": "What precedent does this yes publish?"
+      }
+    ],
+    "goDeeper": {
+      "origin": "This is Mind Capital’s observation, indebted to Marks’s distinction between first- and second-level thinking, and to ordinary strategic practice. It is not a line from his book.",
+      "aboutThinker": "Marks is a credit investor. The broadening here is editorial. Where his memos are the source, they are named. This thought is not one of those sentences.",
+      "theory": "A move that is clever against a frozen world is often foolish against a live one. The second step includes imitation, gaming, and the habit you install.",
+      "businessExample": "A fare cut that a rival can match by Friday doubles nothing but the loss of margin. The first-order model shows volume. The second-order model shows the reply. Airlines have been the public classroom.",
+      "personalExample": "An illustration: telling a team that every mistake must be escalated feels like control. The next consequence can be silence, because small errors are now dangerous to mention.",
+      "caseStudy": "Marks’s writing on crowded trades is the market case: the obvious view is why the asset is expensive. Buying the first-order story is how thoughtful people overpay. Read the book for his version. This thought is the general form.",
+      "opposing": "You can invent an infinite chain and never act. Stop at the consequence that would change the decision, and label the rest as speculation.",
+      "limitations": "Second-order stories can be as self-flattering as first-order ones. Write the reply a sceptic would make, not only the reply that makes you look farsighted.",
+      "applications": [
+        "Write the first-order benefit in one line and the likely reply in the next.",
+        "If the reply erases the benefit, do not do it for the first-order reason."
+      ],
+      "readings": [
+        {
+          "title": "The Most Important Thing",
+          "author": "Howard Marks",
+          "note": "2011, on second-level thinking. Distinguish his chapters from this observation."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Marks, 2011",
+          "detail": "Howard Marks, The Most Important Thing. The daily line is an original observation, not a quote."
+        }
+      ]
+    },
+    "thinkerSlug": "howard-marks",
+    "relatedModels": [
+      "second-order-thinking",
+      "game-theory"
+    ],
+    "verificationStatus": "verified",
+    "plainWords": {
+      "meaning": "The obvious gain is often already expected. The next consequence is who copies you, who waits you out, and what people learn to expect next time.",
+      "example": "For example, telling a team that every mistake must be escalated feels like control. The next effect can be silence, because small errors become dangerous to mention."
+    }
+  },
+  {
+    "slug": "christensen-customers",
+    "theme": "innovation",
+    "subtopic": "Allocation",
+    "difficulty": "intermediate",
+    "quoteType": "principle",
+    "text": "A well-run firm can fail by giving its best resources to the customers it already has, and starving the offer those customers would initially find worse.",
+    "attribution": "Clayton M. Christensen",
+    "sourceDetail": "The argument of The Innovator’s Dilemma (1997). This is a sourced principle in Mind Capital’s words. Christensen’s definition is narrower than the way ‘disruption’ is now used.",
+    "certainty": "verified",
+    "perspective": "Good management is not a defence. Listening only to the best current customers allocates the future to them, including the future in which they are no longer the point.",
+    "question": "Which customer is your roadmap forbidden to disappoint, and what are you not building because of that?",
+    "angles": [
+      {
+        "id": "metric",
+        "label": "The metric",
+        "perspective": "If you cannot say on which old metric the new offer is worse, you are not using Christensen’s idea. You are using the word.",
+        "question": "On what dimension is the thing you fear actually worse?"
+      }
+    ],
+    "goDeeper": {
+      "origin": "The Innovator’s Dilemma uses the disk-drive industry as the core evidence. The popular word ‘disruption’ has since stretched to mean any novelty. His mechanism is specific.",
+      "aboutThinker": "Christensen was a Harvard Business School professor. Jill Lepore and others have challenged the case selection and the predictive record. The mechanism can survive a weaker prophecy.",
+      "theory": "Incumbents improve what current customers value. A different offer starts worse on that metric and better on another — often price, simplicity, or a new user — and then moves up. Resource allocation, not stupidity, is the scene.",
+      "businessExample": "A disk-drive maker serving a lead customer’s demand for capacity will not volunteer the smaller, cheaper drive a new market wants. That pattern is his evidence. It is not a story about every industry since 1997.",
+      "personalExample": "An illustration: a craftsperson who only takes the work their best client applauds will not practise the cruder version that might become the next craft. The client is rational. The allocation is the risk.",
+      "caseStudy": "Lepore’s criticism in The New Yorker is part of using the book honestly. Some of Christensen’s later examples aged badly. Read the disk-drive chapters for the mechanism and the critics for the limit.",
+      "opposing": "Many incumbents survive by sustaining innovation and by buying the new offer. Failure is not a law. Customers are also sometimes right that the ‘worse’ product is simply worse.",
+      "limitations": "If you cannot name the performance dimension and the new customer, do not use the word. A startup is not disruptive because it is new.",
+      "applications": [
+        "Name the customer you are not allowed to disappoint.",
+        "Name the offer you are starving, and the metric on which it looks worse."
+      ],
+      "readings": [
+        {
+          "title": "The Innovator's Dilemma",
+          "author": "Clayton M. Christensen",
+          "note": "1997. Then a serious criticism, not a pitch deck."
+        }
+      ],
+      "sources": [
+        {
+          "label": "HBR Press, 1997",
+          "detail": "Clayton M. Christensen, The Innovator’s Dilemma. The daily wording is a summary, not a quotation.",
+          "url": "https://www.hbsp.harvard.edu/product/1016-PBK-ENG"
+        }
+      ]
+    },
+    "thinkerSlug": "clayton-christensen",
+    "relatedModels": [
+      "sunk-cost",
+      "second-order-thinking"
+    ],
+    "verificationStatus": "verified",
+    "plainWords": {
+      "meaning": "A well-run place can fail by giving its best effort only to the people it already serves. Those people are not always the future.",
+      "example": "For example, a craftsperson who only takes the work a favourite client applauds will not practise the rougher version that might become the next craft."
+    }
+  },
+  {
+    "slug": "grove-inflection",
+    "theme": "business",
+    "subtopic": "Inflection",
+    "difficulty": "advanced",
+    "quoteType": "principle",
+    "text": "A strategic inflection is the moment the old picture of the business no longer explains the results, and the identity attached to the old picture becomes the risk.",
+    "attribution": "Andrew S. Grove",
+    "sourceDetail": "The argument of Only the Paranoid Survive (1996), including his account of Intel’s exit from the memory business. This wording is Mind Capital’s, not a verbatim Grove sentence.",
+    "certainty": "verified",
+    "perspective": "Paranoia in Grove’s title is a command to notice, not a command to live in fear. The inflection is visible first as a result the old story cannot digest.",
+    "question": "Which result are you still explaining with a story that has stopped fitting?",
+    "angles": [
+      {
+        "id": "identity",
+        "label": "Identity",
+        "perspective": "The dangerous attachment is often the founding product. Grove’s question — what would a new chief executive do — is a way to see past the affection.",
+        "question": "What would a stranger do with the business you are sentimental about?"
+      }
+    ],
+    "goDeeper": {
+      "origin": "Only the Paranoid Survive is Grove’s account of strategic inflection points, with Intel’s mid-1980s memory exit as the central story. High Output Management is the operating manual beside it.",
+      "aboutThinker": "Grove survived wartime Hungary, helped build Intel, and wrote specifically about meetings and indicators. The hardness of the culture is part of the method and not a universal good.",
+      "theory": "When the balance of forces shifts, effort inside the old picture produces confusion rather than recovery. The tell is explanatory: the story and the numbers part company.",
+      "businessExample": "Japanese memory producers were winning on price and quality while Intel’s identity was memory. The microprocessor was the less sentimental business. Grove describes asking Moore what a new chief executive would do, and answering: get out of memories.",
+      "personalExample": "An illustration: a career identity — ‘I am the person who does X’ — can outlive the market for X. The inflection is the quarter in which trying harder at X stops explaining your results.",
+      "caseStudy": "The Intel exit is documented in Grove’s book and in the company’s subsequent concentration on processors. Later success was not a certainty in the meeting. A fight to win memory back was a real alternative. The historical path is one path.",
+      "opposing": "Not every bad quarter is an inflection. Abandoning a sound business because a story feels old is fashion. The test is whether the forces changed, not whether you are bored.",
+      "limitations": "‘Only the paranoid survive’ as a slogan forgets the indicators and the one-on-ones. Paranoia without a detection system is anxiety with authority.",
+      "applications": [
+        "Write the result your old story cannot explain.",
+        "Ask what a new chief executive, with no affection, would stop."
+      ],
+      "readings": [
+        {
+          "title": "Only the Paranoid Survive",
+          "author": "Andrew S. Grove",
+          "note": "1996. Pair it with High Output Management so the paranoia has a system."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Currency, 1996",
+          "detail": "Andrew S. Grove, Only the Paranoid Survive. The daily wording is a summary."
+        }
+      ]
+    },
+    "thinkerSlug": "andrew-grove",
+    "relatedModels": [
+      "ooda-loop",
+      "inversion"
+    ],
+    "verificationStatus": "verified",
+    "plainWords": {
+      "meaning": "An inflection is the moment the old story no longer explains the results. Noticing that is the point. Living in fear is not.",
+      "example": "For example, “I am the person who does this one thing” can outlive the need for that thing. Trying harder at it then stops being the answer."
+    }
+  },
+  {
+    "slug": "khaldun-solidarity",
+    "theme": "global",
+    "subtopic": "Institutions",
+    "difficulty": "advanced",
+    "quoteType": "principle",
+    "text": "A ruling group is carried by solidarity and weakened when luxury, hired force, and city habits replace the feeling that made the group able to bear rule.",
+    "attribution": "Ibn Khaldun",
+    "sourceDetail": "The argument of the Muqaddimah (1377), in Franz Rosenthal’s translation. This is a sourced principle, not a single pulled aphorism.",
+    "certainty": "verified",
+    "perspective": "Solidarity is a political resource, and it is spent. Comfort is not only a taste. In his account it changes what a group can still endure and still ask of itself.",
+    "question": "What solidarity is your institution spending, and what comfort is replacing the capacity that solidarity bought?",
+    "angles": [
+      {
+        "id": "firm",
+        "label": "A firm",
+        "perspective": "A company that outsources the hard work and keeps the privileges will look successful while the group that could bear a crisis is already gone.",
+        "question": "Who still does the work that made the place, and are they still inside the group that decides?"
+      }
+    ],
+    "goDeeper": {
+      "origin": "The Muqaddimah is the introduction to Ibn Khaldun’s history. ʿAsabiyyah, group feeling, is his name for the bond that founds a dynasty. Rosenthal’s translation is the standard English door.",
+      "aboutThinker": "He was a fourteenth-century official and judge, not a modern political scientist. His career included switches of allegiance. The theory is sharper than the résumé.",
+      "theory": "Dynasties rise on solidarity, then settle, tax, hire others to fight, and lose the hardness that made rule possible. It is a theory of a kind of state, not a cycle you may paste onto every country.",
+      "businessExample": "A founder group that once did the unpleasant work, and now hires the unpleasant work while keeping the rewards, is spending ʿasabiyyah under another name. The analogy is limited. The question is not.",
+      "personalExample": "An illustration: a family that can no longer ask anything hard of its members, and calls that peace, may have traded solidarity for comfort. Peace and emptiness can look alike.",
+      "caseStudy": "Ibn Khaldun’s examples are North African and Islamic dynasties of his world. Using him to ‘explain’ a modern election is usually costume. The respectful use is to learn the mechanism, then do the local history properly.",
+      "opposing": "Luxury and cities also produce science, law, and art. A theory that treats settlement only as decay will miss the goods of civilisation. He is more subtle than that caricature, and the caricature is common.",
+      "limitations": "The text shares its century’s limits on who counts as a political actor. Do not promote a fourteenth-century cycle into a universal law of nations.",
+      "applications": [
+        "Name the hard thing your group used to be willing to do together.",
+        "Ask whether that willingness is still real, or only remembered."
+      ],
+      "readings": [
+        {
+          "title": "The Muqaddimah",
+          "author": "Ibn Khaldun, trans. Franz Rosenthal",
+          "note": "Read him as a historian of his world before you borrow him for yours."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Princeton",
+          "detail": "The Muqaddimah, trans. Rosenthal.",
+          "url": "https://press.princeton.edu/books/paperback/9780691166285/the-muqaddimah"
+        }
+      ]
+    },
+    "thinkerSlug": "ibn-khaldun",
+    "relatedModels": [
+      "systems-thinking",
+      "lindy-effect"
+    ],
+    "verificationStatus": "verified",
+    "plainWords": {
+      "meaning": "A group is carried by the feeling that its members still share a fate. Comfort, hired force, and habit can spend that feeling.",
+      "example": "For example, a family that can no longer ask anything hard of its members, and calls that peace, may have traded solidarity for comfort."
+    }
+  },
+  {
+    "slug": "ostrom-commons",
+    "theme": "global",
+    "subtopic": "Rules",
+    "difficulty": "advanced",
+    "quoteType": "principle",
+    "text": "A shared resource is not doomed. What happens depends on boundaries, monitoring, and sanctions people can actually use, not on a speech about community.",
+    "attribution": "Elinor Ostrom",
+    "sourceDetail": "The argument of Governing the Commons (Cambridge University Press, 1990). This wording is Mind Capital’s summary of her findings, not a quotation.",
+    "certainty": "verified",
+    "perspective": "The tragedy of the commons is a model, not a destiny. Ostrom showed communities governing fisheries, forests, and water with rules. Hope is not one of the rules.",
+    "question": "For the shared thing you are watching fail, who monitors it, and what happens when someone takes too much?",
+    "angles": [
+      {
+        "id": "attention",
+        "label": "Attention",
+        "perspective": "A team’s attention is a commons. Without a boundary on meetings and a sanction for theft of the calendar, the speech about focus will not survive Friday.",
+        "question": "What is the sanction, if any, for consuming the shared calendar?"
+      }
+    ],
+    "goDeeper": {
+      "origin": "Governing the Commons reports how some communities avoid ruin without pure state control or pure private ownership. In 2009 Ostrom shared the Nobel memorial prize in economics.",
+      "aboutThinker": "She worked for decades at Indiana University, often with Vincent Ostrom, on rules case by case. The design principles became a checklist, which is a fate the method does not deserve.",
+      "theory": "Boundaries, local fit, monitoring, graduated sanctions, and a way to resolve conflict change the game. ‘The commons’ is not one problem. The rules are the difference.",
+      "businessExample": "An open codebase or a shared customer promise with no owner and no consequence for breakage will be overgrazed. A platform’s community guidelines are an institution only if someone enforces them unevenly and visibly.",
+      "personalExample": "An illustration: a household fridge is a tiny commons. It works when people know what is whose and what happens if you finish the milk. It fails when everyone is ‘considerate’ and nobody is responsible.",
+      "caseStudy": "Her cases include irrigation and fisheries, not parables. Read one case before you cite her against all regulation or for all localism. Power inside a commons can be ugly. She did not deny it.",
+      "opposing": "Some resources are too large, too mobile, or too unequal for the local design she studied. A global atmosphere is not a village fishery. The findings do not abolish states.",
+      "limitations": "A firm that says ‘we are a commons’ and has no boundary or sanction has not read her. The word is not the institution.",
+      "applications": [
+        "Write the boundary of the shared thing.",
+        "Write the sanction. If you will not use it, you do not have a rule."
+      ],
+      "readings": [
+        {
+          "title": "Governing the Commons",
+          "author": "Elinor Ostrom",
+          "note": "1990. Start with one empirical case."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Cambridge, 1990",
+          "detail": "Elinor Ostrom, Governing the Commons. The daily wording is a summary.",
+          "url": "https://www.cambridge.org/core/books/governing-the-commons/7AB7AE11BADA84409C34815CC288CD79"
+        }
+      ]
+    },
+    "thinkerSlug": "elinor-ostrom",
+    "relatedModels": [
+      "prisoners-dilemma",
+      "systems-thinking"
+    ],
+    "verificationStatus": "verified",
+    "plainWords": {
+      "meaning": "A shared resource is not automatically doomed. It depends on clear edges, someone watching, and consequences people can actually use.",
+      "example": "For example, a shared fridge works when people know what is whose and what happens if you finish the milk. It fails when everyone assumes someone else will handle it."
+    }
+  }
 ]

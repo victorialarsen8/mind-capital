@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import { bookmarkAction } from "@/app/actions";
 import { Sources } from "@/components/bits";
+import { PlainWords } from "@/components/plain-words";
 import { ConclusionForm } from "@/components/conclusion-form";
 import { requireUser } from "@/lib/guard";
 import { getConclusion, getContrast, isBookmarked } from "@/lib/store";
@@ -19,6 +20,7 @@ export default async function ContrastPage({ params }: { params: Promise<{ slug:
       <p className="kicker">Contrasting perspectives</p>
       <h1 className="serif" style={{ fontSize: "2.8rem", marginTop: 0 }}>{item.title}</h1>
       <form action={bookmarkAction}><input type="hidden" name="contentType" value="contrast" /><input type="hidden" name="contentId" value={item.id} /><button className="btn" type="submit">{saved ? "Saved" : "Save"}</button></form>
+      <PlainWords plain={item.plainWords} />
       <div className="split" style={{ marginTop: "1rem" }}>
         <section className="panel">
           <h2 className="serif">{item.sideATitle}</h2>

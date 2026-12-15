@@ -9,9 +9,25 @@
     "businessExample": "A division that will not exit a product because the exit would force a write-down is often managing the accounting of a loss rather than the economics ahead. Kahneman and Tversky’s point was experimental. The write-down is the corporate costume.",
     "personalExample": "An illustration: refusing to sell a possession below what you paid is loss aversion if the alternative use of the money is better. The purchase price is not a moral fact.",
     "exercisePrompt": "Find one thing you are holding because selling or stopping would ‘lock in’ a loss.",
-    "exerciseSteps": ["Write the loss you do not want to book.", "Write the future value of continuing versus stopping.", "Decide from the future, and name the feeling you are overriding."],
-    "sources": [{"label": "Kahneman and Tversky", "detail": "Daniel Kahneman and Amos Tversky, ‘Prospect Theory: An Analysis of Decision under Risk,’ Econometrica 47, no. 2 (1979)."}],
-    "relatedSlugs": ["sunk-cost", "confirmation-bias"]
+    "exerciseSteps": [
+      "Write the loss you do not want to book.",
+      "Write the future value of continuing versus stopping.",
+      "Decide from the future, and name the feeling you are overriding."
+    ],
+    "sources": [
+      {
+        "label": "Kahneman and Tversky",
+        "detail": "Daniel Kahneman and Amos Tversky, ‘Prospect Theory: An Analysis of Decision under Risk,’ Econometrica 47, no. 2 (1979)."
+      }
+    ],
+    "relatedSlugs": [
+      "sunk-cost",
+      "confirmation-bias"
+    ],
+    "plainWords": {
+      "meaning": "Loss aversion, in prospect theory, is the finding that losses typically weigh more heavily in decisions than equivalent gains. Daniel Kahneman and Amos Tversky set this out in their 1979 paper.",
+      "example": "For example, refusing to sell a possession below what you paid is loss aversion if the alternative use of the money is better."
+    }
   },
   {
     "slug": "network-effects",
@@ -23,9 +39,25 @@
     "businessExample": "A two-sided marketplace such as early eBay became more useful to sellers as buyers arrived, and the reverse. That is a real network structure. A beloved consumer brand with no interaction among buyers is not. Conflating them is how pitch decks misuse the research.",
     "personalExample": "An illustration: a professional community gets more useful as the relevant people join, until it gets noisier. The effect can reverse. Networks are not only virtuous.",
     "exercisePrompt": "Test whether your product, or your firm’s, actually has the effect.",
-    "exerciseSteps": ["Would one user get the full value with no other users?", "If not, name the other user they need.", "If yes, stop calling it a network and describe the real advantage."],
-    "sources": [{"label": "Katz and Shapiro", "detail": "Michael L. Katz and Carl Shapiro, ‘Network Externalities, Competition, and Compatibility,’ American Economic Review 75, no. 3 (1985)."}],
-    "relatedSlugs": ["feedback-loops", "game-theory"]
+    "exerciseSteps": [
+      "Would one user get the full value with no other users?",
+      "If not, name the other user they need.",
+      "If yes, stop calling it a network and describe the real advantage."
+    ],
+    "sources": [
+      {
+        "label": "Katz and Shapiro",
+        "detail": "Michael L. Katz and Carl Shapiro, ‘Network Externalities, Competition, and Compatibility,’ American Economic Review 75, no. 3 (1985)."
+      }
+    ],
+    "relatedSlugs": [
+      "feedback-loops",
+      "game-theory"
+    ],
+    "plainWords": {
+      "meaning": "A network effect exists when a product becomes more valuable to each user as more people use it. Katz and Shapiro called the economic version network externalities.",
+      "example": "For example, a professional community gets more useful as the relevant people join, until it gets noisier."
+    }
   },
   {
     "slug": "prisoners-dilemma",
@@ -37,9 +69,25 @@
     "businessExample": "Two suppliers who would both profit from holding price, and who both cut price because each fears being the only one to hold, are in the structure. Antitrust law exists precisely because the ‘cooperative’ cell can be a cartel. The model does not tell you which cell is legitimate. It tells you why the unstable one is tempting.",
     "personalExample": "An illustration: two co-founders who each withhold information because they expect the other to do the same. A repeated game, with a visible record, is one way out. A speech about trust is not.",
     "exercisePrompt": "Describe a stuck conflict as a 2x2 without numbers.",
-    "exerciseSteps": ["What does each side do if it protects only itself?", "What would both prefer if they could bind themselves?", "Name one change to the payoff or the repetition that would make cooperation rational, and say whether it is legal."],
-    "sources": [{"label": "Flood, Dresher, Tucker", "detail": "The dilemma was formulated by Merrill Flood and Melvin Dresher at RAND around 1950 and named by Albert W. Tucker. A standard history is William Poundstone, Prisoner’s Dilemma (Doubleday, 1992)."}],
-    "relatedSlugs": ["game-theory", "second-order-thinking"]
+    "exerciseSteps": [
+      "What does each side do if it protects only itself?",
+      "What would both prefer if they could bind themselves?",
+      "Name one change to the payoff or the repetition that would make cooperation rational, and say whether it is legal."
+    ],
+    "sources": [
+      {
+        "label": "Flood, Dresher, Tucker",
+        "detail": "The dilemma was formulated by Merrill Flood and Melvin Dresher at RAND around 1950 and named by Albert W. Tucker. A standard history is William Poundstone, Prisoner’s Dilemma (Doubleday, 1992)."
+      }
+    ],
+    "relatedSlugs": [
+      "game-theory",
+      "second-order-thinking"
+    ],
+    "plainWords": {
+      "meaning": "The prisoner’s dilemma is a game in which each player’s individual incentive is to defect, and yet both would be better off if both cooperated. Merrill Flood and Melvin Dresher ran the early experiment at RAND; Albert Tucker gave it the prison story and the name.",
+      "example": "For example, two co-founders who each withhold information because they expect the other to do the same."
+    }
   },
   {
     "slug": "lindy-effect",
@@ -51,9 +99,25 @@
     "businessExample": "Double-entry bookkeeping has outlasted the firms that sneered at it. A three-year-old management framework has not yet met a full cycle. Preferring the older tool for the base of the business, and testing the new one at the edge, is the practical reading. It is not a ban on software.",
     "personalExample": "An illustration: a book still read after a century has passed a filter that this year’s bestseller has not. Read both if you like. Do not confuse the bestseller’s noise with the same kind of evidence.",
     "exercisePrompt": "List three tools you rely on.",
-    "exerciseSteps": ["Mark which have survived more than one era.", "Mark which are new and untested by a crisis.", "Put the untested one where a failure is survivable."],
-    "sources": [{"label": "Mandelbrot and Taleb", "detail": "Benoît Mandelbrot discussed the idea; Nassim Nicholas Taleb developed the Lindy effect in Antifragile (2012). The Lindy’s delicatessen naming story is anecdotal and should not be treated as a documented origin myth with minutes."}],
-    "relatedSlugs": ["antifragility", "survivorship-bias"]
+    "exerciseSteps": [
+      "Mark which have survived more than one era.",
+      "Mark which are new and untested by a crisis.",
+      "Put the untested one where a failure is survivable."
+    ],
+    "sources": [
+      {
+        "label": "Mandelbrot and Taleb",
+        "detail": "Benoît Mandelbrot discussed the idea; Nassim Nicholas Taleb developed the Lindy effect in Antifragile (2012). The Lindy’s delicatessen naming story is anecdotal and should not be treated as a documented origin myth with minutes."
+      }
+    ],
+    "relatedSlugs": [
+      "antifragility",
+      "survivorship-bias"
+    ],
+    "plainWords": {
+      "meaning": "The Lindy effect, as used by Benoît Mandelbrot and later Nassim Taleb, says that for some non-perishable things — ideas, books, technologies — the longer they have already lasted, the longer they are likely still to last. The name comes from Lindy’s restaurant in New York, where comedians supposedly judged a show’s future by its past.",
+      "example": "For example, a book still read after a century has passed a filter that this year’s bestseller has not."
+    }
   },
   {
     "slug": "antifragility",
@@ -65,9 +129,26 @@
     "businessExample": "A company with several small bets, cash, and managers who personally bear the downside resembles Taleb’s prescription more than a company with one leveraged plan and a risk committee. The 2008 banks that described themselves as sophisticated and were ruined by a shock they had hidden are his negative exhibit. The interpretation is his, and it is contested. The ruins are not.",
     "personalExample": "An illustration: a week with one hard conversation and one small public piece of work trains a capacity that a week of uninterrupted comfort does not. The stress has to be sized. Court-martialling yourself daily is not the model.",
     "exercisePrompt": "Look at one system you run.",
-    "exerciseSteps": ["Where does a small error teach you, and where does it sink you?", "Add one stress you can survive: a pre-mortem, a redundant supplier, a public metric.", "Remove one hidden concentration that a shock would break."],
-    "sources": [{"label": "Taleb", "detail": "Nassim Nicholas Taleb, Antifragile: Things That Gain from Disorder (Random House, 2012). The term is his. Criticism of the book’s scope is part of using it honestly."}],
-    "relatedSlugs": ["optionality", "asymmetric-risk", "lindy-effect"]
+    "exerciseSteps": [
+      "Where does a small error teach you, and where does it sink you?",
+      "Add one stress you can survive: a pre-mortem, a redundant supplier, a public metric.",
+      "Remove one hidden concentration that a shock would break."
+    ],
+    "sources": [
+      {
+        "label": "Taleb",
+        "detail": "Nassim Nicholas Taleb, Antifragile: Things That Gain from Disorder (Random House, 2012). The term is his. Criticism of the book’s scope is part of using it honestly."
+      }
+    ],
+    "relatedSlugs": [
+      "optionality",
+      "asymmetric-risk",
+      "lindy-effect"
+    ],
+    "plainWords": {
+      "meaning": "Nassim Nicholas Taleb’s term for things that gain from disorder, rather than merely resisting it. The fragile breaks under volatility.",
+      "example": "For example, a week with one hard conversation and one small public piece of work trains a capacity that a week of uninterrupted comfort does not."
+    }
   },
   {
     "slug": "feedback-loops",
@@ -79,9 +160,25 @@
     "businessExample": "A marketplace subsidy that brings one side in, which brings the other side, which reduces the need for the subsidy, is a reinforcing loop you hope becomes balancing. If the subsidy is the only reason either side stays, the loop runs backwards the moment you stop paying. Many ‘growth loops’ in pitch decks are subsidies described with arrows.",
     "personalExample": "An illustration: checking a metric every hour can be a reinforcing loop of anxiety, not a balancing loop of control. The information arrives faster than you can act, so the stock that grows is agitation.",
     "exercisePrompt": "Draw one loop you are inside.",
-    "exerciseSteps": ["Name the stock that is accumulating.", "Say whether each turn amplifies or resists.", "Name the delay. Delays are where people panic and over-correct."],
-    "sources": [{"label": "Meadows", "detail": "Donella H. Meadows, Thinking in Systems (Chelsea Green, 2008), especially the chapters on feedback loops and delays."}],
-    "relatedSlugs": ["systems-thinking", "network-effects"]
+    "exerciseSteps": [
+      "Name the stock that is accumulating.",
+      "Say whether each turn amplifies or resists.",
+      "Name the delay. Delays are where people panic and over-correct."
+    ],
+    "sources": [
+      {
+        "label": "Meadows",
+        "detail": "Donella H. Meadows, Thinking in Systems (Chelsea Green, 2008), especially the chapters on feedback loops and delays."
+      }
+    ],
+    "relatedSlugs": [
+      "systems-thinking",
+      "network-effects"
+    ],
+    "plainWords": {
+      "meaning": "A feedback loop is a circular causal chain. Reinforcing loops amplify a change.",
+      "example": "For example, checking a metric every hour can be a reinforcing loop of anxiety, not a balancing loop of control."
+    }
   },
   {
     "slug": "eisenhower-matrix",
@@ -93,9 +190,25 @@
     "businessExample": "A leader who spends the quarter inside customer escalations may be doing necessary work and still never making the pricing or hiring decision that would reduce the escalations. Miller’s line, via Eisenhower, is a warning about that substitution. It is not permission to ignore a factory floor.",
     "personalExample": "An illustration: answering every message today is urgent. The conversation you have postponed with a partner or a co-founder is often the important item with no deadline, which is why it loses.",
     "exercisePrompt": "Sort tomorrow’s list into the four cells.",
-    "exerciseSteps": ["Put each item in one cell and refuse a fifth called ‘sort of both.’", "Schedule one important, non-urgent item before the urgent queue.", "Drop or delegate one item that is neither."],
-    "sources": [{"label": "Eisenhower, 1954", "detail": "Dwight D. Eisenhower, remarks to the Second Assembly of the World Council of Churches, Evanston, Illinois, 19 August 1954, quoting Dr. J. Roscoe Miller of Northwestern University. The four-quadrant matrix is a later popularisation of that distinction, not a chart Eisenhower published."}],
-    "relatedSlugs": ["opportunity-cost", "pareto"]
+    "exerciseSteps": [
+      "Put each item in one cell and refuse a fifth called ‘sort of both.’",
+      "Schedule one important, non-urgent item before the urgent queue.",
+      "Drop or delegate one item that is neither."
+    ],
+    "sources": [
+      {
+        "label": "Eisenhower, 1954",
+        "detail": "Dwight D. Eisenhower, remarks to the Second Assembly of the World Council of Churches, Evanston, Illinois, 19 August 1954, quoting Dr. J. Roscoe Miller of Northwestern University. The four-quadrant matrix is a later popularisation of that distinction, not a chart Eisenhower published."
+      }
+    ],
+    "relatedSlugs": [
+      "opportunity-cost",
+      "pareto"
+    ],
+    "plainWords": {
+      "meaning": "The matrix sorts work into urgent and important, urgent and not, important and not, and neither. The 2x2 grid itself is a later management tool.",
+      "example": "For example, answering every message today is urgent."
+    }
   },
   {
     "slug": "ooda-loop",
@@ -107,9 +220,25 @@
     "businessExample": "A company that copies a rival’s feature within a week has acted quickly and may still have failed to orient: the rival’s feature may be a consequence of a different customer, not a move you should mirror. Tempo without orientation is how product teams become reactive and proud of it.",
     "personalExample": "An illustration: after a sharp piece of feedback, the useful pause is orientation — what story you were already telling — before the reply. The reply is the act. It is the cheap part.",
     "exercisePrompt": "Run one live issue through the four words.",
-    "exerciseSteps": ["Observe: what do you actually know, as distinct from what you have heard?", "Orient: which prior belief is filtering it?", "Decide and act, then set a time to observe again."],
-    "sources": [{"label": "John Boyd", "detail": "Boyd’s ‘Patterns of Conflict’ and related briefings, delivered from the 1970s onward. Robert Coram, Boyd: The Fighter Pilot Who Changed the Art of War (Little, Brown, 2002), is a biography, not the briefing itself. The loop is Boyd’s; the secondary literature argues about it."}],
-    "relatedSlugs": ["second-order-thinking", "feedback-loops"]
+    "exerciseSteps": [
+      "Observe: what do you actually know, as distinct from what you have heard?",
+      "Orient: which prior belief is filtering it?",
+      "Decide and act, then set a time to observe again."
+    ],
+    "sources": [
+      {
+        "label": "John Boyd",
+        "detail": "Boyd’s ‘Patterns of Conflict’ and related briefings, delivered from the 1970s onward. Robert Coram, Boyd: The Fighter Pilot Who Changed the Art of War (Little, Brown, 2002), is a biography, not the briefing itself. The loop is Boyd’s; the secondary literature argues about it."
+      }
+    ],
+    "relatedSlugs": [
+      "second-order-thinking",
+      "feedback-loops"
+    ],
+    "plainWords": {
+      "meaning": "John Boyd’s OODA loop — observe, orient, decide, act — came out of his fighter-pilot briefings, not a tidy textbook. Orientation, in his telling, was the centre: the beliefs, culture, and prior experience through which observation is filtered.",
+      "example": "For example, after a sharp piece of feedback, the useful pause is orientation — what story you were already telling — before the reply."
+    }
   },
   {
     "slug": "porters-five-forces",
@@ -121,9 +250,25 @@
     "businessExample": "Airline rivalry, powerful aircraft suppliers, price-sensitive buyers, and easy comparison have been a durable illustration of the forces, which is why airline profitability has so often been poor even in years of full planes. A single excellent airline does not repeal the structure. It works against it.",
     "personalExample": "An illustration: a freelance practice has buyers with many substitutes and almost no supplier power on your side unless a skill or a relationship is scarce. The forces are not only for corporations. They describe why your day rate moves.",
     "exercisePrompt": "Score one industry you depend on, force by force, with a fact beside each score.",
-    "exerciseSteps": ["Write one fact for each force, not an adjective.", "Mark the force that most threatens your margin.", "Say whether your strategy changes that force or only asks your people to try harder."],
-    "sources": [{"label": "Porter, 1979", "detail": "Michael E. Porter, ‘How Competitive Forces Shape Strategy,’ Harvard Business Review, March–April 1979, developed further in Competitive Strategy (Free Press, 1980)."}],
-    "relatedSlugs": ["opportunity-cost", "network-effects"]
+    "exerciseSteps": [
+      "Write one fact for each force, not an adjective.",
+      "Mark the force that most threatens your margin.",
+      "Say whether your strategy changes that force or only asks your people to try harder."
+    ],
+    "sources": [
+      {
+        "label": "Porter, 1979",
+        "detail": "Michael E. Porter, ‘How Competitive Forces Shape Strategy,’ Harvard Business Review, March–April 1979, developed further in Competitive Strategy (Free Press, 1980)."
+      }
+    ],
+    "relatedSlugs": [
+      "opportunity-cost",
+      "network-effects"
+    ],
+    "plainWords": {
+      "meaning": "Michael Porter’s framework asks five questions of an industry: the bargaining power of buyers, the bargaining power of suppliers, the threat of new entrants, the threat of substitutes, and the intensity of rivalry. He set it out in Harvard Business Review in 1979 and in Competitive Strategy in 1980.",
+      "example": "For example, a freelance practice has buyers with many substitutes and almost no supplier power on your side unless a skill or a relationship is scarce."
+    }
   },
   {
     "slug": "cost-benefit",
@@ -135,8 +280,24 @@
     "businessExample": "A new office looks like a rent line. The benefits, if real, are retention and the work that proximity changes. A serious analysis states both, says what would falsify the benefit, and does not hide the fit-out and the years of lease in a footnote. Dupuit’s insight was that the obvious price is not the whole effect. It was not that every effect can be faked to two decimal places.",
     "personalExample": "An illustration: a second degree has a tuition cost and a larger opportunity cost of years. The benefit is not ‘growth.’ It is the specific work the credential makes possible that was closed before. If you cannot name that work, you do not yet have a benefit, only a hope.",
     "exercisePrompt": "Put one proposed project on a single page.",
-    "exerciseSteps": ["List costs you will actually bear, including time.", "List benefits you could observe, and how you would observe them.", "Write the judgment you are making where the numbers stop."],
-    "sources": [{"label": "Dupuit", "detail": "Jules Dupuit, ‘On the Measurement of the Utility of Public Works’ (1844), an early attempt to value public projects beyond their toll revenue. Modern cost-benefit practice in policy and business descends from that problem, with a long later technical literature."}],
-    "relatedSlugs": ["opportunity-cost", "second-order-thinking"]
+    "exerciseSteps": [
+      "List costs you will actually bear, including time.",
+      "List benefits you could observe, and how you would observe them.",
+      "Write the judgment you are making where the numbers stop."
+    ],
+    "sources": [
+      {
+        "label": "Dupuit",
+        "detail": "Jules Dupuit, ‘On the Measurement of the Utility of Public Works’ (1844), an early attempt to value public projects beyond their toll revenue. Modern cost-benefit practice in policy and business descends from that problem, with a long later technical literature."
+      }
+    ],
+    "relatedSlugs": [
+      "opportunity-cost",
+      "second-order-thinking"
+    ],
+    "plainWords": {
+      "meaning": "Cost-benefit analysis compares the costs of a course of action with its benefits, including those that do not show up as a single invoice. Jules Dupuit’s nineteenth-century work on public works is an ancestor of measuring benefits the market price does not capture.",
+      "example": "For example, a second degree has a tuition cost and a larger opportunity cost of years."
+    }
   }
 ]

@@ -5,6 +5,7 @@ import { redirect } from "next/navigation";
 import { z } from "zod";
 import type { ActionState } from "@/lib/action-state";
 import { loadAppearance } from "@/lib/appearance";
+import { deleteDiscussionPost, hideDiscussionPost } from "@/lib/discussion";
 import { adminEmailList } from "@/lib/config";
 import { thoughtSchema } from "@/lib/content-schema";
 import { importLibrary } from "@/lib/boot";
@@ -77,6 +78,9 @@ function profileFromForm(formData: FormData, push = false) {
     allowJournalInReviews: formData.get("allowJournalInReviews") === "on",
     cardTheme: String(formData.get("cardTheme") || "private-invitation"),
     deliveryChoice: String(formData.get("deliveryChoice") || "notification"),
+    fontStyle: String(formData.get("fontStyle") || "classic"),
+    textSize: String(formData.get("textSize") || "standard"),
+    cardFinish: String(formData.get("cardFinish") || "gold"),
     notifications: {
       thoughtOfDay: formData.get("thoughtOfDay") === "on",
       reflection: formData.get("reflection") === "on",
@@ -167,9 +171,28 @@ export async function updateProfileAction(_prev: ActionState, formData: FormData
 export async function setAppearanceAction(formData: FormData) {
   const user = await actor();
   const cardTheme = String(formData.get("cardTheme") || user.profile.cardTheme);
+  const fontStyle = String(formData.get("fontStyle") || user.profile.fontStyle);
+  const textSize = String(formData.get("textSize") || user.profile.textSize);
+  const cardFinish = String(formData.get("cardFinish") || user.profile.cardFinish);
   if (!loadAppearance().some((theme) => theme.id === cardTheme)) return;
-  await updateUser(user.id, { profile: { ...user.profile, cardTheme } });
+  const parsed = profileSchema.safeParse({ ...user.profile, cardTheme, fontStyle, textSize, cardFinish });
+  if (!parsed.success) return;
+  await updateUser(user.id, { profile: parsed.data });
   redirect("/today");
+}
+
+export async function hideDiscussionAction(formData: FormData) {
+  const user = await actor();
+  if (user.role !== "admin") return;
+  await hideDiscussionPost(String(formData.get("id") || ""));
+  redirect("/admin");
+}
+
+export async function removeDiscussionAction(formData: FormData) {
+  const user = await actor();
+  if (user.role !== "admin") return;
+  await deleteDiscussionPost(user.id, String(formData.get("id") || ""), true);
+  redirect("/admin");
 }
 
 export async function setThemeAction(formData: FormData) {

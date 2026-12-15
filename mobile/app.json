@@ -21,6 +21,7 @@
       },
       "infoPlist": {
         "NSMicrophoneUsageDescription": "Mind Capital records a private voice note for your journal. It stays on your account.",
+        "NSPhotoLibraryUsageDescription": "Mind Capital uses a photograph you choose for your membership portrait.",
         "UIBackgroundModes": ["remote-notification"]
       }
     },

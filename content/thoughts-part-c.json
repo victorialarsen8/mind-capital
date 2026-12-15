@@ -1,7 +1,293 @@
 [
-{"slug":"confucius-learning-thought","theme":"philosophy","subtopic":"Study","difficulty":"intermediate","quoteType":"direct","text":"Learning without thought is labour lost; thought without learning is perilous.","attribution":"Confucius","sourceDetail":"Analects 2.15, translated by James Legge.","certainty":"verified","perspective":"Reflection with no material becomes opinion. Information with no reflection becomes clutter. Authority needs both, and most calendars fund only one.","question":"This month, which have you been doing without the other: gathering, or thinking?","angles":[{"id":"reading","label":"Reading","perspective":"A reading list that is never argued with is labour lost. A strong opinion with no book behind it is the other failure.","question":"What have you read lately that you have not yet tried to refute?"}],"goDeeper":{"origin":"Analects 2.15 is a short saying in Legge’s public-domain English. The Chinese pairs xue (learning) and si (thought) as a warning in both directions.","aboutThinker":"Confucius is recorded by later students. The line is a teaching maxim, not a transcript of a seminar.","theory":"The point is epistemic balance. Study without judgment cannot decide. Judgment without study cannot tell a fashion from a finding.","businessExample":"A strategy team that only collects competitor screenshots, and never asks what would falsify the plan, is learning without thought. A founder who ‘trusts their gut’ and will not read the filings is the reverse.","personalExample":"An illustration: highlighting a book you do not argue with is collecting. Having a view of a market you have not read a primary source on is the peril.","caseStudy":"The replication trouble in parts of social psychology is a public case of findings repeated before they were thought through. Kahneman later marked some of the priming literature he had cited. That correction is the thought the learning required.","opposing":"In a crisis there is not time for a literature review. The line is not a ban on timely judgment. It is a ban on pretending an unread hunch is scholarship.","limitations":"Legge’s ‘labour’ and ‘perilous’ are Victorian English. Other translators shade the pair differently. Cite the passage, not a mug.","applications":["Pair every article you forward with one sentence on what would make it wrong.","Before the next strong view, name the source you actually read."],"readings":[{"title":"The Analects","author":"Confucius, trans. Legge","note":"2.15 is two clauses. Keep both."}],"sources":[{"label":"Legge","detail":"Analects 2.15.","url":"https://www.gutenberg.org/ebooks/4094"}]},"thinkerSlug":"confucius","relatedModels":["confirmation-bias","first-principles"],"verificationStatus":"verified"},
-{"slug":"lao-first-step","theme":"philosophy","subtopic":"Beginnings","difficulty":"foundational","quoteType":"direct","text":"The journey of a thousand li commenced with a single step.","attribution":"Lao Tzu","sourceDetail":"Tao Te Ching, chapter 64, James Legge. The chapter also speaks of the tree and the tower.","certainty":"verified","perspective":"The line is about sequence, not about smallness as a virtue. A step that is not on the road you mean does not become the journey by being easy.","question":"What single step is actually on the road, and what are you calling a step that is only motion?","angles":[{"id":"firm","label":"A firm","perspective":"A pilot that cannot be killed or extended is not a first step. It is a hobby with a budget.","question":"Which current ‘pilot’ has no date on which it either becomes the work or stops?"}],"goDeeper":{"origin":"Chapter 64 in Legge’s translation sets the step beside the sprout and the heap of earth. The popular ‘thousand miles’ wording is a later adaptation of li.","aboutThinker":"The author of the Tao Te Ching is uncertain. The chapter is the evidence. Do not invent a biography to make the line warmer.","theory":"Large results are compounded beginnings, which is true, and also a way people excuse never choosing the road. The text is stricter than the calendar quote.","businessExample":"Amazon’s 1997 letter is a public argument for a long journey, reprinted for years. The first step was a bookstore with a cash constraint, not a slogan about journeys. The letter is the source for the long-term claim, not this chapter.","personalExample":"An illustration: opening a blank note is a step only if the note is the work. Rearranging the desk can feel like starting and still leave the journey unbegun.","caseStudy":"Intel’s exit from memory, as Grove later told it, began with a sentence in a conversation with Moore, not with a transformation programme. The documented decision followed. The step was the admission of what a new chief executive would do.","opposing":"Some works cannot be sampled. A treaty, a firing, a drug trial: the ‘first step’ framing can smuggle a commitment that is not small.","limitations":"A single step in the wrong direction compounds too. The chapter is not advice to start anything.","applications":["Name the road in one sentence before you celebrate the step.","Kill one activity you have been calling a beginning."],"readings":[{"title":"Tao Te Ching 64","author":"trans. James Legge","note":"Read the tree and the tower with the step."}],"sources":[{"label":"Legge","detail":"Tao Te Ching, chapter 64.","url":"https://www.gutenberg.org/ebooks/216"}]},"thinkerSlug":"lao-tzu","relatedModels":["compounding","optionality"],"verificationStatus":"verified"},
-{"slug":"lao-know-yourself","theme":"psychology","subtopic":"Self-knowledge","difficulty":"intermediate","quoteType":"direct","text":"He who knows other men is discerning; he who knows himself is intelligent.","attribution":"Lao Tzu","sourceDetail":"Tao Te Ching, chapter 33, James Legge.","certainty":"verified","perspective":"Reading other people is a marketable skill. Knowing which of your readings is vanity is rarer, and it is the one that changes a decision.","question":"Where are you discerning about others and unintelligent about the same trait in yourself?","angles":[{"id":"negotiation","label":"Negotiation","perspective":"A negotiator who can name the other side’s need and not their own will donate the term that mattered.","question":"What do you need from the next negotiation that you have not said, even to yourself?"}],"goDeeper":{"origin":"Chapter 33 in Legge continues: overcoming others is strength, overcoming oneself is might. The pair is the point. I quote the first sentence in full.","aboutThinker":"Again the author is a traditional name. The chapter is doing ethical work, not offering a personality test.","theory":"Social perception and self-perception are different skills. Organisations reward the first and call it leadership. The text ranks the second higher.","businessExample":"A chief executive who can diagnose a rival’s incentive and cannot see that their own bonus pays for the same short-termism will keep writing memos about the rival.","personalExample":"An illustration: you can list a colleague’s defensiveness in detail and miss that you prepared the meeting as a prosecution. The text calls that a failure of intelligence, not of insight.","caseStudy":"Munger’s talks on misjudgment are full of this asymmetry: the patterns are easiest to see in other people’s portfolios. Poor Charlie’s Almanack is the compilation. The discipline is to run the list on yourself first.","opposing":"Self-knowledge can become a mirror that never looks out. A person who only examines their motives and never the other side’s constraints will be sincere and beaten.","limitations":"Legge’s ‘intelligent’ translates a word other editions render differently. Do not build a theory of IQ on this sentence.","applications":["Write one trait you criticise in someone else, then one place you practise it.","In the next negotiation, write your own need before you write theirs."],"readings":[{"title":"Tao Te Ching 33","author":"trans. James Legge","note":"The overcoming lines belong with the knowing lines."}],"sources":[{"label":"Legge","detail":"Tao Te Ching, chapter 33.","url":"https://www.gutenberg.org/ebooks/216"}]},"thinkerSlug":"lao-tzu","relatedModels":["confirmation-bias"],"verificationStatus":"verified"},
-{"slug":"nietzsche-why","theme":"philosophy","subtopic":"Purpose","difficulty":"advanced","quoteType":"direct","text":"If we have our own why of life, we shall get along with almost any how.","attribution":"Friedrich Nietzsche","sourceDetail":"Twilight of the Idols, Maxims and Arrows, section 12. Standard English of the German aphorism. Frankl later quoted the idea.","certainty":"verified","perspective":"A why is not a mood board. Nietzsche means a purpose strong enough to organise suffering. Frankl used the line in the camps. A corporate ‘why’ is a different, smaller object.","question":"Is the purpose you name strong enough to change what you will endure, or only strong enough to caption a page?","angles":[{"id":"firm","label":"A company why","perspective":"A purpose statement that does not change a product, a price, or a refusal is decoration. Nietzsche’s how is borne, not branded.","question":"What cost would this purpose actually make you accept?"}],"goDeeper":{"origin":"The line is aphorism 12 in ‘Maxims and Arrows’ in Twilight of the Idols (1889). The German is tighter than the posters. Frankl cites Nietzsche; he does not claim the sentence.","aboutThinker":"Nietzsche is a moral psychologist, later misused politically, including through his sister’s editing. Read a serious translation. Do not read an image.","theory":"He is arguing that purpose reorganises endurance. He is not arguing that any stated mission makes pain noble. The why has to be one’s own.","businessExample":"A firm that prints a why and then staffs the how with incentives that contradict it will get the incentives. Munger’s warning and Nietzsche’s line meet there: the lived how reveals the real why.","personalExample":"An illustration: staying in a hard role because it funds a specific duty is a why. Staying because leaving would look like failure is a how with no why, and it exhausts people.","caseStudy":"Frankl’s Man’s Search for Meaning uses Nietzsche explicitly in the context of the camps. Borrowing that authority for a product launch is a category error. The historical use is the case. The misuse is the lesson.","opposing":"A why can also trap. People endure what they should leave because the purpose has become an identity. Quitting, in Annie Duke’s later sense, can be the more honest reading of a why that has expired.","limitations":"Aphorisms travel too easily. This one has been used to romanticise avoidable harm. Nietzsche is not a licence to glorify suffering you could refuse.","applications":["Write the why in one sentence that names a cost.","If you cannot name a cost, stop calling it a why."],"readings":[{"title":"Twilight of the Idols","author":"Friedrich Nietzsche","note":"Maxims and Arrows, 12. Then see how Frankl uses it, and how he does not."}],"sources":[{"label":"Twilight of the Idols","detail":"Maxims and Arrows §12, 1889.","url":"https://www.gutenberg.org/ebooks/52263"}]},"thinkerSlug":"friedrich-nietzsche","relatedModels":["sunk-cost"],"verificationStatus":"verified"},
-{"slug":"kierkegaard-forwards","theme":"decision","subtopic":"Judgment","difficulty":"advanced","quoteType":"direct","text":"Life must be understood backwards. But they forget the other proposition, that it must be lived forwards.","attribution":"Søren Kierkegaard","sourceDetail":"Journal entry, 1843 (JJ:167). The familiar short slogan compresses this longer remark.","certainty":"verified","perspective":"Hindsight is a real tool and a terrible place to stand while choosing. The understanding arrives late. The decision does not wait for it.","question":"What decision are you postponing until you can narrate it as if it had already worked?","angles":[{"id":"postmortem","label":"After the fact","perspective":"A post-mortem that sounds inevitable was not available on the day. Write what was actually known then, or the lesson is fiction.","question":"Which recent ‘obvious’ outcome was not obvious in the memo that preceded it?"}],"goDeeper":{"origin":"The 1843 journal entry is longer than the proverb. Kierkegaard is correcting philosophers who only keep the backwards half.","aboutThinker":"He wrote under his own name and under masks, against a system that explained life more easily than it lived it. The broken engagement is part of the biography, not a charm.","theory":"Understanding is retrospective. Action is prospective and under-informed. Confusing the two produces both false certainty and permanent delay.","businessExample":"A board that judges a 2015 decision only with 2025 information will punish luck and miss process. Annie Duke’s separation of decision quality from outcome quality is the modern operational version of Kierkegaard’s complaint.","personalExample":"An illustration: refusing to choose a city, a role, or a partner until the meaning is clear is an attempt to live backwards. The meaning is partly a result of the choice.","caseStudy":"New Coke is easy to narrate now as folly. In April 1985 the taste tests were real. A backwards story that skips the tests teaches arrogance, not judgment. The company’s own history of the episode is the record.","opposing":"Some reflection before action is not cowardice. Kierkegaard is not recommending blindness. He is saying the full story is not an input you can demand.","limitations":"The journal line is not a method. People quote it to bless impulsiveness. That reading drops the first proposition, which he also meant.","applications":["Write a decision with only the facts you have today, and date it.","When you tell an old decision, label what you learned later."],"readings":[{"title":"Journals and papers, 1843","author":"Søren Kierkegaard","note":"JJ:167. Prefer the long form to the slogan."}],"sources":[{"label":"Journal JJ:167","detail":"Kierkegaard, 1843. The short form ‘life can only be understood backwards’ omits the second proposition."}]} ,"thinkerSlug":"soren-kierkegaard","relatedModels":["second-order-thinking"],"verificationStatus":"verified"}
+  {
+    "slug": "confucius-learning-thought",
+    "theme": "philosophy",
+    "subtopic": "Study",
+    "difficulty": "intermediate",
+    "quoteType": "direct",
+    "text": "Learning without thought is labour lost; thought without learning is perilous.",
+    "attribution": "Confucius",
+    "sourceDetail": "Analects 2.15, translated by James Legge.",
+    "certainty": "verified",
+    "perspective": "Reflection with no material becomes opinion. Information with no reflection becomes clutter. Authority needs both, and most calendars fund only one.",
+    "question": "This month, which have you been doing without the other: gathering, or thinking?",
+    "angles": [
+      {
+        "id": "reading",
+        "label": "Reading",
+        "perspective": "A reading list that is never argued with is labour lost. A strong opinion with no book behind it is the other failure.",
+        "question": "What have you read lately that you have not yet tried to refute?"
+      }
+    ],
+    "goDeeper": {
+      "origin": "Analects 2.15 is a short saying in Legge’s public-domain English. The Chinese pairs xue (learning) and si (thought) as a warning in both directions.",
+      "aboutThinker": "Confucius is recorded by later students. The line is a teaching maxim, not a transcript of a seminar.",
+      "theory": "The point is epistemic balance. Study without judgment cannot decide. Judgment without study cannot tell a fashion from a finding.",
+      "businessExample": "A strategy team that only collects competitor screenshots, and never asks what would falsify the plan, is learning without thought. A founder who ‘trusts their gut’ and will not read the filings is the reverse.",
+      "personalExample": "An illustration: highlighting a book you do not argue with is collecting. Having a view of a market you have not read a primary source on is the peril.",
+      "caseStudy": "The replication trouble in parts of social psychology is a public case of findings repeated before they were thought through. Kahneman later marked some of the priming literature he had cited. That correction is the thought the learning required.",
+      "opposing": "In a crisis there is not time for a literature review. The line is not a ban on timely judgment. It is a ban on pretending an unread hunch is scholarship.",
+      "limitations": "Legge’s ‘labour’ and ‘perilous’ are Victorian English. Other translators shade the pair differently. Cite the passage, not a mug.",
+      "applications": [
+        "Pair every article you forward with one sentence on what would make it wrong.",
+        "Before the next strong view, name the source you actually read."
+      ],
+      "readings": [
+        {
+          "title": "The Analects",
+          "author": "Confucius, trans. Legge",
+          "note": "2.15 is two clauses. Keep both."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Legge",
+          "detail": "Analects 2.15.",
+          "url": "https://www.gutenberg.org/ebooks/4094"
+        }
+      ]
+    },
+    "thinkerSlug": "confucius",
+    "relatedModels": [
+      "confirmation-bias",
+      "first-principles"
+    ],
+    "verificationStatus": "verified",
+    "plainWords": {
+      "meaning": "Thinking with nothing to think about becomes mere opinion. Collecting information without thinking becomes clutter.",
+      "example": "For example, highlighting a book you never argue with is collecting. A strong view of a subject you have not actually read is the other mistake."
+    }
+  },
+  {
+    "slug": "lao-first-step",
+    "theme": "philosophy",
+    "subtopic": "Beginnings",
+    "difficulty": "foundational",
+    "quoteType": "direct",
+    "text": "The journey of a thousand li commenced with a single step.",
+    "attribution": "Lao Tzu",
+    "sourceDetail": "Tao Te Ching, chapter 64, James Legge. The chapter also speaks of the tree and the tower.",
+    "certainty": "verified",
+    "perspective": "The line is about sequence, not about smallness as a virtue. A step that is not on the road you mean does not become the journey by being easy.",
+    "question": "What single step is actually on the road, and what are you calling a step that is only motion?",
+    "angles": [
+      {
+        "id": "firm",
+        "label": "A firm",
+        "perspective": "A pilot that cannot be killed or extended is not a first step. It is a hobby with a budget.",
+        "question": "Which current ‘pilot’ has no date on which it either becomes the work or stops?"
+      }
+    ],
+    "goDeeper": {
+      "origin": "Chapter 64 in Legge’s translation sets the step beside the sprout and the heap of earth. The popular ‘thousand miles’ wording is a later adaptation of li.",
+      "aboutThinker": "The author of the Tao Te Ching is uncertain. The chapter is the evidence. Do not invent a biography to make the line warmer.",
+      "theory": "Large results are compounded beginnings, which is true, and also a way people excuse never choosing the road. The text is stricter than the calendar quote.",
+      "businessExample": "Amazon’s 1997 letter is a public argument for a long journey, reprinted for years. The first step was a bookstore with a cash constraint, not a slogan about journeys. The letter is the source for the long-term claim, not this chapter.",
+      "personalExample": "An illustration: opening a blank note is a step only if the note is the work. Rearranging the desk can feel like starting and still leave the journey unbegun.",
+      "caseStudy": "Intel’s exit from memory, as Grove later told it, began with a sentence in a conversation with Moore, not with a transformation programme. The documented decision followed. The step was the admission of what a new chief executive would do.",
+      "opposing": "Some works cannot be sampled. A treaty, a firing, a drug trial: the ‘first step’ framing can smuggle a commitment that is not small.",
+      "limitations": "A single step in the wrong direction compounds too. The chapter is not advice to start anything.",
+      "applications": [
+        "Name the road in one sentence before you celebrate the step.",
+        "Kill one activity you have been calling a beginning."
+      ],
+      "readings": [
+        {
+          "title": "Tao Te Ching 64",
+          "author": "trans. James Legge",
+          "note": "Read the tree and the tower with the step."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Legge",
+          "detail": "Tao Te Ching, chapter 64.",
+          "url": "https://www.gutenberg.org/ebooks/216"
+        }
+      ]
+    },
+    "thinkerSlug": "lao-tzu",
+    "relatedModels": [
+      "compounding",
+      "optionality"
+    ],
+    "verificationStatus": "verified",
+    "plainWords": {
+      "meaning": "A journey starts with a step, but only a step that is on the road you mean. An easy task is not the start just because it feels like motion.",
+      "example": "For example, opening the note that is the work is a step. Rearranging the desk can feel like starting and still leave the work untouched."
+    }
+  },
+  {
+    "slug": "lao-know-yourself",
+    "theme": "psychology",
+    "subtopic": "Self-knowledge",
+    "difficulty": "intermediate",
+    "quoteType": "direct",
+    "text": "He who knows other men is discerning; he who knows himself is intelligent.",
+    "attribution": "Lao Tzu",
+    "sourceDetail": "Tao Te Ching, chapter 33, James Legge.",
+    "certainty": "verified",
+    "perspective": "Reading other people is a marketable skill. Knowing which of your readings is vanity is rarer, and it is the one that changes a decision.",
+    "question": "Where are you discerning about others and unintelligent about the same trait in yourself?",
+    "angles": [
+      {
+        "id": "negotiation",
+        "label": "Negotiation",
+        "perspective": "A negotiator who can name the other side’s need and not their own will donate the term that mattered.",
+        "question": "What do you need from the next negotiation that you have not said, even to yourself?"
+      }
+    ],
+    "goDeeper": {
+      "origin": "Chapter 33 in Legge continues: overcoming others is strength, overcoming oneself is might. The pair is the point. I quote the first sentence in full.",
+      "aboutThinker": "Again the author is a traditional name. The chapter is doing ethical work, not offering a personality test.",
+      "theory": "Social perception and self-perception are different skills. Organisations reward the first and call it leadership. The text ranks the second higher.",
+      "businessExample": "A chief executive who can diagnose a rival’s incentive and cannot see that their own bonus pays for the same short-termism will keep writing memos about the rival.",
+      "personalExample": "An illustration: you can list a colleague’s defensiveness in detail and miss that you prepared the meeting as a prosecution. The text calls that a failure of intelligence, not of insight.",
+      "caseStudy": "Munger’s talks on misjudgment are full of this asymmetry: the patterns are easiest to see in other people’s portfolios. Poor Charlie’s Almanack is the compilation. The discipline is to run the list on yourself first.",
+      "opposing": "Self-knowledge can become a mirror that never looks out. A person who only examines their motives and never the other side’s constraints will be sincere and beaten.",
+      "limitations": "Legge’s ‘intelligent’ translates a word other editions render differently. Do not build a theory of IQ on this sentence.",
+      "applications": [
+        "Write one trait you criticise in someone else, then one place you practise it.",
+        "In the next negotiation, write your own need before you write theirs."
+      ],
+      "readings": [
+        {
+          "title": "Tao Te Ching 33",
+          "author": "trans. James Legge",
+          "note": "The overcoming lines belong with the knowing lines."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Legge",
+          "detail": "Tao Te Ching, chapter 33.",
+          "url": "https://www.gutenberg.org/ebooks/216"
+        }
+      ]
+    },
+    "thinkerSlug": "lao-tzu",
+    "relatedModels": [
+      "confirmation-bias"
+    ],
+    "verificationStatus": "verified",
+    "plainWords": {
+      "meaning": "Reading other people is a useful skill. Noticing where your reading of them is really about you is rarer, and it changes decisions.",
+      "example": "For example, you can describe a colleague’s defensiveness in detail and miss that you prepared the meeting as a prosecution."
+    }
+  },
+  {
+    "slug": "nietzsche-why",
+    "theme": "philosophy",
+    "subtopic": "Purpose",
+    "difficulty": "advanced",
+    "quoteType": "direct",
+    "text": "If we have our own why of life, we shall get along with almost any how.",
+    "attribution": "Friedrich Nietzsche",
+    "sourceDetail": "Twilight of the Idols, Maxims and Arrows, section 12. Standard English of the German aphorism. Frankl later quoted the idea.",
+    "certainty": "verified",
+    "perspective": "A why is not a mood board. Nietzsche means a purpose strong enough to organise suffering. Frankl used the line in the camps. A corporate ‘why’ is a different, smaller object.",
+    "question": "Is the purpose you name strong enough to change what you will endure, or only strong enough to caption a page?",
+    "angles": [
+      {
+        "id": "firm",
+        "label": "A company why",
+        "perspective": "A purpose statement that does not change a product, a price, or a refusal is decoration. Nietzsche’s how is borne, not branded.",
+        "question": "What cost would this purpose actually make you accept?"
+      }
+    ],
+    "goDeeper": {
+      "origin": "The line is aphorism 12 in ‘Maxims and Arrows’ in Twilight of the Idols (1889). The German is tighter than the posters. Frankl cites Nietzsche; he does not claim the sentence.",
+      "aboutThinker": "Nietzsche is a moral psychologist, later misused politically, including through his sister’s editing. Read a serious translation. Do not read an image.",
+      "theory": "He is arguing that purpose reorganises endurance. He is not arguing that any stated mission makes pain noble. The why has to be one’s own.",
+      "businessExample": "A firm that prints a why and then staffs the how with incentives that contradict it will get the incentives. Munger’s warning and Nietzsche’s line meet there: the lived how reveals the real why.",
+      "personalExample": "An illustration: staying in a hard role because it funds a specific duty is a why. Staying because leaving would look like failure is a how with no why, and it exhausts people.",
+      "caseStudy": "Frankl’s Man’s Search for Meaning uses Nietzsche explicitly in the context of the camps. Borrowing that authority for a product launch is a category error. The historical use is the case. The misuse is the lesson.",
+      "opposing": "A why can also trap. People endure what they should leave because the purpose has become an identity. Quitting, in Annie Duke’s later sense, can be the more honest reading of a why that has expired.",
+      "limitations": "Aphorisms travel too easily. This one has been used to romanticise avoidable harm. Nietzsche is not a licence to glorify suffering you could refuse.",
+      "applications": [
+        "Write the why in one sentence that names a cost.",
+        "If you cannot name a cost, stop calling it a why."
+      ],
+      "readings": [
+        {
+          "title": "Twilight of the Idols",
+          "author": "Friedrich Nietzsche",
+          "note": "Maxims and Arrows, 12. Then see how Frankl uses it, and how he does not."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Twilight of the Idols",
+          "detail": "Maxims and Arrows §12, 1889.",
+          "url": "https://www.gutenberg.org/ebooks/52263"
+        }
+      ]
+    },
+    "thinkerSlug": "friedrich-nietzsche",
+    "relatedModels": [
+      "sunk-cost"
+    ],
+    "verificationStatus": "verified",
+    "plainWords": {
+      "meaning": "A reason for your life is not a slogan. It is a purpose strong enough to organise hard days. A company motto is a smaller thing than that.",
+      "example": "For example, staying in a hard role because it funds a specific duty is a reason. Staying only so that leaving will not look like failure is not."
+    }
+  },
+  {
+    "slug": "kierkegaard-forwards",
+    "theme": "decision",
+    "subtopic": "Judgment",
+    "difficulty": "advanced",
+    "quoteType": "direct",
+    "text": "Life must be understood backwards. But they forget the other proposition, that it must be lived forwards.",
+    "attribution": "Søren Kierkegaard",
+    "sourceDetail": "Journal entry, 1843 (JJ:167). The familiar short slogan compresses this longer remark.",
+    "certainty": "verified",
+    "perspective": "Hindsight is a real tool and a terrible place to stand while choosing. The understanding arrives late. The decision does not wait for it.",
+    "question": "What decision are you postponing until you can narrate it as if it had already worked?",
+    "angles": [
+      {
+        "id": "postmortem",
+        "label": "After the fact",
+        "perspective": "A post-mortem that sounds inevitable was not available on the day. Write what was actually known then, or the lesson is fiction.",
+        "question": "Which recent ‘obvious’ outcome was not obvious in the memo that preceded it?"
+      }
+    ],
+    "goDeeper": {
+      "origin": "The 1843 journal entry is longer than the proverb. Kierkegaard is correcting philosophers who only keep the backwards half.",
+      "aboutThinker": "He wrote under his own name and under masks, against a system that explained life more easily than it lived it. The broken engagement is part of the biography, not a charm.",
+      "theory": "Understanding is retrospective. Action is prospective and under-informed. Confusing the two produces both false certainty and permanent delay.",
+      "businessExample": "A board that judges a 2015 decision only with 2025 information will punish luck and miss process. Annie Duke’s separation of decision quality from outcome quality is the modern operational version of Kierkegaard’s complaint.",
+      "personalExample": "An illustration: refusing to choose a city, a role, or a partner until the meaning is clear is an attempt to live backwards. The meaning is partly a result of the choice.",
+      "caseStudy": "New Coke is easy to narrate now as folly. In April 1985 the taste tests were real. A backwards story that skips the tests teaches arrogance, not judgment. The company’s own history of the episode is the record.",
+      "opposing": "Some reflection before action is not cowardice. Kierkegaard is not recommending blindness. He is saying the full story is not an input you can demand.",
+      "limitations": "The journal line is not a method. People quote it to bless impulsiveness. That reading drops the first proposition, which he also meant.",
+      "applications": [
+        "Write a decision with only the facts you have today, and date it.",
+        "When you tell an old decision, label what you learned later."
+      ],
+      "readings": [
+        {
+          "title": "Journals and papers, 1843",
+          "author": "Søren Kierkegaard",
+          "note": "JJ:167. Prefer the long form to the slogan."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Journal JJ:167",
+          "detail": "Kierkegaard, 1843. The short form ‘life can only be understood backwards’ omits the second proposition."
+        }
+      ]
+    },
+    "thinkerSlug": "soren-kierkegaard",
+    "relatedModels": [
+      "second-order-thinking"
+    ],
+    "verificationStatus": "verified",
+    "plainWords": {
+      "meaning": "You understand a life by looking back. You still have to choose while facing forward, before the meaning is clear.",
+      "example": "For example, waiting to choose a city, a role, or a partner until the meaning is obvious is an attempt to live backwards."
+    }
+  }
 ]

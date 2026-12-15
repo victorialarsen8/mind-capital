@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { Discussion } from "@/components/discussion";
 import { TodayCard } from "@/components/today-card";
 import { appearanceById } from "@/lib/appearance";
 import { loadDaily } from "@/lib/daily";
@@ -46,6 +47,7 @@ export default async function TodayPage({ searchParams }: { searchParams: Promis
   const look = appearanceById(user.profile.cardTheme);
   const face = user.theme === "dark" ? look.dark : look.light;
   return (
+    <>
     <TodayCard
       look={look}
       edition={edition}
@@ -65,7 +67,13 @@ export default async function TodayPage({ searchParams }: { searchParams: Promis
       saved={saved}
       thoughtId={thought.id}
       deeper={thought.goDeeper}
+      plainWords={thought.plainWords}
       share={{ dateLabel, edition, theme: themeLine, text: thought.text, attribution, source: thought.sourceDetail, perspective, question, front: face.cardFront, ink: face.cardFrontInk, muted: face.cardFrontMuted, accent: face.accent }}
+      fontStyle={user.profile.fontStyle}
+      textSize={user.profile.textSize}
+      cardFinish={user.profile.cardFinish}
     />
+    <Discussion thoughtId={thought.id} localDate={date} />
+    </>
   );
 }

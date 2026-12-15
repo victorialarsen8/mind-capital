@@ -7,7 +7,14 @@
     "prompt": "Choose a serious position you currently reject — about a market, a colleague’s strategy, or a philosophical claim. Write the strongest version of it, without caricature, in under 300 words. Then say what evidence would make you move an inch.",
     "body": "This is a discipline against the easy opponent. If you cannot state the other view so that a holder of it would recognise it, you do not yet understand what you are refusing.",
     "options": [],
-    "themes": ["decision", "philosophy"]
+    "themes": [
+      "decision",
+      "philosophy"
+    ],
+    "plainWords": {
+      "meaning": "Choose a serious position you currently reject — about a market, a colleague’s strategy, or a philosophical claim. Write the strongest version of it, without caricature, in under 300 words.",
+      "example": "For example, try it on a decision you are actually facing, and stop when you can state the other side without a sneer."
+    }
   },
   {
     "slug": "name-an-assumption",
@@ -17,7 +24,14 @@
     "prompt": "Take a decision your organisation is treating as practical. Write the assumption underneath it that nobody has been asked to prove. Say what you would do this month if that assumption were false.",
     "body": "Most operating arguments hide one load-bearing premise under a pile of detail. The work is to find the premise, not to add more detail.",
     "options": [],
-    "themes": ["business", "decision"]
+    "themes": [
+      "business",
+      "decision"
+    ],
+    "plainWords": {
+      "meaning": "Take a decision your organisation is treating as practical. Write the assumption underneath it that nobody has been asked to prove.",
+      "example": "For example, try it on a decision you are actually facing, and stop when you can state the other side without a sneer."
+    }
   },
   {
     "slug": "why-a-winner-failed",
@@ -27,7 +41,14 @@
     "prompt": "Choose a company that was genuinely successful and then failed or shrank sharply — Kodak, Nokia’s phone business, or another case you can document. Separate what it was good at from the constraint it would not give up. Do not invent a moral.",
     "body": "Kodak did develop digital photography and still remained organised around film economics for too long. Nokia’s handset business led the world and misread the software platform shift. Use sources. If you cannot find a source, you do not yet have a case.",
     "options": [],
-    "themes": ["business", "innovation"]
+    "themes": [
+      "business",
+      "innovation"
+    ],
+    "plainWords": {
+      "meaning": "Choose a company that was genuinely successful and then failed or shrank sharply — Kodak, Nokia’s phone business, or another case you can document. Separate what it was good at from the constraint it would not give up.",
+      "example": "For example, try it on a decision you are actually facing, and stop when you can state the other side without a sneer."
+    }
   },
   {
     "slug": "three-models",
@@ -37,7 +58,13 @@
     "prompt": "Take a decision you are close to. Run it through three different models from the library — for example inversion, opportunity cost, and margin of safety. Where do they agree, and where do they pull apart?",
     "body": "Agreement among models is interesting. Disagreement is the point. Do not average them into a shrug.",
     "options": [],
-    "themes": ["decision"]
+    "themes": [
+      "decision"
+    ],
+    "plainWords": {
+      "meaning": "Take a decision you are close to. Run it through three different models from the library — for example inversion, opportunity cost, and margin of safety.",
+      "example": "For example, try it on a decision you are actually facing, and stop when you can state the other side without a sneer."
+    }
   },
   {
     "slug": "spot-a-bias",
@@ -47,7 +74,13 @@
     "prompt": "Describe one choice from the last month in which you gathered evidence that suited a conclusion you already liked. Name the bias only after you have described the behaviour. Then design the disconfirming check you skipped.",
     "body": "The label is the easy part. The skipped check is the work. If you cannot design a check, you have a mood, not an analysis.",
     "options": [],
-    "themes": ["psychology"]
+    "themes": [
+      "psychology"
+    ],
+    "plainWords": {
+      "meaning": "Describe one choice from the last month in which you gathered evidence that suited a conclusion you already liked. Name the bias only after you have described the behaviour.",
+      "example": "For example, try it on a decision you are actually facing, and stop when you can state the other side without a sneer."
+    }
   },
   {
     "slug": "reconsider-a-belief",
@@ -57,7 +90,14 @@
     "prompt": "Write a belief you have held for years about leadership, money, or people. State the experience that installed it. Then write the best current reason it might be too narrow. You do not have to abandon it.",
     "body": "A belief can stay and still be resized. The aim is not novelty. It is to see the boundary of a view that has become invisible because it has been useful.",
     "options": [],
-    "themes": ["philosophy", "psychology"]
+    "themes": [
+      "philosophy",
+      "psychology"
+    ],
+    "plainWords": {
+      "meaning": "Write a belief you have held for years about leadership, money, or people. State the experience that installed it.",
+      "example": "For example, try it on a decision you are actually facing, and stop when you can state the other side without a sneer."
+    }
   },
   {
     "slug": "business-dilemma",
@@ -67,7 +107,14 @@
     "prompt": "Describe a real dilemma in which two duties conflict — a customer promise and a margin, a person’s dignity and a necessary exit, speed and a risk you cannot reverse. Refuse a fake synthesis. Say which duty you would breach, and what you would do to limit the damage.",
     "body": "If both options feel clean, you have not described the dilemma. Name the cost you are willing to be seen paying.",
     "options": [],
-    "themes": ["business", "power"]
+    "themes": [
+      "business",
+      "power"
+    ],
+    "plainWords": {
+      "meaning": "Describe a real dilemma in which two duties conflict — a customer promise and a margin, a person’s dignity and a necessary exit, speed and a risk you cannot reverse. Refuse a fake synthesis.",
+      "example": "For example, try it on a decision you are actually facing, and stop when you can state the other side without a sneer."
+    }
   },
   {
     "slug": "conflicting-principles",
@@ -77,7 +124,13 @@
     "prompt": "Take one pair from Contrasting Perspectives, or a pair of your own. Apply both to a decision you are actually in. Which principle are you using as a costume for the choice you already prefer?",
     "body": "Principles earn their name when they cost you something. Until then they are slogans.",
     "options": [],
-    "themes": ["philosophy"]
+    "themes": [
+      "philosophy"
+    ],
+    "plainWords": {
+      "meaning": "Take one pair from Contrasting Perspectives, or a pair of your own. Apply both to a decision you are actually in.",
+      "example": "For example, try it on a decision you are actually facing, and stop when you can state the other side without a sneer."
+    }
   },
   {
     "slug": "intel-memory-1985",
@@ -106,7 +159,14 @@
         "alternatives": "An internal split with a public capital allocation — processors get the incremental dollar unless memory clears a stated return — gets some of the benefit without the legal drama. It only works if the rule is kept when memory has a sentimental quarter."
       }
     ],
-    "themes": ["business", "decision"]
+    "themes": [
+      "business",
+      "decision"
+    ],
+    "plainWords": {
+      "meaning": "It is 1985. Intel’s identity was built on memory chips.",
+      "example": "For example, one path already on the table is this: recommend leaving the memory business and concentrating capital and talent on microprocessors."
+    }
   },
   {
     "slug": "apple-1997-line",
@@ -135,7 +195,14 @@
         "alternatives": "Ask, but constrain the question: which single product outside the grid has a customer who will pay, and what does it cost us to keep it? One exception is a decision. An open microphone is not."
       }
     ],
-    "themes": ["innovation", "business"]
+    "themes": [
+      "innovation",
+      "business"
+    ],
+    "plainWords": {
+      "meaning": "Apple is close to failure. The product grid is crowded with Macintosh variants that even employees struggle to explain.",
+      "example": "For example, one path already on the table is this: back the cut. Kill the confusing majority of the line."
+    }
   },
   {
     "slug": "new-coke-1985",
@@ -164,7 +231,14 @@
         "alternatives": "Publish the dilemma to a small customer panel before a national launch: tell them you are considering a change and listen for identity, not only for sweetness. Research that hides the identity question will rediscover New Coke."
       }
     ],
-    "themes": ["psychology", "business"]
+    "themes": [
+      "psychology",
+      "business"
+    ],
+    "plainWords": {
+      "meaning": "Blind taste tests say a sweeter formula beats both your classic product and the rival’s. Your share has been slipping.",
+      "example": "For example, one path already on the table is this: replace the formula. One flagship. Trust the tests."
+    }
   },
   {
     "slug": "ford-five-dollar-day",
@@ -193,7 +267,14 @@
         "alternatives": "Pilot the higher wage in one department with a sunset, so the board buys evidence rather than a legend. Pilots are less mythic. They are how you find out whether you are buying loyalty, speed, or a headline."
       }
     ],
-    "themes": ["business", "power"]
+    "themes": [
+      "business",
+      "power"
+    ],
+    "plainWords": {
+      "meaning": "Turnover in the Highland Park plant is extreme. The assembly line is efficient and miserable.",
+      "example": "For example, one path already on the table is this: recommend the higher wage, with clear work standards and without a private police of workers’ homes."
+    }
   },
   {
     "slug": "composite-pricing",
@@ -222,6 +303,13 @@
         "alternatives": "Ask what the buyer actually needs the discount for — a bid they already promised their own customer, a cash crunch, a test of you. The answer changes the concession. A discount is often a lazy reading of a more specific problem."
       }
     ],
-    "themes": ["business", "wealth"]
+    "themes": [
+      "business",
+      "wealth"
+    ],
+    "plainWords": {
+      "meaning": "This is a composite, not a real company. A fifty-year-old specialist manufacturer can win a large contract by discounting twenty percent.",
+      "example": "For example, one path already on the table is this: take the contract at the discount and try to fence the precedent."
+    }
   }
 ]

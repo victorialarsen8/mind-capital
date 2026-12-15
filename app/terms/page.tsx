@@ -14,6 +14,8 @@ export default function TermsPage() {
       <p>What you write in the journal, including voice notes, stays on your account. We do not publish it. A review may quote it only if you allow that. You can export it, and you can delete the account.</p>
       <h2>The mentor</h2>
       <p>If you send a message and a language model is configured, that message is sent to the configured provider so a reply can be written. If you allow it for that message, a journal excerpt is included. If the mentor is not configured, no message is sent to a model.</p>
+      <h2>The discussion</h2>
+      <p>A short note under a day’s thought is visible to other members. Keep it courteous. You may edit or delete your own note. Report a note, or block a member, from the menu on that note. We may hide or remove a note that breaks these terms. There are no scores and no public ranking.</p>
       <h2>No sale, no ads</h2>
       <p>We do not sell your information. The app does not carry advertising and does not track you across other companies’ apps.</p>
       <h2>Ending the membership</h2>

@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { addToListAction, bookmarkAction, readingAction } from "@/app/actions";
 import { Sources } from "@/components/bits";
+import { PlainWords } from "@/components/plain-words";
 import { requireUser } from "@/lib/guard";
 import { getBook, isBookmarked, listReadingLists, listReadingProgress } from "@/lib/store";
 
@@ -46,6 +47,7 @@ export default async function BookPage({ params }: { params: Promise<{ slug: str
           <button className="btn" type="submit">Add</button>
         </form>
       ) : null}
+      <PlainWords plain={book.plainWords} />
       <h2 className="serif">Summary</h2>
       <p>{book.summary}</p>
       <h2 className="serif">Key principles</h2>

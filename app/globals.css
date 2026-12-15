@@ -104,6 +104,8 @@ button { cursor: pointer; }
 }
 .lockup { display: inline-block; line-height: 0; }
 .lockup img { width: 100%; height: auto; display: block; }
+.mast .lockup { width: 148px; }
+.mast .lockup img { max-height: 48px; width: auto; }
 .lockup .for-dark { display: none; }
 .dark .lockup .for-light { display: none; }
 .dark .lockup .for-dark { display: block; }
@@ -193,6 +195,12 @@ input[type="text"], input[type="email"], input[type="password"], input[type="tim
   color: var(--ink);
 }
 textarea { min-height: 140px; resize: vertical; }
+.search-field { display: flex; align-items: center; gap: 0.2rem; }
+.search-field input { flex: 1; min-width: 0; }
+.search-field input::-webkit-search-cancel-button { appearance: none; }
+.search-clear { border: 0; background: transparent; color: var(--muted); font-size: 1.15rem; line-height: 1; padding: 0 0.25rem; cursor: pointer; }
+.empty-search { margin: 1.15rem 0 0; color: var(--muted); font-family: var(--font-serif); font-size: 1.35rem; }
+.shelf-else { margin-top: 0.8rem; }
 .check { display: flex; gap: 0.55rem; align-items: flex-start; color: var(--ink); letter-spacing: 0; font-size: 0.95rem; }
 .morning-note { margin: 0.15rem 0 0.35rem; }
 .morning-toggle { background: none; border: 0; padding: 0; color: inherit; font: inherit; cursor: pointer; }
@@ -467,6 +475,46 @@ details.deeper summary::-webkit-details-marker { display: none; }
 }
 .preview-card p { margin: 0; font-family: var(--font-serif); font-size: 1.15rem; line-height: 1.25; }
 .preview-card .author-caps { margin-top: auto; padding-top: 0.7rem; }
+.preview-card .pull { font-size: 1.7rem; line-height: 1.2; margin: 0.65rem 0 0.3rem; }
+.card-font-classic .pull, .card-font-classic .question, .card-font-classic .epigraph { font-family: var(--font-serif); }
+.card-font-modern .pull, .card-font-modern .question, .card-font-modern .epigraph { font-family: var(--font-libre), Georgia, serif; }
+.card-font-clean .pull, .card-font-clean .question, .card-font-clean .epigraph { font-family: var(--font-sans); font-weight: 500; letter-spacing: -0.02em; }
+.card-size-small .pull { font-size: clamp(1.65rem, 3.2vw, 2.25rem); }
+.card-size-large .pull { font-size: clamp(2.45rem, 5vw, 3.6rem); }
+.preview-card.card-size-small .pull { font-size: 1.35rem; }
+.preview-card.card-size-large .pull { font-size: 2.15rem; }
+.preview-card.card-font-modern .pull { font-family: var(--font-libre), Georgia, serif; }
+.preview-card.card-font-clean .pull { font-family: var(--font-sans); font-weight: 500; }
+.finish-gold.flip-scene.invite .flip-face { border-color: var(--card-accent); }
+.finish-line.flip-scene.invite .flip-face { border-color: var(--card-line); box-shadow: none; }
+.finish-none.flip-scene.invite .flip-face { border-color: transparent; box-shadow: none; }
+.preview-card.finish-gold { border-color: var(--card-accent); }
+.preview-card.finish-line { border-color: var(--card-line); }
+.preview-card.finish-none { border-color: transparent; }
+.refine { display: grid; gap: 0.8rem; }
+.refine-row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 0.75rem; }
+.refine-row .kicker { margin: 0; min-width: 6.2rem; }
+.refine-row div { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+.refine-row button { background: transparent; border: 1px solid var(--line); color: var(--ink); border-radius: 999px; padding: 0.28rem 0.72rem; font: inherit; font-size: 0.86rem; cursor: pointer; }
+.refine-row button[aria-checked="true"] { border-color: var(--burgundy); color: var(--burgundy); }
+.portrait { display: inline-grid; place-items: center; border-radius: 50%; object-fit: cover; background: transparent; border: 1px solid var(--line); color: var(--burgundy); font-family: var(--font-serif); overflow: hidden; }
+.portrait-field { display: grid; justify-items: start; gap: 0.4rem; }
+.portrait-field .text-link { margin-right: 0.75rem; }
+.discussion { width: min(640px, calc(100% - 2.4rem)); margin: 0 auto 6rem; padding-top: 0.5rem; }
+.discussion h2 { font-family: var(--font-serif); font-weight: 500; font-size: 1.6rem; margin: 0 0 0.8rem; }
+.discussion ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; }
+.discussion li { display: grid; grid-template-columns: auto 1fr auto; gap: 0.75rem; align-items: start; }
+.discussion-by { display: flex; gap: 0.55rem; align-items: baseline; margin: 0; font-size: 0.86rem; }
+.discussion-by time, .discussion-by .muted { color: var(--muted); }
+.discussion-body { margin: 0.2rem 0 0; white-space: pre-wrap; }
+.discussion-compose { margin-top: 1.2rem; display: grid; gap: 0.6rem; justify-items: start; }
+.post-menu { position: relative; }
+.post-menu > button { border: 0; background: transparent; color: var(--muted); letter-spacing: 0.12em; cursor: pointer; font-size: 1.1rem; }
+.post-menu-panel { position: absolute; right: 0; top: 1.4rem; z-index: 5; background: var(--bg); border: 1px solid var(--line); min-width: 7rem; display: grid; }
+.post-menu-panel button { background: transparent; border: 0; text-align: left; padding: 0.45rem 0.7rem; color: var(--ink); cursor: pointer; }
+.discussion-report { display: flex; gap: 0.6rem; align-items: center; margin-top: 0.4rem; }
+.discussion-report input { flex: 1; }
+.portrait-field input { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
 .appearance-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 0.9rem; }
 .appearance-option { display: grid; gap: 0.4rem; text-align: left; background: transparent; border: 0; padding: 0; color: inherit; }
 .appearance-option[aria-pressed="true"] .preview-card { outline: 2px solid var(--burgundy); outline-offset: 3px; }
@@ -540,6 +588,7 @@ details.deeper summary::-webkit-details-marker { display: none; }
 .reading-sections { margin-top: 0.4rem; }
 .reading-section { margin-top: 1.7rem; padding-top: 1.15rem; border-top: 1px solid var(--line); }
 .reading-section h2, .reading-section h3 { font-family: var(--font-serif); font-size: 1.55rem; font-weight: 500; margin: 0 0 0.4rem; }
+.plain-words p + p { margin-top: 0.55rem; }
 .reading-section p { margin: 0.35rem 0 0; }
 .reading-list { margin: 0.4rem 0 0; padding-left: 1.1rem; display: grid; gap: 0.45rem; }
 .reading-section .source-list { margin-top: 0.35rem; }

@@ -49,7 +49,8 @@ CREATE TABLE IF NOT EXISTS thinkers (
   criticism TEXT NOT NULL,
   modern_lessons TEXT NOT NULL,
   sources TEXT NOT NULL,
-  search_text TEXT NOT NULL DEFAULT ''
+  search_text TEXT NOT NULL DEFAULT '',
+  plain_words TEXT NOT NULL DEFAULT ''
 );
 
 CREATE TABLE IF NOT EXISTS thoughts (
@@ -72,6 +73,7 @@ CREATE TABLE IF NOT EXISTS thoughts (
   verification_status TEXT NOT NULL,
   origin TEXT NOT NULL DEFAULT 'curated',
   search_text TEXT NOT NULL DEFAULT '',
+  plain_words TEXT NOT NULL DEFAULT '',
   created_at TEXT NOT NULL
 );
 
@@ -147,7 +149,8 @@ CREATE TABLE IF NOT EXISTS models (
   exercise_steps TEXT NOT NULL,
   sources TEXT NOT NULL,
   related_slugs TEXT NOT NULL DEFAULT '[]',
-  search_text TEXT NOT NULL DEFAULT ''
+  search_text TEXT NOT NULL DEFAULT '',
+  plain_words TEXT NOT NULL DEFAULT ''
 );
 
 CREATE TABLE IF NOT EXISTS model_responses (
@@ -175,7 +178,8 @@ CREATE TABLE IF NOT EXISTS books (
   related_thinkers TEXT NOT NULL,
   related_models TEXT NOT NULL,
   sources TEXT NOT NULL,
-  search_text TEXT NOT NULL DEFAULT ''
+  search_text TEXT NOT NULL DEFAULT '',
+  plain_words TEXT NOT NULL DEFAULT ''
 );
 
 CREATE TABLE IF NOT EXISTS reading_lists (
@@ -216,7 +220,8 @@ CREATE TABLE IF NOT EXISTS contrasts (
   thinkers_a TEXT NOT NULL,
   thinkers_b TEXT NOT NULL,
   prompt TEXT NOT NULL,
-  sources TEXT NOT NULL
+  sources TEXT NOT NULL,
+  plain_words TEXT NOT NULL DEFAULT ''
 );
 
 CREATE TABLE IF NOT EXISTS contrast_conclusions (
@@ -236,7 +241,8 @@ CREATE TABLE IF NOT EXISTS challenges (
   prompt TEXT NOT NULL,
   body TEXT NOT NULL DEFAULT '',
   options_json TEXT NOT NULL DEFAULT '[]',
-  themes TEXT NOT NULL DEFAULT '[]'
+  themes TEXT NOT NULL DEFAULT '[]',
+  plain_words TEXT NOT NULL DEFAULT ''
 );
 
 CREATE TABLE IF NOT EXISTS challenge_responses (
@@ -284,6 +290,13 @@ CREATE TABLE IF NOT EXISTS expo_push_tokens (
   created_at TEXT NOT NULL
 );
 
+CREATE TABLE IF NOT EXISTS avatars (
+  user_id TEXT PRIMARY KEY REFERENCES users(id) ON DELETE CASCADE,
+  mime TEXT NOT NULL,
+  data TEXT NOT NULL,
+  updated_at TEXT NOT NULL
+);
+
 CREATE TABLE IF NOT EXISTS push_subscriptions (
   id TEXT PRIMARY KEY,
   user_id TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE,
@@ -312,6 +325,34 @@ CREATE TABLE IF NOT EXISTS mentor_messages (
   created_at TEXT NOT NULL
 );
 
+CREATE TABLE IF NOT EXISTS discussion_posts (
+  id TEXT PRIMARY KEY,
+  user_id TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  thought_id TEXT NOT NULL,
+  local_date TEXT NOT NULL DEFAULT '',
+  body TEXT NOT NULL,
+  hidden INTEGER NOT NULL DEFAULT 0,
+  created_at TEXT NOT NULL,
+  updated_at TEXT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS discussion_reports (
+  id TEXT PRIMARY KEY,
+  post_id TEXT NOT NULL REFERENCES discussion_posts(id) ON DELETE CASCADE,
+  reporter_id TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  reason TEXT NOT NULL,
+  created_at TEXT NOT NULL,
+  UNIQUE(post_id, reporter_id)
+);
+
+CREATE TABLE IF NOT EXISTS discussion_blocks (
+  blocker_id TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  blocked_id TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  created_at TEXT NOT NULL,
+  PRIMARY KEY (blocker_id, blocked_id)
+);
+
+CREATE INDEX IF NOT EXISTS idx_discussion_thought ON discussion_posts(thought_id, created_at);
 CREATE INDEX IF NOT EXISTS idx_assignments_user_date ON assignments(user_id, local_date);
 CREATE INDEX IF NOT EXISTS idx_journal_user ON journal_entries(user_id, updated_at);
 CREATE INDEX IF NOT EXISTS idx_notifications_user ON notifications(user_id, created_at);

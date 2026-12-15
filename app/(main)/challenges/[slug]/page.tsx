@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import { ChallengeForm } from "@/components/challenge-form";
+import { PlainWords } from "@/components/plain-words";
 import { requireUser } from "@/lib/guard";
 import { getChallenge, latestChallengeResponse } from "@/lib/store";
 
@@ -16,6 +17,7 @@ export default async function ChallengePage({ params }: { params: Promise<{ slug
     <article className="page">
       <p className="kicker">{challenge.kind === "case" ? "Case" : "Reflection"} · {challenge.cadence}</p>
       <h1 className="serif" style={{ fontSize: "2.8rem", marginTop: 0 }}>{challenge.title}</h1>
+      <PlainWords plain={challenge.plainWords} />
       <p>{challenge.prompt}</p>
       {challenge.body ? <p>{challenge.body}</p> : null}
       <ChallengeForm

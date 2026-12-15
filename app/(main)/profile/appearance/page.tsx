@@ -38,6 +38,9 @@ export default async function AppearancePage() {
       <AppearancePicker
         themes={themes}
         current={user.profile.cardTheme}
+        fontStyle={user.profile.fontStyle}
+        textSize={user.profile.textSize}
+        cardFinish={user.profile.cardFinish}
         quote={quote}
         attribution={attribution}
         edition={editionNumber(today)}

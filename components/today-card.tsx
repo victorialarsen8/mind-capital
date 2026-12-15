@@ -5,6 +5,7 @@ import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from 
 import { QuietMenu } from "@/components/quiet-menu";
 import { Sources, Verification } from "@/components/bits";
 import { FlipCard } from "@/components/flip-card";
+import { PlainWords } from "@/components/plain-words";
 import { Crest } from "@/components/shell";
 
 type Tokens = {
@@ -94,7 +95,11 @@ export function TodayCard({
   saved,
   thoughtId,
   deeper,
+  plainWords,
   share,
+  fontStyle = "classic",
+  textSize = "standard",
+  cardFinish = "gold",
 }: {
   look: CardLook;
   edition: string;
@@ -114,8 +119,13 @@ export function TodayCard({
   saved: boolean;
   thoughtId: string;
   deeper: Deeper;
+  plainWords?: { meaning: string; example: string } | null;
   share: { dateLabel: string; edition: string; theme: string; text: string; attribution: string; source: string; perspective: string; question: string; front: string; ink: string; muted: string; accent: string };
+  fontStyle?: string;
+  textSize?: string;
+  cardFinish?: string;
 }) {
+  const typeClass = `card-font-${fontStyle} card-size-${textSize} finish-${cardFinish}`;
   const [open, setOpen] = useState(false);
   const [leaving, setLeaving] = useState(false);
   const titleRef = useRef<HTMLHeadingElement>(null);
@@ -146,7 +156,7 @@ export function TodayCard({
     return (
       <div className="themed-ground" style={style}>
         {look.artwork ? <img className="atmosphere" src={look.artwork} alt="" /> : null}
-        <article className="reading-view">
+        <article className={`reading-view ${typeClass}`}>
           <p className="reading-return">
             <button type="button" className="text-link" onClick={closeReading}>Return to the card</button>
           </p>
@@ -157,7 +167,7 @@ export function TodayCard({
           </header>
           <h1 className="epigraph" tabIndex={-1} ref={titleRef}>{text}</h1>
           <p className="attribution">{attribution}</p>
-          {deeperSections(deeper, thinkerSlug)}
+          {deeperSections(deeper, thinkerSlug, plainWords)}
         </article>
       </div>
     );
@@ -167,7 +177,7 @@ export function TodayCard({
     <div className={`stage themed${leaving ? " is-leaving" : ""}`} style={style}>
       {look.artwork ? <img className="atmosphere" src={look.artwork} alt="" /> : null}
       <FlipCard
-        className={`invite ornament-${look.ornament}`}
+        className={`invite ornament-${look.ornament} ${typeClass}`}
         label={`Thought of the Day, ${edition}`}
         front={
           <>
@@ -199,6 +209,7 @@ export function TodayCard({
             <p className="theme-line">{themeLine}</p>
             <div className="card-actions">
               <button type="button" className="text-link" onClick={openReading}>Go deeper</button>
+              <a className="text-link" href="#discussion">Discussion</a>
               <QuietMenu
                 saved={saved}
                 contentType="thought"
@@ -221,7 +232,7 @@ export function CardMark({ ornament }: { ornament: CardLook["ornament"] }) {
   return <span className={`invite-mark ${ornament === "hairline" ? "is-plain" : ""}`} aria-hidden />;
 }
 
-function deeperSections(deeper: Deeper, thinkerSlug: string | null) {
+function deeperSections(deeper: Deeper, thinkerSlug: string | null, plain?: { meaning: string; example: string } | null) {
   const sections: { title: string; body: ReactNode }[] = [
     { title: "Origin", body: <p>{deeper.origin}</p> },
     {
@@ -257,6 +268,7 @@ function deeperSections(deeper: Deeper, thinkerSlug: string | null) {
   ];
   return (
     <div className="reading-sections">
+      <PlainWords plain={plain} />
       {sections.map((section) => (
         <section key={section.title} className="reading-section">
           <h2>{section.title}</h2>

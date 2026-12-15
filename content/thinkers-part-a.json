@@ -5,18 +5,50 @@
     "epithet": "Emperor, and a man correcting his own judgments",
     "era": "121–180",
     "region": "Rome",
-    "domains": ["Stoicism", "power"],
+    "domains": [
+      "Stoicism",
+      "power"
+    ],
     "bio": "Marcus Aurelius ruled the Roman Empire from 161 until his death and left a private notebook, the Meditations, never meant as a manifesto. The notes return, almost stubbornly, to the difference between what a mind can govern and what it can only meet.",
     "background": "He was educated in Greek rhetoric and Stoic philosophy, adopted into the imperial succession, and spent much of his reign on the Danube frontier in war and plague. The notebook was written in that life, not in retirement from it.",
-    "principles": ["Your judgment is the part of the day that is actually yours to train.", "Other people’s rudeness is material, not a surprise attack on the universe.", "A role ends. Treating it as a self is a confusion."],
-    "achievements": ["Held an empire together through war and epidemic without pretending the work was clean.", "Left the most widely read Stoic notebook in any language, checkable in George Long’s public-domain English."],
-    "failures": ["The reign did not abolish the empire’s violence or slavery, and a philosophical private style is not a political acquittal.", "His son Commodus’s succession is the standing example of a Stoic household that did not secure the next ruler."],
+    "principles": [
+      "Your judgment is the part of the day that is actually yours to train.",
+      "Other people’s rudeness is material, not a surprise attack on the universe.",
+      "A role ends. Treating it as a self is a confusion."
+    ],
+    "achievements": [
+      "Held an empire together through war and epidemic without pretending the work was clean.",
+      "Left the most widely read Stoic notebook in any language, checkable in George Long’s public-domain English."
+    ],
+    "failures": [
+      "The reign did not abolish the empire’s violence or slavery, and a philosophical private style is not a political acquittal.",
+      "His son Commodus’s succession is the standing example of a Stoic household that did not secure the next ruler."
+    ],
     "contributions": "He made self-command look like a practice under pressure rather than a personality. The Meditations are useful because they are repetitive: that is what practice looks like.",
-    "quotations": [{"text": "Such as are thy habitual thoughts, such also will be the character of thy mind; for the soul is dyed by the thoughts.", "source": "Meditations 5.16, translated by George Long (1862).", "certainty": "verified", "quoteType": "direct"}],
-    "books": ["Meditations"],
+    "quotations": [
+      {
+        "text": "Such as are thy habitual thoughts, such also will be the character of thy mind; for the soul is dyed by the thoughts.",
+        "source": "Meditations 5.16, translated by George Long (1862).",
+        "certainty": "verified",
+        "quoteType": "direct"
+      }
+    ],
+    "books": [
+      "Meditations"
+    ],
     "criticism": "Stoic composure can be used to tolerate an injustice one has the power to change. An emperor’s advice about wanting little also sits on top of enormous power. Read the notes as a discipline, not as a politics.",
     "modernLessons": "A leader who rehearses resentments will eventually call them facts. The useful modern reading is narrow: train the judgment you will actually use in the afternoon’s meeting, and do not borrow Marcus as a costume.",
-    "sources": [{"label": "Meditations", "detail": "George Long translation, 1862, public domain.", "url": "https://www.gutenberg.org/ebooks/2680"}]
+    "sources": [
+      {
+        "label": "Meditations",
+        "detail": "George Long translation, 1862, public domain.",
+        "url": "https://www.gutenberg.org/ebooks/2680"
+      }
+    ],
+    "plainWords": {
+      "meaning": "Marcus Aurelius ruled the Roman Empire from 161 until his death and left a private notebook, the Meditations, never meant as a manifesto. The notes return, almost stubbornly, to the difference between what a mind can govern and what it can only meet.",
+      "example": "For example, a leader who rehearses resentments will eventually call them facts."
+    }
   },
   {
     "slug": "seneca",
@@ -24,18 +56,51 @@
     "epithet": "Stoic courtier, which is already a tension",
     "era": "c. 4 BCE–65 CE",
     "region": "Rome and Córdoba",
-    "domains": ["Stoicism", "time"],
+    "domains": [
+      "Stoicism",
+      "time"
+    ],
     "bio": "Seneca wrote some of the sharpest Latin prose on anger, time, and the absurdity of busyness, while living as one of the richest men in Nero’s circle. The writing does not cancel the life. The life does not cancel the writing. Both have to be kept in the frame.",
     "background": "Born in Córdoba, trained in rhetoric, exiled under Claudius, then tutor and adviser to Nero, and finally compelled to suicide when the regime turned. The essays and letters come from a man who knew court favour as a substance, not a metaphor.",
-    "principles": ["A short life is often a wasted one, not a brief one.", "Anger feels like strength and spends judgment.", "Other people’s business can fill a calendar and leave a life unlived."],
-    "achievements": ["The Moral Letters and the essays on anger and the shortness of life remain working texts, not only monuments.", "He could describe self-deception from inside a court, which is rarer than describing it from a porch."],
-    "failures": ["Proximity to Nero’s crimes is not a footnote. Wealth on a Stoic salary is a legitimate charge.", "Advice about ignoring fortune is easier to publish than to live when fortune is imperial."],
+    "principles": [
+      "A short life is often a wasted one, not a brief one.",
+      "Anger feels like strength and spends judgment.",
+      "Other people’s business can fill a calendar and leave a life unlived."
+    ],
+    "achievements": [
+      "The Moral Letters and the essays on anger and the shortness of life remain working texts, not only monuments.",
+      "He could describe self-deception from inside a court, which is rarer than describing it from a porch."
+    ],
+    "failures": [
+      "Proximity to Nero’s crimes is not a footnote. Wealth on a Stoic salary is a legitimate charge.",
+      "Advice about ignoring fortune is easier to publish than to live when fortune is imperial."
+    ],
     "contributions": "He made time a moral subject rather than a scheduling one. The opening of On the Shortness of Life is still the cleanest accusation of performative busyness.",
-    "quotations": [{"text": "We do not have a short time; we waste much of it.", "source": "Editorial translation of Seneca, De Brevitate Vitae 1: Non exiguum temporis habemus, sed multum perdimus.", "certainty": "verified", "quoteType": "direct"}],
-    "books": ["On the Shortness of Life", "Letters on Ethics"],
+    "quotations": [
+      {
+        "text": "We do not have a short time; we waste much of it.",
+        "source": "Editorial translation of Seneca, De Brevitate Vitae 1: Non exiguum temporis habemus, sed multum perdimus.",
+        "certainty": "verified",
+        "quoteType": "direct"
+      }
+    ],
+    "books": [
+      "On the Shortness of Life",
+      "Letters on Ethics"
+    ],
     "criticism": "The hypocrisy charge is not a modern invention. Roman contemporaries already found the combination of fortune and philosophy hard to stomach. Use the argument. Do not canonise the man.",
     "modernLessons": "If your calendar is your identity, Seneca is an enemy, which is why he is useful. He will not help you design a just institution. He will ask who the hours were for.",
-    "sources": [{"label": "De Brevitate Vitae", "detail": "Latin text of On the Shortness of Life. Loeb Classical Library publishes a standard edition.", "url": "https://www.loebclassics.com/view/seneca_younger-de_brevitate_vitae/1932/pb_LCL254.287.xml"}]
+    "sources": [
+      {
+        "label": "De Brevitate Vitae",
+        "detail": "Latin text of On the Shortness of Life. Loeb Classical Library publishes a standard edition.",
+        "url": "https://www.loebclassics.com/view/seneca_younger-de_brevitate_vitae/1932/pb_LCL254.287.xml"
+      }
+    ],
+    "plainWords": {
+      "meaning": "Seneca wrote some of the sharpest Latin prose on anger, time, and the absurdity of busyness, while living as one of the richest men in Nero’s circle. The writing does not cancel the life.",
+      "example": "For example, if your calendar is your identity, Seneca is an enemy, which is why he is useful."
+    }
   },
   {
     "slug": "aristotle",
@@ -43,18 +108,53 @@
     "epithet": "The philosopher who thought virtue was a practice",
     "era": "384–322 BCE",
     "region": "Stagira and Athens",
-    "domains": ["ethics", "politics", "method"],
+    "domains": [
+      "ethics",
+      "politics",
+      "method"
+    ],
     "bio": "Aristotle built a research programme — logic, biology, rhetoric, politics, ethics — that organised European and Islamic learning for centuries. The Nicomachean Ethics is the book to start with if you care how a person becomes someone, rather than how they sound.",
     "background": "He studied at Plato’s Academy, left Athens, tutored the young Alexander, and later founded the Lyceum. The surviving works often read like lecture notes, because many of them are. That roughness is part of the honesty.",
-    "principles": ["We become what we repeatedly do, in the precise sense that skill and character are trained by action.", "Practical wisdom finds the fitting act in a case. It is not a formula.", "A human life has a point, and pleasure alone does not name it."],
-    "achievements": ["Gave ethics a vocabulary of habit, mean, and practical wisdom that later traditions had to answer.", "Treated observation, including biological observation, as part of philosophy rather than beneath it."],
-    "failures": ["The Politics defends natural slavery and excludes women from full citizenship. That is not a side remark. It is in the text.", "The famous sentence ‘we are what we repeatedly do’ is Will Durant’s paraphrase, and quoting it as Aristotle is a modern error."],
+    "principles": [
+      "We become what we repeatedly do, in the precise sense that skill and character are trained by action.",
+      "Practical wisdom finds the fitting act in a case. It is not a formula.",
+      "A human life has a point, and pleasure alone does not name it."
+    ],
+    "achievements": [
+      "Gave ethics a vocabulary of habit, mean, and practical wisdom that later traditions had to answer.",
+      "Treated observation, including biological observation, as part of philosophy rather than beneath it."
+    ],
+    "failures": [
+      "The Politics defends natural slavery and excludes women from full citizenship. That is not a side remark. It is in the text.",
+      "The famous sentence ‘we are what we repeatedly do’ is Will Durant’s paraphrase, and quoting it as Aristotle is a modern error."
+    ],
     "contributions": "He made character empirical: look at what a person practises. He also insisted that first principles and particular cases are different kinds of knowledge.",
-    "quotations": [{"text": "For the things we have to learn before we can do them, we learn by doing them.", "source": "Nicomachean Ethics II.1, translated by W. D. Ross (1925).", "certainty": "verified", "quoteType": "direct"}],
-    "books": ["Nicomachean Ethics", "Politics", "Rhetoric"],
+    "quotations": [
+      {
+        "text": "For the things we have to learn before we can do them, we learn by doing them.",
+        "source": "Nicomachean Ethics II.1, translated by W. D. Ross (1925).",
+        "certainty": "verified",
+        "quoteType": "direct"
+      }
+    ],
+    "books": [
+      "Nicomachean Ethics",
+      "Politics",
+      "Rhetoric"
+    ],
     "criticism": "A philosophy of the mean can be recruited by people who want everyone calmer and no one awkward. Aristotle’s own city is not a model to revive. The method — train the act, then judge it in the case — still travels.",
     "modernLessons": "If you want a culture, design the repetitions. A value on a wall that nobody practises is not a virtue. Aristotle would have called it a speech.",
-    "sources": [{"label": "Nicomachean Ethics", "detail": "Oxford editions of the Ross translation and later revisions.", "url": "https://global.oup.com/academic/product/nicomachean-ethics-9780199213610"}]
+    "sources": [
+      {
+        "label": "Nicomachean Ethics",
+        "detail": "Oxford editions of the Ross translation and later revisions.",
+        "url": "https://global.oup.com/academic/product/nicomachean-ethics-9780199213610"
+      }
+    ],
+    "plainWords": {
+      "meaning": "Aristotle built a research programme — logic, biology, rhetoric, politics, ethics — that organised European and Islamic learning for centuries. The Nicomachean Ethics is the book to start with if you care how a person becomes someone, rather than how they sound.",
+      "example": "For example, if you want a culture, design the repetitions."
+    }
   },
   {
     "slug": "plato",
@@ -62,18 +162,52 @@
     "epithet": "Socrates’ student, and a builder of uncomfortable cities in speech",
     "era": "c. 428–348 BCE",
     "region": "Athens",
-    "domains": ["philosophy", "politics"],
+    "domains": [
+      "philosophy",
+      "politics"
+    ],
     "bio": "Plato wrote the dialogues in which Socrates mostly lives for us, then built a positive philosophy of forms, education, and a severely ordered city. The Republic is both a masterpiece and a warning. You can learn from the questions without accepting the constitution.",
     "background": "Born into an Athenian aristocratic family, shaken by the city’s execution of Socrates, he founded the Academy. The dialogues are art as well as argument, which means the opponent is often easier to defeat than a real opponent would be.",
-    "principles": ["A life that never examines itself is not worth living — Socrates’ claim, in Plato’s Apology.", "What a city honours, it becomes.", "Education is a turning of the whole person, not a download of opinions."],
-    "achievements": ["Created the dialogue as a philosophical form that still trains readers to notice a bad definition.", "Set the problem of knowledge, justice, and political order so clearly that later traditions define themselves against him."],
-    "failures": ["The Republic’s guardians, noble lie, and censorship are authoritarian. Karl Popper’s attack is one-sided and still necessary.", "Socrates’ opponents in the dialogues often collapse on cue. That is literature, not a fair hearing."],
+    "principles": [
+      "A life that never examines itself is not worth living — Socrates’ claim, in Plato’s Apology.",
+      "What a city honours, it becomes.",
+      "Education is a turning of the whole person, not a download of opinions."
+    ],
+    "achievements": [
+      "Created the dialogue as a philosophical form that still trains readers to notice a bad definition.",
+      "Set the problem of knowledge, justice, and political order so clearly that later traditions define themselves against him."
+    ],
+    "failures": [
+      "The Republic’s guardians, noble lie, and censorship are authoritarian. Karl Popper’s attack is one-sided and still necessary.",
+      "Socrates’ opponents in the dialogues often collapse on cue. That is literature, not a fair hearing."
+    ],
     "contributions": "He made it respectable to ask what a word like justice actually means before using it to win an argument. He also showed how easily a love of order becomes a plan for other people’s lives.",
-    "quotations": [{"text": "The unexamined life is not worth living.", "source": "Plato, Apology 38a, the standard English of Socrates’ claim at his trial.", "certainty": "verified", "quoteType": "direct"}],
-    "books": ["Apology", "Republic", "Gorgias"],
+    "quotations": [
+      {
+        "text": "The unexamined life is not worth living.",
+        "source": "Plato, Apology 38a, the standard English of Socrates’ claim at his trial.",
+        "certainty": "verified",
+        "quoteType": "direct"
+      }
+    ],
+    "books": [
+      "Apology",
+      "Republic",
+      "Gorgias"
+    ],
     "criticism": "Plato can be used to flatter philosopher-kings, including corporate ones. The cave analogy is insight into self-deception and also a licence for whoever claims to have left the cave. Ask who is holding the lamp.",
     "modernLessons": "Before a strategy word goes into a deck — purpose, excellence, community — ask the Socratic question: what would count as a counterexample? If nothing would, it is not a concept. It is a mood.",
-    "sources": [{"label": "Apology and Republic", "detail": "Benjamin Jowett translations, public domain.", "url": "https://www.gutenberg.org/ebooks/1497"}]
+    "sources": [
+      {
+        "label": "Apology and Republic",
+        "detail": "Benjamin Jowett translations, public domain.",
+        "url": "https://www.gutenberg.org/ebooks/1497"
+      }
+    ],
+    "plainWords": {
+      "meaning": "Plato wrote the dialogues in which Socrates mostly lives for us, then built a positive philosophy of forms, education, and a severely ordered city. The Republic is both a masterpiece and a warning.",
+      "example": "For example, before a strategy word goes into a deck — purpose, excellence, community — ask the Socratic question: what would count as a counterexample?"
+    }
   },
   {
     "slug": "socrates",
@@ -81,18 +215,50 @@
     "epithet": "A question that Athens decided it could not live with",
     "era": "c. 470–399 BCE",
     "region": "Athens",
-    "domains": ["philosophy", "ethics"],
+    "domains": [
+      "philosophy",
+      "ethics"
+    ],
     "bio": "Socrates wrote nothing that survives. What we have are Plato, Xenophon, and the mockery of Aristophanes. The consistent picture is a man who questioned Athenian confidence in public — about courage, piety, justice — until the city tried him and killed him.",
     "background": "He served as a citizen soldier, avoided conventional political careerism, and was ugly, poor by elite standards, and impossible at dinner. The trial in 399 BCE, on charges of impiety and corrupting the young, is the biographical fact. The inner life is reconstructed.",
-    "principles": ["Admit what you do not know before you build on it.", "A public reputation is weak evidence of a good life.", "Questioning a powerful person is a civic act, not a personality trait."],
-    "achievements": ["Turned philosophy toward how one should live, not only toward how the cosmos is arranged.", "His death made intellectual courage a story later cultures could not quite domesticate."],
-    "failures": ["We cannot fully separate him from Plato’s uses of him. Some ‘Socratic’ positions are Platonic.", "A method of public embarrassment can humiliate as well as teach. The dialogues rarely show the cost to the person unstitched in front of an audience."],
+    "principles": [
+      "Admit what you do not know before you build on it.",
+      "A public reputation is weak evidence of a good life.",
+      "Questioning a powerful person is a civic act, not a personality trait."
+    ],
+    "achievements": [
+      "Turned philosophy toward how one should live, not only toward how the cosmos is arranged.",
+      "His death made intellectual courage a story later cultures could not quite domesticate."
+    ],
+    "failures": [
+      "We cannot fully separate him from Plato’s uses of him. Some ‘Socratic’ positions are Platonic.",
+      "A method of public embarrassment can humiliate as well as teach. The dialogues rarely show the cost to the person unstitched in front of an audience."
+    ],
     "contributions": "The elenchus — question, definition, counterexample — is still the best cheap technology for finding an empty concept. He contributes a method, not a system, which is why everyone recruits him.",
-    "quotations": [{"text": "The unexamined life is not worth living.", "source": "Spoken by Socrates in Plato’s Apology 38a. The wording is Plato’s report, not a surviving Socratic autograph.", "certainty": "verified", "quoteType": "direct"}],
-    "books": ["No surviving writings. Read Plato’s Apology, then Xenophon’s Memorabilia as a different witness."],
+    "quotations": [
+      {
+        "text": "The unexamined life is not worth living.",
+        "source": "Spoken by Socrates in Plato’s Apology 38a. The wording is Plato’s report, not a surviving Socratic autograph.",
+        "certainty": "verified",
+        "quoteType": "direct"
+      }
+    ],
+    "books": [
+      "No surviving writings. Read Plato’s Apology, then Xenophon’s Memorabilia as a different witness."
+    ],
     "criticism": "The martyr story can become an excuse for being merely difficult. Socrates was after definitions that hold. A leader who ‘asks questions’ in order to dominate a room is doing a different job and should not borrow the name.",
     "modernLessons": "In a meeting, one good counterexample is worth a round of alignment. Ask it of your own proposal first, or you are only cross-examining other people.",
-    "sources": [{"label": "Plato, Apology", "detail": "The primary literary source for the trial.", "url": "https://www.gutenberg.org/ebooks/1656"}]
+    "sources": [
+      {
+        "label": "Plato, Apology",
+        "detail": "The primary literary source for the trial.",
+        "url": "https://www.gutenberg.org/ebooks/1656"
+      }
+    ],
+    "plainWords": {
+      "meaning": "Socrates wrote nothing that survives. What we have are Plato, Xenophon, and the mockery of Aristophanes.",
+      "example": "For example, in a meeting, one good counterexample is worth a round of alignment."
+    }
   },
   {
     "slug": "friedrich-nietzsche",
@@ -100,17 +266,51 @@
     "epithet": "A moral psychologist who distrusted moral comfort",
     "era": "1844–1900",
     "region": "Germany and Switzerland",
-    "domains": ["philosophy", "psychology"],
+    "domains": [
+      "philosophy",
+      "psychology"
+    ],
     "bio": "Nietzsche wrote as a philologist who had lost faith in the moral vocabulary of his century. He is not a life coach and not a proto-fascist slogan machine, though he was later abused as both. He is a diagnostician of resentment, herd comfort, and the stories people tell in order to avoid making anything.",
     "background": "Appointed young to a chair at Basel, he left academic life as his health collapsed, and wrote his major books in the 1880s before a mental collapse in 1889. His sister’s later editing did real damage to his reputation. Read him in a serious translation, not in an image macro.",
-    "principles": ["A why can reorganise what a person is able to bear. The line is his, and Frankl quoted it.", "Moral systems should be asked what type of life they are protecting.", "Resentment is a creative force, and often an ugly one."],
-    "achievements": ["Made the genealogy of morals a method: ask where a value came from and what it does.", "Wrote prose that still forces readers to notice their own pieties, including the piety of being anti-piety."],
-    "failures": ["The political afterlife, including Nazi appropriation aided by tendentious editing, is a disaster he did not control and did not do enough, in life, to make impossible.", "Aphorisms are easy to steal. He is partly to blame for being so quotable and so unfinished."],
+    "principles": [
+      "A why can reorganise what a person is able to bear. The line is his, and Frankl quoted it.",
+      "Moral systems should be asked what type of life they are protecting.",
+      "Resentment is a creative force, and often an ugly one."
+    ],
+    "achievements": [
+      "Made the genealogy of morals a method: ask where a value came from and what it does.",
+      "Wrote prose that still forces readers to notice their own pieties, including the piety of being anti-piety."
+    ],
+    "failures": [
+      "The political afterlife, including Nazi appropriation aided by tendentious editing, is a disaster he did not control and did not do enough, in life, to make impossible.",
+      "Aphorisms are easy to steal. He is partly to blame for being so quotable and so unfinished."
+    ],
     "contributions": "He treated values as symptoms. That single move is the ancestor of a great deal of later psychology and cultural criticism, including work that rejects his conclusions.",
-    "quotations": [{"text": "If we have our own why of life, we shall get along with almost any how.", "source": "Twilight of the Idols, ‘Maxims and Arrows’ §12. Standard English of the German aphorism; Viktor Frankl later quoted the idea.", "certainty": "verified", "quoteType": "direct"}],
-    "books": ["Beyond Good and Evil", "On the Genealogy of Morality", "Twilight of the Idols"],
+    "quotations": [
+      {
+        "text": "If we have our own why of life, we shall get along with almost any how.",
+        "source": "Twilight of the Idols, ‘Maxims and Arrows’ §12. Standard English of the German aphorism; Viktor Frankl later quoted the idea.",
+        "certainty": "verified",
+        "quoteType": "direct"
+      }
+    ],
+    "books": [
+      "Beyond Good and Evil",
+      "On the Genealogy of Morality",
+      "Twilight of the Idols"
+    ],
     "criticism": "He can be recruited by anyone who wants to feel like an exception. The genealogical method turned on his own cult of strength is part of reading him well. So is remembering the bodies his later political readers were willing to step over.",
     "modernLessons": "When a culture says a value is obvious, ask what kind of person the value flatters. That question is Nietzsche’s gift. The answer is not automatically ‘become harder.’",
-    "sources": [{"label": "Twilight of the Idols", "detail": "Published 1889. Kaufmann and Hollingdale translations are the usual serious English doors.", "url": "https://www.gutenberg.org/ebooks/52263"}]
+    "sources": [
+      {
+        "label": "Twilight of the Idols",
+        "detail": "Published 1889. Kaufmann and Hollingdale translations are the usual serious English doors.",
+        "url": "https://www.gutenberg.org/ebooks/52263"
+      }
+    ],
+    "plainWords": {
+      "meaning": "Nietzsche wrote as a philologist who had lost faith in the moral vocabulary of his century. He is not a life coach and not a proto-fascist slogan machine, though he was later abused as both.",
+      "example": "For example, when a culture says a value is obvious, ask what kind of person the value flatters."
+    }
   }
 ]

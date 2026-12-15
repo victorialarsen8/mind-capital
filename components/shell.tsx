@@ -6,6 +6,7 @@ import { useEffect, useState } from "react";
 import { Bell, BookOpen, Library, MessageCircle, Moon, PenLine, Sun, UserRound } from "lucide-react";
 import { setThemeAction } from "@/app/actions";
 import { InstallHint } from "@/components/install-hint";
+import { Portrait } from "@/components/portrait";
 import { LegalFooter } from "@/components/legal-footer";
 
 const NAV = [
@@ -54,11 +55,15 @@ export function Shell({
   greeting,
   unread,
   theme,
+  name,
+  hasPhoto,
   children,
 }: {
   greeting: string;
   unread: number;
   theme: string;
+  name: string;
+  hasPhoto: boolean;
   children: React.ReactNode;
 }) {
   const pathname = usePathname();
@@ -93,6 +98,7 @@ export function Shell({
         </nav>
         <div className="mast-side">
           <p className="greeting">{greeting}</p>
+          <Portrait name={name} src={hasPhoto ? "/api/avatar" : null} size={28} />
           <Link href="/notifications" className="icon-btn" aria-label={unread ? `${unread} unread notices` : "Notices"}>
             <Bell size={16} />
             {unread > 0 ? <span className="dot" /> : null}
