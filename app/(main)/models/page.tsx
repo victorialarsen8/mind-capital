@@ -1,19 +1,20 @@
 import Link from "next/link";
 import { PageTitle, SearchForm } from "@/components/bits";
-import { Elsewhere, EmptySearch } from "@/components/search-form";
+import { Elsewhere, EmptySearch, MoreLink } from "@/components/search-form";
 import { FlipCard } from "@/components/flip-card";
 import { LibraryNav } from "@/components/section-nav";
 import { requireUser } from "@/lib/guard";
-import { elsewhere, matchesQuery } from "@/lib/library-search";
+import { elsewhere, matchesQuery, visiblePage } from "@/lib/library-search";
 import { shelfHitCounts } from "@/lib/shelf-hits";
 import { listModels } from "@/lib/store";
 
 export const dynamic = "force-dynamic";
 
-export default async function ModelsPage({ searchParams }: { searchParams: Promise<{ q?: string }> }) {
+export default async function ModelsPage({ searchParams }: { searchParams: Promise<{ q?: string; page?: string }> }) {
   await requireUser();
-  const { q = "" } = await searchParams;
+  const { q = "", page } = await searchParams;
   const models = (await listModels()).filter((model) => matchesQuery([model.name, model.meaning, model.whyItMatters, model.whenToUse, model.relatedSlugs], q));
+  const view = visiblePage(models, page);
   const links = elsewhere("models", await shelfHitCounts(q), q);
   return (
     <div className="page page-wide">
@@ -25,7 +26,7 @@ export default async function ModelsPage({ searchParams }: { searchParams: Promi
       <Elsewhere links={links} />
       <EmptySearch show={Boolean(q.trim()) && models.length === 0} />
       <div className="preview-grid">
-        {models.map((model) => (
+        {view.items.map((model) => (
           <FlipCard
             key={model.id}
             compact
@@ -40,6 +41,7 @@ export default async function ModelsPage({ searchParams }: { searchParams: Promi
           />
         ))}
       </div>
+      <MoreLink shown={view.items.length} total={view.total} q={q} page={view.page} />
     </div>
   );
 }

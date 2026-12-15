@@ -12,11 +12,13 @@ export type Member = {
   onboardingComplete: boolean;
   theme: "system" | "light" | "dark";
   hasPhoto?: boolean;
+  hasBackground?: boolean;
   profile: {
     cardTheme: string;
     fontStyle?: "classic" | "modern" | "clean";
     textSize?: "small" | "standard" | "large";
     cardFinish?: "gold" | "line" | "none";
+    cardBackground?: "default" | "own";
     deliveryChoice: "notification" | "widget" | "both" | "none";
     interests: string[];
     goals: string[];

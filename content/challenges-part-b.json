@@ -1,0 +1,953 @@
+[
+  {
+    "slug": "write-the-base-rate",
+    "cadence": "daily",
+    "kind": "reflection",
+    "title": "Write the base rate",
+    "prompt": "Take a story your organisation is using as proof. Write how often that kind of thing actually happens, as far as you can know, and how the story survived without the number.",
+    "body": "Stories outvote frequencies. The exercise puts the frequency back on the table.",
+    "options": [],
+    "themes": [
+      "decision"
+    ],
+    "plainWords": {
+      "meaning": "Take a story your organisation is using as proof. Write how often that kind of thing actually happens, as far as you can know, and how the story survived without the number.",
+      "example": "For example, a single success story is being asked to justify a whole programme."
+    }
+  },
+  {
+    "slug": "name-the-bottleneck",
+    "cadence": "weekly",
+    "kind": "reflection",
+    "title": "Name the bottleneck",
+    "prompt": "Walk the path of one piece of work from request to done. Circle the step where it waits. Do not propose a tool until you have named that step.",
+    "body": "Busy people often speed up the steps that are not the wait.",
+    "options": [],
+    "themes": [
+      "business"
+    ],
+    "plainWords": {
+      "meaning": "Walk the path of one piece of work from request to done. Circle the step where it waits. Do not propose a tool until you have named that step.",
+      "example": "For example, the work sits in someone's inbox while everyone else looks efficient."
+    }
+  },
+  {
+    "slug": "subtract-one-thing",
+    "cadence": "weekly",
+    "kind": "reflection",
+    "title": "Subtract one thing",
+    "prompt": "Remove one recurring meeting, report, or feature for a month. Write what broke and what got quieter.",
+    "body": "Addition is the default compliment. Subtraction needs a trial.",
+    "options": [],
+    "themes": [
+      "business"
+    ],
+    "plainWords": {
+      "meaning": "Remove one recurring meeting, report, or feature for a month. Write what broke and what got quieter.",
+      "example": "For example, a weekly meeting that survives only because nobody wants to be the person who ends it."
+    }
+  },
+  {
+    "slug": "outside-view",
+    "cadence": "weekly",
+    "kind": "reflection",
+    "title": "Take the outside view",
+    "prompt": "Estimate a project you are inside. Then estimate it as if it were someone else's project of the same kind, using the last three similar ones. Write the gap.",
+    "body": "The inside view is a story. The outside view is a class.",
+    "options": [],
+    "themes": [
+      "decision"
+    ],
+    "plainWords": {
+      "meaning": "Estimate a project you are inside. Then estimate it as if it were someone else's project of the same kind, using the last three similar ones. Write the gap.",
+      "example": "For example, your own renovation always feels shorter than the neighbour's."
+    }
+  },
+  {
+    "slug": "who-pays",
+    "cadence": "weekly",
+    "kind": "reflection",
+    "title": "Who pays if you are wrong",
+    "prompt": "For a risk you are about to take, write who bears the loss if it fails, in money, time, or reputation. If it is not you, say so in the proposal.",
+    "body": "Skin in the game is a sentence, not a mood.",
+    "options": [],
+    "themes": [
+      "decision"
+    ],
+    "plainWords": {
+      "meaning": "For a risk you are about to take, write who bears the loss if it fails, in money, time, or reputation. If it is not you, say so in the proposal.",
+      "example": "For example, a recommendation whose downside lands on a team you do not sit with."
+    }
+  },
+  {
+    "slug": "restate-the-rival",
+    "cadence": "weekly",
+    "kind": "reflection",
+    "title": "Restate the rival",
+    "prompt": "Write the strongest version of a competitor's or a colleague's plan, in words they would accept. Then say what would have to be true for them to be right.",
+    "body": "Opposition without a fair restatement is a performance.",
+    "options": [],
+    "themes": [
+      "business"
+    ],
+    "plainWords": {
+      "meaning": "Write the strongest version of a competitor's or a colleague's plan, in words they would accept. Then say what would have to be true for them to be right.",
+      "example": "For example, you have been arguing with a cartoon of the other side."
+    }
+  },
+  {
+    "slug": "the-fence",
+    "cadence": "weekly",
+    "kind": "reflection",
+    "title": "Why is the fence there",
+    "prompt": "Pick a rule everyone calls pointless. Find, if you can, why it was written. Decide in writing whether the reason has expired.",
+    "body": "Demolition without the reason is how old disasters return.",
+    "options": [],
+    "themes": [
+      "philosophy"
+    ],
+    "plainWords": {
+      "meaning": "Pick a rule everyone calls pointless. Find, if you can, why it was written. Decide in writing whether the reason has expired.",
+      "example": "For example, a form everyone skips may be the scar of a real incident."
+    }
+  },
+  {
+    "slug": "default-power",
+    "cadence": "weekly",
+    "kind": "reflection",
+    "title": "Look at the default",
+    "prompt": "Find a default your organisation set — a fund, a template, a cadence — that people 'choose' by not choosing. Write who benefits.",
+    "body": "Defaults are decisions with a quiet author.",
+    "options": [],
+    "themes": [
+      "power"
+    ],
+    "plainWords": {
+      "meaning": "Find a default your organisation set — a fund, a template, a cadence — that people 'choose' by not choosing. Write who benefits.",
+      "example": "For example, the retirement option nobody picked and almost everyone has."
+    }
+  },
+  {
+    "slug": "calendar-values",
+    "cadence": "weekly",
+    "kind": "reflection",
+    "title": "Read the calendar",
+    "prompt": "Compare last month's calendar with the values on the wall. List three gaps without excuse.",
+    "body": "Revealed preference is a calendar.",
+    "options": [],
+    "themes": [
+      "psychology"
+    ],
+    "plainWords": {
+      "meaning": "Compare last month's calendar with the values on the wall. List three gaps without excuse.",
+      "example": "For example, the priority that never received an hour."
+    }
+  },
+  {
+    "slug": "plain-sentence",
+    "cadence": "weekly",
+    "kind": "reflection",
+    "title": "One plain sentence",
+    "prompt": "Explain your current strategy to a competent fifteen-year-old in one sentence. If you need a second, the first was not finished.",
+    "body": "Jargon often hides the absence of a choice.",
+    "options": [],
+    "themes": [
+      "business"
+    ],
+    "plainWords": {
+      "meaning": "Explain your current strategy to a competent fifteen-year-old in one sentence. If you need a second, the first was not finished.",
+      "example": "For example, a strategy that cannot be said aloud in a kitchen."
+    }
+  },
+  {
+    "slug": "the-unused-skill",
+    "cadence": "weekly",
+    "kind": "reflection",
+    "title": "The unused skill",
+    "prompt": "Name a skill you paid to learn and have not used in a year. Decide whether to practise it this month or to stop pretending it is an asset.",
+    "body": "Identity clings to unused tools.",
+    "options": [],
+    "themes": [
+      "psychology"
+    ],
+    "plainWords": {
+      "meaning": "Name a skill you paid to learn and have not used in a year. Decide whether to practise it this month or to stop pretending it is an asset.",
+      "example": "For example, a language, a method, or a certificate that now lives only on a biography."
+    }
+  },
+  {
+    "slug": "two-audiences",
+    "cadence": "weekly",
+    "kind": "reflection",
+    "title": "Two audiences",
+    "prompt": "Take a message you are about to send. Write what a friendly reader will hear and what a tired or hostile reader will hear. Edit once for the second reader.",
+    "body": "You write for the audience in your head.",
+    "options": [],
+    "themes": [
+      "power"
+    ],
+    "plainWords": {
+      "meaning": "Take a message you are about to send. Write what a friendly reader will hear and what a tired or hostile reader will hear. Edit once for the second reader.",
+      "example": "For example, a note that sounds crisp to you and accusatory to them."
+    }
+  },
+  {
+    "slug": "maintenance-list",
+    "cadence": "weekly",
+    "kind": "reflection",
+    "title": "The maintenance list",
+    "prompt": "List three things that will fail if nobody loves them this quarter: a relationship, a system, a place. Schedule one.",
+    "body": "Growth gets the applause. Maintenance gets the future.",
+    "options": [],
+    "themes": [
+      "business"
+    ],
+    "plainWords": {
+      "meaning": "List three things that will fail if nobody loves them this quarter: a relationship, a system, a place. Schedule one.",
+      "example": "For example, a machine, a friendship, or a codebase running on luck."
+    }
+  },
+  {
+    "slug": "credit-the-source",
+    "cadence": "weekly",
+    "kind": "reflection",
+    "title": "Credit the source",
+    "prompt": "In the next piece of work you share, name the person whose idea you are using, in the room, not only in a footnote they will not see.",
+    "body": "Narratives edit out the hands.",
+    "options": [],
+    "themes": [
+      "philosophy"
+    ],
+    "plainWords": {
+      "meaning": "In the next piece of work you share, name the person whose idea you are using, in the room, not only in a footnote they will not see.",
+      "example": "For example, a slide that would be empty if you removed what you borrowed."
+    }
+  },
+  {
+    "slug": "the-irreversible",
+    "cadence": "weekly",
+    "kind": "reflection",
+    "title": "Mark the irreversible",
+    "prompt": "Separate this month's decisions into those you can undo and those you cannot. Spend the meeting on the second list.",
+    "body": "Reversible choices can be fast. Irreversible ones are where haste is expensive.",
+    "options": [],
+    "themes": [
+      "decision"
+    ],
+    "plainWords": {
+      "meaning": "Separate this month's decisions into those you can undo and those you cannot. Spend the meeting on the second list.",
+      "example": "For example, a hire, a public promise, or a change to a customer's data."
+    }
+  },
+  {
+    "slug": "anger-as-information",
+    "cadence": "weekly",
+    "kind": "reflection",
+    "title": "Anger as information",
+    "prompt": "Write what your last real anger was protecting. Then write what it was exaggerating. Do not send the first draft.",
+    "body": "Anger is a signal and a distorter. Seneca's subject is still the afternoon.",
+    "options": [],
+    "themes": [
+      "psychology"
+    ],
+    "plainWords": {
+      "meaning": "Write what your last real anger was protecting. Then write what it was exaggerating. Do not send the first draft.",
+      "example": "For example, a message you almost sent because you were right and also furious."
+    }
+  },
+  {
+    "slug": "the-quiet-customer",
+    "cadence": "weekly",
+    "kind": "reflection",
+    "title": "The quiet customer",
+    "prompt": "Find a person who depends on your work and does not complain. Ask one question you have been avoiding. Write what they actually said.",
+    "body": "Complaints are the available sample. Silence is not satisfaction.",
+    "options": [],
+    "themes": [
+      "business"
+    ],
+    "plainWords": {
+      "meaning": "Find a person who depends on your work and does not complain. Ask one question you have been avoiding. Write what they actually said.",
+      "example": "For example, a user who leaves without a ticket."
+    }
+  },
+  {
+    "slug": "local-hill",
+    "cadence": "weekly",
+    "kind": "reflection",
+    "title": "Are you on a small hill",
+    "prompt": "Name a process you have optimised for a year. Describe a worse week that might be the path to a better design. Decide if the valley is worth it.",
+    "body": "Local optima feel like excellence.",
+    "options": [],
+    "themes": [
+      "innovation"
+    ],
+    "plainWords": {
+      "meaning": "Name a process you have optimised for a year. Describe a worse week that might be the path to a better design. Decide if the valley is worth it.",
+      "example": "For example, a workflow everyone has tuned and nobody is allowed to replace."
+    }
+  },
+  {
+    "slug": "the-single-point",
+    "cadence": "weekly",
+    "kind": "reflection",
+    "title": "The single point",
+    "prompt": "Find one person or one supplier you cannot lose for a week. Write the spare, or write that you accept the risk in a sentence with your name on it.",
+    "body": "Redundancy looks wasteful until the day it does not.",
+    "options": [],
+    "themes": [
+      "business"
+    ],
+    "plainWords": {
+      "meaning": "Find one person or one supplier you cannot lose for a week. Write the spare, or write that you accept the risk in a sentence with your name on it.",
+      "example": "For example, the only person who knows how the billing really works."
+    }
+  },
+  {
+    "slug": "status-or-safety",
+    "cadence": "weekly",
+    "kind": "reflection",
+    "title": "Status or safety",
+    "prompt": "Review one recent yes. Was it safety — the ability to absorb a shock — or was it an audience?",
+    "body": "Status spends security and calls it ambition.",
+    "options": [],
+    "themes": [
+      "wealth"
+    ],
+    "plainWords": {
+      "meaning": "Review one recent yes. Was it safety — the ability to absorb a shock — or was it an audience?",
+      "example": "For example, a title that made your fixed costs harder to reverse."
+    }
+  },
+  {
+    "slug": "the-entitlement",
+    "cadence": "weekly",
+    "kind": "reflection",
+    "title": "Who can command the good",
+    "prompt": "Take a shortage you are calling a supply problem. Ask who is allowed to claim the thing, and who is merely near it.",
+    "body": "Sen's famine point travels into ordinary firms: inventory is not access.",
+    "options": [],
+    "themes": [
+      "global"
+    ],
+    "plainWords": {
+      "meaning": "Take a shortage you are calling a supply problem. Ask who is allowed to claim the thing, and who is merely near it.",
+      "example": "For example, a benefit that exists on paper and not in the person's hands."
+    }
+  },
+  {
+    "slug": "paradigm-or-logo",
+    "cadence": "weekly",
+    "kind": "reflection",
+    "title": "Paradigm or logo",
+    "prompt": "If you have used the word paradigm this month, replace it with what actually changed: a tool, a customer, a price, or nothing.",
+    "body": "Kuhn's word is about scientific communities, not rebrands.",
+    "options": [],
+    "themes": [
+      "innovation"
+    ],
+    "plainWords": {
+      "meaning": "If you have used the word paradigm this month, replace it with what actually changed: a tool, a customer, a price, or nothing.",
+      "example": "For example, a launch described as a paradigm because the colour changed."
+    }
+  },
+  {
+    "slug": "the-impartial-spectator",
+    "cadence": "weekly",
+    "kind": "reflection",
+    "title": "The impartial spectator",
+    "prompt": "Describe a deal you want as if a fair stranger, with no stake, were narrating your side. Keep a sentence you dislike.",
+    "body": "Smith's spectator is a discipline, not a mood.",
+    "options": [],
+    "themes": [
+      "philosophy"
+    ],
+    "plainWords": {
+      "meaning": "Describe a deal you want as if a fair stranger, with no stake, were narrating your side. Keep a sentence you dislike.",
+      "example": "For example, a negotiation in which your story only works if you are the hero."
+    }
+  },
+  {
+    "slug": "double-look",
+    "cadence": "weekly",
+    "kind": "reflection",
+    "title": "The double look",
+    "prompt": "Write how you see a decision, and how you believe a person with less power in the room is required to see it. Do not reconcile them too fast.",
+    "body": "Du Bois's double consciousness is not a metaphor you get to wear lightly. The exercise is only the gap.",
+    "options": [],
+    "themes": [
+      "psychology"
+    ],
+    "plainWords": {
+      "meaning": "Write how you see a decision, and how you believe a person with less power in the room is required to see it. Do not reconcile them too fast.",
+      "example": "For example, a rule that is flexible for seniors and literal for everyone else."
+    }
+  },
+  {
+    "slug": "force-or-consent",
+    "cadence": "weekly",
+    "kind": "reflection",
+    "title": "Force or consent",
+    "prompt": "Name a yes you received this month. Ask what the other person would have lost by saying no. If the loss was serious, you did not have consent. You had leverage.",
+    "body": "Fanon and Weil, in different languages, refuse to confuse a pressured yes with agreement.",
+    "options": [],
+    "themes": [
+      "power"
+    ],
+    "plainWords": {
+      "meaning": "Name a yes you received this month. Ask what the other person would have lost by saying no. If the loss was serious, you did not have consent. You had leverage.",
+      "example": "For example, a vendor, a junior, or a family member whose no would have cost them the relationship."
+    }
+  },
+  {
+    "slug": "the-sample",
+    "cadence": "weekly",
+    "kind": "reflection",
+    "title": "Who is missing from the sample",
+    "prompt": "List the last five examples you used in an argument. Write who could not appear in that set, and whether their absence helps your conclusion.",
+    "body": "Survivorship is a method error, not only a proverb.",
+    "options": [],
+    "themes": [
+      "decision"
+    ],
+    "plainWords": {
+      "meaning": "List the last five examples you used in an argument. Write who could not appear in that set, and whether their absence helps your conclusion.",
+      "example": "For example, a set of case studies that includes only firms that still exist."
+    }
+  },
+  {
+    "slug": "attention-hour",
+    "cadence": "weekly",
+    "kind": "reflection",
+    "title": "An hour of attention",
+    "prompt": "Give one person an hour in which you do not prepare your reply. Write afterwards what you noticed that your usual listening deletes.",
+    "body": "Weil's attention is rarer than advice.",
+    "options": [],
+    "themes": [
+      "philosophy"
+    ],
+    "plainWords": {
+      "meaning": "Give one person an hour in which you do not prepare your reply. Write afterwards what you noticed that your usual listening deletes.",
+      "example": "For example, a conversation you won and did not hear."
+    }
+  },
+  {
+    "slug": "the-oath-and-the-metric",
+    "cadence": "weekly",
+    "kind": "reflection",
+    "title": "The oath and the metric",
+    "prompt": "If your profession has a duty that is not a number, write where this month's target pressed against it. Choose which one moved.",
+    "body": "Goodhart waits wherever a duty is scored.",
+    "options": [],
+    "themes": [
+      "decision"
+    ],
+    "plainWords": {
+      "meaning": "If your profession has a duty that is not a number, write where this month's target pressed against it. Choose which one moved.",
+      "example": "For example, a clinician, a lawyer, a teacher, or an engineer whose score and whose duty diverged."
+    }
+  },
+  {
+    "slug": "map-the-handoff",
+    "cadence": "weekly",
+    "kind": "reflection",
+    "title": "Map one handoff",
+    "prompt": "Draw a single handoff between two teams. Ask each side what they think they send. Record the difference without fixing it yet.",
+    "body": "Most failures live in the gap both sides describe confidently.",
+    "options": [],
+    "themes": [
+      "business"
+    ],
+    "plainWords": {
+      "meaning": "Draw a single handoff between two teams. Ask each side what they think they send. Record the difference without fixing it yet.",
+      "example": "For example, a specification that means two different things on two floors."
+    }
+  },
+  {
+    "slug": "enough",
+    "cadence": "weekly",
+    "kind": "reflection",
+    "title": "Write your enough",
+    "prompt": "Write a number or a condition that would count as enough in one domain: money, staff, or status. If you cannot, say what fear is doing the editing.",
+    "body": "Without an enough, every gain raises the requirement.",
+    "options": [],
+    "themes": [
+      "wealth"
+    ],
+    "plainWords": {
+      "meaning": "Write a number or a condition that would count as enough in one domain: money, staff, or status. If you cannot, say what fear is doing the editing.",
+      "example": "For example, a target that moves the week after you hit it."
+    }
+  },
+  {
+    "slug": "kodak-digital",
+    "cadence": "weekly",
+    "kind": "case",
+    "title": "Kodak and the digital camera",
+    "prompt": "It is the mid-1970s. Your laboratory has a working digital camera. Your profits are film. You do not get to know the later history. Choose.",
+    "body": "A real company, Kodak, had early digital technology and a business built on film and paper. The later decline is often told as stupidity. The decision at the time was a conflict between a new, worse, and awkward product and a cash engine. This case does not invent private dialogue. It asks you to sit in the public structure.",
+    "options": [
+      {
+        "id": "path-a",
+        "label": "Protect the film engine and treat digital as a slow side experiment.",
+        "consequences": "The cash cow funds the firm, and a crude digital camera might be a curiosity. The risk is that the side experiment never threatens the engine until someone else's does.",
+        "alternatives": "You could license the patents more aggressively and accept being a component maker."
+      },
+      {
+        "id": "path-b",
+        "label": "Make digital the next main bet and accept damage to film.",
+        "consequences": "You start the decline of your own profit on purpose. The capability stays in the firm. The organisation that loves film may refuse the bet in practice.",
+        "alternatives": "You could separate a digital unit with its own profit and loss so the old firm cannot smother it."
+      }
+    ],
+    "themes": [
+      "business",
+      "innovation"
+    ],
+    "plainWords": {
+      "meaning": "It is the mid-1970s. Your laboratory has a working digital camera. Your profits are film. You do not get to know the later history. Choose. A real company, Kodak, had early digital technology and a business built on film",
+      "example": "For example, a cash engine that is also the thing a new technology will shrink."
+    }
+  },
+  {
+    "slug": "nokia-platform",
+    "cadence": "weekly",
+    "kind": "case",
+    "title": "Nokia and the platform",
+    "prompt": "Your handset business is excellent at hardware and distribution. A new phone is arriving whose value is a platform for other people's software. Choose a stance.",
+    "body": "Nokia's strength was devices, operators, and scale. The competitive fact that mattered next was a platform others could build on. This case uses that public structure and does not invent a meeting.",
+    "options": [
+      {
+        "id": "path-a",
+        "label": "Double down on hardware quality and your own operating system.",
+        "consequences": "You keep the craft you are best at. You may spend years on a system developers do not choose.",
+        "alternatives": "You could partner earlier and accept being a famous shell for someone else's platform."
+      },
+      {
+        "id": "path-b",
+        "label": "Rebuild around a platform, even if the first devices are worse.",
+        "consequences": "You sacrifice a winning habit. Developers may still not come. The alternative is to become a very good maker of things other platforms commoditise.",
+        "alternatives": "You could buy time by supporting more than one software stack, at a cost in focus."
+      }
+    ],
+    "themes": [
+      "business",
+      "innovation"
+    ],
+    "plainWords": {
+      "meaning": "Your handset business is excellent at hardware and distribution. A new phone is arriving whose value is a platform for other people's software. Choose a stance. Nokia's strength was devices, operators, and scale. The competitive fact that ma",
+      "example": "For example, a product you build brilliantly that is about to become a container for someone else's system."
+    }
+  },
+  {
+    "slug": "xerox-parc",
+    "cadence": "weekly",
+    "kind": "case",
+    "title": "Xerox PARC and the Alto",
+    "prompt": "Your lab has built a personal computer with a graphical screen. Your money is copiers. Decide what the corporation owes the lab.",
+    "body": "Xerox PARC's Alto and related work are a documented history of research inside a copier company. The myth that 'they invented everything and did nothing' is too clean. They commercialised some of it badly and late. Decide without the myth.",
+    "options": [
+      {
+        "id": "path-a",
+        "label": "Keep the ideas inside the copier business and commercialise only what serves that sale.",
+        "consequences": "You protect the profit that pays for the lab. The personal computer may happen elsewhere, with your alumni.",
+        "alternatives": "You could license aggressively and accept that the glory will sit with the licensee."
+      },
+      {
+        "id": "path-b",
+        "label": "Fund a separate computer business with authority over its own channels.",
+        "consequences": "You might create a real business or a rival that the parent will sabotage. Separation is not a slogan. It needs a sales force the parent does not control.",
+        "alternatives": "You could publish the research and compete on implementation speed instead of secrecy."
+      }
+    ],
+    "themes": [
+      "innovation",
+      "business"
+    ],
+    "plainWords": {
+      "meaning": "Your lab has built a personal computer with a graphical screen. Your money is copiers. Decide what the corporation owes the lab. Xerox PARC's Alto and related work are a documented history of research inside a",
+      "example": "For example, a lab that is years ahead of the product the company knows how to sell."
+    }
+  },
+  {
+    "slug": "ltcm-leverage",
+    "cadence": "weekly",
+    "kind": "case",
+    "title": "Long-Term Capital and leverage",
+    "prompt": "Your models have worked, your reputation is excellent, and a wider crisis is not in the sample. Leverage is how the returns stay large. Choose.",
+    "body": "Long-Term Capital Management's collapse is a public story of models, leverage, and partners who had been right until the correlation changed. No private number is invented here.",
+    "options": [
+      {
+        "id": "path-a",
+        "label": "Keep the leverage. The model says the spread will close, and reducing it would lock in a loss that the theory calls temporary.",
+        "consequences": "You may be right and still not survive the path. Lenders set the path.",
+        "alternatives": "You could cap the leverage in advance, as a rule that does not depend on feeling brave later."
+      },
+      {
+        "id": "path-b",
+        "label": "Cut exposure while you still can, and accept looking wrong if the spread closes next month.",
+        "consequences": "You preserve the firm and look timid. The intellectual humiliation is part of the price of survival.",
+        "alternatives": "You could buy the right to be wrong — options, cash, a smaller book — before the phone from the lenders."
+      }
+    ],
+    "themes": [
+      "wealth",
+      "decision"
+    ],
+    "plainWords": {
+      "meaning": "Your models have worked, your reputation is excellent, and a wider crisis is not in the sample. Leverage is how the returns stay large. Choose. Long-Term Capital Management's collapse is a public story of models, leverage, a",
+      "example": "For example, a brilliant model whose survival depends on lenders staying calm."
+    }
+  },
+  {
+    "slug": "challenger-seals",
+    "cadence": "weekly",
+    "kind": "case",
+    "title": "The Challenger seals",
+    "prompt": "Engineers are worried about a seal in cold weather. The launch has a schedule, a public, and a history of flights that worked. You do not get the later commission. Choose what kind of decision this is.",
+    "body": "The Challenger accident and the Rogers Commission, including Feynman's appendix on the seals, are public. The case is the pressure to treat a qualitative engineering worry as a mood because the previous flights returned.",
+    "options": [
+      {
+        "id": "path-a",
+        "label": "Launch. The data of successful flights is the evidence, and a delay has its own costs and its own risks.",
+        "consequences": "You may be treating absence of a past catastrophe as proof. The seal's behaviour in the cold may not be in that sample.",
+        "alternatives": "You could demand a written condition under which you would not launch, and see if today's weather meets it."
+      },
+      {
+        "id": "path-b",
+        "label": "Delay. An unquantified worry from the people who know the part outweighs a schedule.",
+        "consequences": "You will be accused of fear. If the worry was wrong, the institution will remember the delay and not the method.",
+        "alternatives": "You could fly only if the engineers who own the part will sign, in daylight, that the temperature is inside their experience."
+      }
+    ],
+    "themes": [
+      "decision",
+      "innovation"
+    ],
+    "plainWords": {
+      "meaning": "Engineers are worried about a seal in cold weather. The launch has a schedule, a public, and a history of flights that worked. You do not get the later commission. Choose what kind of decision this is. The Challenger accident and the Rogers Commission, including Feynman's appendix ",
+      "example": "For example, a record of success that does not include the condition you are about to fly in."
+    }
+  },
+  {
+    "slug": "boeing-max",
+    "cadence": "weekly",
+    "kind": "case",
+    "title": "The Max and the single point",
+    "prompt": "A new variant of a successful aircraft can be sold as a familiar type, with software to mask a handling difference, or as a new type that retrains pilots. Choose, before any later crash.",
+    "body": "The 737 MAX history is public: competitive pressure, a handling system, and training assumptions. This case stops before the accidents and does not recite casualty figures. It asks about the incentive to keep a type rating.",
+    "options": [
+      {
+        "id": "path-a",
+        "label": "Treat it as the old aircraft with a software aid, and minimise new training.",
+        "consequences": "Airlines buy familiarity. If the aid fails, the familiarity is exactly the problem.",
+        "alternatives": "You could disclose the aid as a difference pilots must practise, and accept a harder sale."
+      },
+      {
+        "id": "path-b",
+        "label": "Treat it as different enough to retrain, and say so in the sale.",
+        "consequences": "You may lose orders to a rival who promises no new simulator. You may also be describing the machine honestly.",
+        "alternatives": "You could refuse the variant until the handling difference is small enough that the old training is true."
+      }
+    ],
+    "themes": [
+      "business",
+      "decision"
+    ],
+    "plainWords": {
+      "meaning": "A new variant of a successful aircraft can be sold as a familiar type, with software to mask a handling difference, or as a new type that retrains pilots. Choose, before any later crash. The 737 MAX history is public: competitive pressure, a handling system, and trai",
+      "example": "For example, a promise of familiarity that depends on a system the user does not know is there."
+    }
+  },
+  {
+    "slug": "blockbuster-fees",
+    "cadence": "weekly",
+    "kind": "case",
+    "title": "Late fees and the mail",
+    "prompt": "Your stores live on footfall and late fees. A small rival rents by mail, with no late fee, and is still a nuisance rather than a crisis. Choose.",
+    "body": "Blockbuster's conflict with a mail-rental model is a public industry story. The often-repeated tale of a rejected acquisition is muddy enough that this case does not depend on a purchase price or a meeting. It depends on the fee.",
+    "options": [
+      {
+        "id": "path-a",
+        "label": "Defend the stores and the late fee. They are the profit, and the mail model looks like a niche.",
+        "consequences": "You keep a network of shops people still use. You also keep a reason for them to feel punished.",
+        "alternatives": "You could cap the fee and spend the margin on convenience before a rival defines convenience."
+      },
+      {
+        "id": "path-b",
+        "label": "Build a no-late-fee service that competes with your own stores.",
+        "consequences": "You will anger franchisees and shrink a profit line. You may also still own the customer when the habit changes.",
+        "alternatives": "You could separate the new service so the stores cannot veto it."
+      }
+    ],
+    "themes": [
+      "business",
+      "innovation"
+    ],
+    "plainWords": {
+      "meaning": "Your stores live on footfall and late fees. A small rival rents by mail, with no late fee, and is still a nuisance rather than a crisis. Choose. Blockbuster's conflict with a mail-rental model is a public industry story. The ",
+      "example": "For example, a profit that depends on the customer's inconvenience."
+    }
+  },
+  {
+    "slug": "enron-mark",
+    "cadence": "weekly",
+    "kind": "case",
+    "title": "Mark to market",
+    "prompt": "You may book the projected value of a long contract as profit now. The culture rewards the booking. The cash arrives later, if it arrives. Choose the rule.",
+    "body": "Enron's use of mark-to-market accounting for long contracts is a documented part of its story. This case does not invent a figure. It asks whether a projection should count as done.",
+    "options": [
+      {
+        "id": "path-a",
+        "label": "Book the present value. The market is the reality, and waiting for cash punishes innovation.",
+        "consequences": "You will show profits that are stories. Compensation will chase the stories.",
+        "alternatives": "You could book them and also publish, beside them, the cash that has actually arrived."
+      },
+      {
+        "id": "path-b",
+        "label": "Book cash, and treat the projection as a forecast in an appendix.",
+        "consequences": "You will look less profitable than a rival who books the story. You will also know what is money.",
+        "alternatives": "You could pay bonuses on cash collected, not on the mark."
+      }
+    ],
+    "themes": [
+      "wealth",
+      "business"
+    ],
+    "plainWords": {
+      "meaning": "You may book the projected value of a long contract as profit now. The culture rewards the booking. The cash arrives later, if it arrives. Choose the rule. Enron's use of mark-to-market accounting for long contracts is a documented part",
+      "example": "For example, a bonus that pays for a forecast."
+    }
+  },
+  {
+    "slug": "blackberry-keyboard",
+    "cadence": "weekly",
+    "kind": "case",
+    "title": "The keyboard you love",
+    "prompt": "Your customers love a physical keyboard and your network is secure. A new phone is a glass slab and a shop for software. Decide what you will defend.",
+    "body": "BlackBerry's public dilemma was a beloved keyboard and a serious network at the moment a different object became the platform. No internal quote is invented here.",
+    "options": [
+      {
+        "id": "path-a",
+        "label": "Defend the keyboard and the serious user. The slab is a toy.",
+        "consequences": "You may keep a loyal minority and miss the platform. Loyalty is not a forecast.",
+        "alternatives": "You could ship a slab alongside the keyboard and let the market, not the identity, choose."
+      },
+      {
+        "id": "path-b",
+        "label": "Treat the keyboard as a habit you are willing to outgrow.",
+        "consequences": "You will anger the customers who made you. You might still be late.",
+        "alternatives": "You could license what you do best — security, messaging — to the slab instead of owning the whole object."
+      }
+    ],
+    "themes": [
+      "innovation",
+      "business"
+    ],
+    "plainWords": {
+      "meaning": "Your customers love a physical keyboard and your network is secure. A new phone is a glass slab and a shop for software. Decide what you will defend. BlackBerry's public dilemma was a beloved keyboard and a serious network at the ",
+      "example": "For example, a feature your best customers love that the next market does not require."
+    }
+  },
+  {
+    "slug": "sears-catalogue",
+    "cadence": "weekly",
+    "kind": "case",
+    "title": "The catalogue and the store",
+    "prompt": "You taught a country to buy from a book. You now have stores, and a new channel is forming that looks a little like your old book. Choose where the talent and the capital go.",
+    "body": "Sears's history runs from mail-order catalogue to stores to a long decline beside new mail-order, this time digital. The case is the irony of abandoning a muscle. It does not require a fake internal memo.",
+    "options": [
+      {
+        "id": "path-a",
+        "label": "Invest in the stores. They are the present profit, and the new channel is a hobby.",
+        "consequences": "You serve the shopper in the mall. You let a former skill atrophy.",
+        "alternatives": "You could treat the new channel as the catalogue returning, and staff it with people who remember how a book sells."
+      },
+      {
+        "id": "path-b",
+        "label": "Rebuild catalogue skills for the new channel, even at the stores' expense.",
+        "consequences": "Store managers will fight you. You may be early and look foolish.",
+        "alternatives": "You could run both and publish which one is allowed to lose money for three years."
+      }
+    ],
+    "themes": [
+      "business",
+      "innovation"
+    ],
+    "plainWords": {
+      "meaning": "You taught a country to buy from a book. You now have stores, and a new channel is forming that looks a little like your old book. Choose where the talent and the capital go. Sears's history runs from mail-order catalogue to stores to a long decline besid",
+      "example": "For example, a company forgetting a skill that is about to become the industry again."
+    }
+  },
+  {
+    "slug": "ibm-compatibles",
+    "cadence": "weekly",
+    "kind": "case",
+    "title": "IBM and the clones",
+    "prompt": "You have set a personal-computer standard. Others can clone it. You can close the standard or let it become the industry's.",
+    "body": "IBM's PC architecture and the clone market are public history. The case is about whether the standard or the box is the business.",
+    "options": [
+      {
+        "id": "path-a",
+        "label": "Close what you can and sell the box. The standard was a means.",
+        "consequences": "You may keep a margin and lose the role of defining the industry. Clones will try anyway.",
+        "alternatives": "You could license widely and charge for the part others cannot clone easily."
+      },
+      {
+        "id": "path-b",
+        "label": "Let the standard spread and compete on the pieces you still do best.",
+        "consequences": "You grow a market you do not control. Your own hardware becomes ordinary.",
+        "alternatives": "You could separate a standards group from the hardware profit so the second cannot veto the first."
+      }
+    ],
+    "themes": [
+      "innovation",
+      "business"
+    ],
+    "plainWords": {
+      "meaning": "You have set a personal-computer standard. Others can clone it. You can close the standard or let it become the industry's. IBM's PC architecture and the clone market are public history. The case is about",
+      "example": "For example, a standard that made you powerful and that others can now copy."
+    }
+  },
+  {
+    "slug": "theranos-board",
+    "cadence": "weekly",
+    "kind": "case",
+    "title": "A famous board",
+    "prompt": "The device is not ready. The board is famous, the story is simple, and the press is kind. You are a junior scientist. Choose.",
+    "body": "Theranos is a documented case of secrecy, prestige, and a product that did not do what was claimed. John Carreyrou's reporting is the public record. This exercise does not invent dialogue.",
+    "options": [
+      {
+        "id": "path-a",
+        "label": "Stay, document, and try to slow the claims from inside.",
+        "consequences": "You may be ignored, and you will be near the claims. Staying is not automatically courage.",
+        "alternatives": "You could insist that any public claim match a test you will sign."
+      },
+      {
+        "id": "path-b",
+        "label": "Leave, and take the evidence to someone who can publish it.",
+        "consequences": "You lose the job and you may be wrong about how the story will land. The patients are not your career.",
+        "alternatives": "You could leave without a campaign and simply refuse to sign."
+      }
+    ],
+    "themes": [
+      "decision",
+      "innovation"
+    ],
+    "plainWords": {
+      "meaning": "The device is not ready. The board is famous, the story is simple, and the press is kind. You are a junior scientist. Choose. Theranos is a documented case of secrecy, prestige, and a product that did not d",
+      "example": "For example, a prestigious story running ahead of a machine."
+    }
+  },
+  {
+    "slug": "lehman-leverage",
+    "cadence": "weekly",
+    "kind": "case",
+    "title": "Leverage and the rainy day",
+    "prompt": "Your firm is profitable because it is leveraged. Reducing leverage will make you look worse than a rival this year. A bad year is not in the current bonus. Choose.",
+    "body": "The financial crisis made leverage visible. This case names the structure — profits that depend on borrowed money and a bonus that does not live through the bad year — without inventing a firm's private numbers.",
+    "options": [
+      {
+        "id": "path-a",
+        "label": "Keep the leverage. The year is good, and cutting it is how you get fired before the rain.",
+        "consequences": "You may be right for a while. The loss, when it comes, will not fit in the bonus that encouraged it.",
+        "alternatives": "You could tie the bonus to a full cycle, so the rain belongs to the people who enjoyed the sun."
+      },
+      {
+        "id": "path-b",
+        "label": "Cut leverage and accept a duller year.",
+        "consequences": "You will lose people to the rival who did not cut. You may also be employed later.",
+        "alternatives": "You could publish a limit that does not depend on this year's courage."
+      }
+    ],
+    "themes": [
+      "wealth",
+      "business"
+    ],
+    "plainWords": {
+      "meaning": "Your firm is profitable because it is leveraged. Reducing leverage will make you look worse than a rival this year. A bad year is not in the current bonus. Choose. The financial crisis made leverage visible. This case names the structure — prof",
+      "example": "For example, a profit that is mostly borrowed, and a bonus that leaves before the loss."
+    }
+  },
+  {
+    "slug": "yahoo-and-the-anecdote",
+    "cadence": "weekly",
+    "kind": "case",
+    "title": "Do not buy the anecdote",
+    "prompt": "A famous story says a giant once could have bought a startup for a small sum and refused. The sum and the meeting are repeated with confidence. You are asked to use the story in a strategy deck.",
+    "body": "Several versions of the early Google-and-Yahoo talks circulate with different numbers. This case exists so you will refuse a precise anecdote you cannot source. The library does not endorse a figure.",
+    "options": [
+      {
+        "id": "path-a",
+        "label": "Use the story with the number everyone uses. It motivates.",
+        "consequences": "You may be repeating a myth. Motivation that needs a fake precision is a tell.",
+        "alternatives": "You could say 'a major portal hesitated' and stop, with no number."
+      },
+      {
+        "id": "path-b",
+        "label": "Refuse the slide. Argue from the structural fact: distribution incumbents undervalue a new habit.",
+        "consequences": "You will look pedantic. You will also not have invented a history.",
+        "alternatives": "You could assign someone to find a primary source before the number is allowed on a page."
+      }
+    ],
+    "themes": [
+      "decision",
+      "business"
+    ],
+    "plainWords": {
+      "meaning": "A famous story says a giant once could have bought a startup for a small sum and refused. The sum and the meeting are repeated with confidence. You are asked to use the story in a strategy deck. Several versions of the early Google-and-Yahoo talks circulate with different nu",
+      "example": "For example, a strategy deck that wants a number more than it wants a source."
+    }
+  },
+  {
+    "slug": "the-borrowed-quote",
+    "cadence": "weekly",
+    "kind": "reflection",
+    "title": "Refuse the floating quotation",
+    "prompt": "Find a sentence your field loves to attribute to a famous person. Spend twenty minutes looking for the page. If you cannot find it, write the point in your own words and drop the name.",
+    "body": "A strategy that needs a fake precision or a fake ancestor is already weak. The exercise is the search, not the cleverness.",
+    "options": [],
+    "themes": [
+      "philosophy",
+      "decision"
+    ],
+    "plainWords": {
+      "meaning": "Find a beloved quotation and look for the page. If there is no page, say the point in your own words.",
+      "example": "For example, a slide that needs Einstein, Gandhi, or an unnamed proverb in order to sound finished."
+    }
+  },
+  {
+    "slug": "the-quiet-cost",
+    "cadence": "weekly",
+    "kind": "reflection",
+    "title": "Name a quiet cost",
+    "prompt": "Take a saving you are proud of. Write the cost that landed somewhere else: a river, a night shift, a supplier's margin, a patient's wait. Do not convert it into a number you cannot support.",
+    "body": "Moved costs are still costs. The exercise refuses a fake total and still insists on the place.",
+    "options": [],
+    "themes": [
+      "global",
+      "business"
+    ],
+    "plainWords": {
+      "meaning": "Take a saving you are proud of and write the cost that landed on someone who was not in the meeting.",
+      "example": "For example, a cheaper process whose mess shows up in a team you do not meet."
+    }
+  },
+  {
+    "slug": "stay-or-voice",
+    "cadence": "weekly",
+    "kind": "reflection",
+    "title": "Stay or speak",
+    "prompt": "Hirschman distinguished exit and voice. Choose one frustration at work. Write whether you are leaving, speaking, or doing neither, and what would make voice rational.",
+    "body": "Neither is not a strategy. It is how resentments become folklore.",
+    "options": [],
+    "themes": [
+      "business",
+      "psychology"
+    ],
+    "plainWords": {
+      "meaning": "Choose one frustration and decide whether you are leaving, speaking, or doing neither.",
+      "example": "For example, a complaint you repeat to friends and never to the person who could change it."
+    }
+  }
+]

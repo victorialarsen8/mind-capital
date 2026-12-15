@@ -1,5 +1,5 @@
 import { loadLibrary } from "./content-load";
-import { contentCounts, syncPlainWords, upsertBooks, upsertChallenges, upsertContrasts, upsertModels, upsertThinkers, upsertThoughts } from "./store";
+import { contentCounts, upsertBooks, upsertChallenges, upsertContrasts, upsertModels, upsertThinkers, upsertThoughts } from "./store";
 import { dispatchNotifications } from "./dispatch";
 import { ensureReady } from "./db";
 
@@ -21,11 +21,6 @@ export function ensureLibrary() {
   if (!libraryReady) {
     libraryReady = (async () => {
       await ensureReady();
-      const counts = await contentCounts();
-      if (counts.thoughts > 0) {
-        await syncPlainWords(loadLibrary());
-        return;
-      }
       await importLibrary();
     })().catch((error) => {
       libraryReady = null;

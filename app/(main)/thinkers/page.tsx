@@ -1,18 +1,19 @@
 import Link from "next/link";
 import { PageTitle, SearchForm } from "@/components/bits";
-import { Elsewhere, EmptySearch } from "@/components/search-form";
+import { Elsewhere, EmptySearch, MoreLink } from "@/components/search-form";
 import { LibraryNav } from "@/components/section-nav";
 import { requireUser } from "@/lib/guard";
-import { elsewhere, matchesQuery } from "@/lib/library-search";
+import { elsewhere, matchesQuery, visiblePage } from "@/lib/library-search";
 import { shelfHitCounts } from "@/lib/shelf-hits";
 import { listFollows, listThinkers } from "@/lib/store";
 
 export const dynamic = "force-dynamic";
 
-export default async function ThinkersPage({ searchParams }: { searchParams: Promise<{ q?: string }> }) {
+export default async function ThinkersPage({ searchParams }: { searchParams: Promise<{ q?: string; page?: string }> }) {
   const user = await requireUser();
-  const { q = "" } = await searchParams;
+  const { q = "", page } = await searchParams;
   const thinkers = (await listThinkers()).filter((thinker) => matchesQuery([thinker.name, thinker.epithet, thinker.bio, thinker.region, thinker.domains], q));
+  const view = visiblePage(thinkers, page);
   const links = elsewhere("thinkers", await shelfHitCounts(q), q);
   const follows = new Set(await listFollows(user.id));
   return (
@@ -25,7 +26,7 @@ export default async function ThinkersPage({ searchParams }: { searchParams: Pro
       <Elsewhere links={links} />
       <EmptySearch show={Boolean(q.trim()) && thinkers.length === 0} />
       <div className="cards" style={{ marginTop: "1rem" }}>
-        {thinkers.map((thinker) => (
+        {view.items.map((thinker) => (
           <Link key={thinker.id} href={`/thinkers/${thinker.slug}`} className="card">
             <p className="kicker">{thinker.region} · {thinker.era}</p>
             <h2>{thinker.name}</h2>
@@ -34,6 +35,7 @@ export default async function ThinkersPage({ searchParams }: { searchParams: Pro
           </Link>
         ))}
       </div>
+      <MoreLink shown={view.items.length} total={view.total} q={q} page={view.page} />
     </div>
   );
 }

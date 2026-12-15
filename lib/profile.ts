@@ -40,6 +40,7 @@ export const profileSchema = z.object({
   fontStyle: z.enum(["classic", "modern", "clean"]).default("classic"),
   textSize: z.enum(["small", "standard", "large"]).default("standard"),
   cardFinish: z.enum(["gold", "line", "none"]).default("gold"),
+  cardBackground: z.enum(["default", "own"]).default("default"),
 });
 
 export type Profile = z.infer<typeof profileSchema>;

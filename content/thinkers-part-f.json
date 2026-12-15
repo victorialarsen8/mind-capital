@@ -1,0 +1,1561 @@
+[
+  {
+    "slug": "epictetus",
+    "name": "Epictetus",
+    "epithet": "A former slave teaching what is and is not up to you",
+    "era": "c. 50–135",
+    "region": "Hierapolis and Nicopolis",
+    "domains": [
+      "Stoicism",
+      "philosophy"
+    ],
+    "bio": "Epictetus taught that the trainable part of a life is judgment, impulse, and desire, not body, property, or reputation. The Discourses were written down by his student Arrian; the Enchiridion is a short handbook drawn from that teaching.",
+    "background": "Born enslaved, later freed, he taught in Nicopolis after philosophers were pushed out of Rome. The handbook was not a book he issued under his own name as a finished treatise.",
+    "principles": [
+      "What is up to you is how you judge, not what happens.",
+      "Wanting what is not yours to command is the ordinary form of misery."
+    ],
+    "achievements": [
+      "Left a practical Stoicism that does not require an emperor’s leisure.",
+      "The Enchiridion became a standard short text for that teaching."
+    ],
+    "failures": [
+      "The surviving text is Arrian’s record, not a holograph, so wording in English is always a translation.",
+      "A focus on inner freedom can be misused to ignore harms one actually has the power to reduce."
+    ],
+    "contributions": "He made the Stoic split usable as a daily test: is this mine to settle, or only mine to meet? That test is narrower than a slogan about not caring.",
+    "quotations": [
+      {
+        "text": "Epictetus treats judgment and desire as the part of life a person can train, and body, property, and reputation as outside that training.",
+        "source": "Paraphrase of the opening distinction in the Enchiridion, not a verbatim sentence. Greek text with later English versions, including Elizabeth Carter’s.",
+        "certainty": "not_applicable",
+        "quoteType": "paraphrase"
+      }
+    ],
+    "books": [
+      "Enchiridion",
+      "Discourses"
+    ],
+    "criticism": "Inner freedom is a poor excuse for neglecting a duty you can in fact perform. The doctrine is about where effort belongs, not about indifference to other people.",
+    "modernLessons": "Before a meeting, separate the outcome you cannot guarantee from the preparation and the tone you can. Do not call the second a consolation prize.",
+    "sources": [
+      {
+        "label": "Enchiridion",
+        "detail": "Handbook drawn from the Discourses, recorded by Arrian. English readers often meet Elizabeth Carter’s translation.",
+        "url": "https://www.gutenberg.org/ebooks/45109"
+      }
+    ],
+    "plainWords": {
+      "meaning": "Epictetus asks you to separate what you can train — your judgment — from what you can only meet. Wanting to control the second is how ordinary days become bitter.",
+      "example": "For example, a delay you cannot shorten is not a failure of character, while the way you speak about it is still yours."
+    }
+  },
+  {
+    "slug": "epicurus",
+    "name": "Epicurus",
+    "epithet": "Pleasure as the absence of turmoil, not a party",
+    "era": "341–270 BCE",
+    "region": "Samos and Athens",
+    "domains": [
+      "philosophy",
+      "ethics"
+    ],
+    "bio": "Epicurus taught a modest hedonism: the good life is freedom from bodily pain and from mental disturbance, not a pile of luxuries. Most of the work survives in letters and in later reports, especially Diogenes Laërtius and Lucretius.",
+    "background": "He founded the Garden in Athens, a school that admitted women and enslaved people, which already separated it from the usual civic club. The popular picture of ‘Epicurean’ excess is the opposite of the diet he recommends.",
+    "principles": [
+      "Pleasure, properly understood, is the quiet of a body not in pain and a mind not in fear.",
+      "The fear of death is a confusion about a state in which you are not there to suffer it."
+    ],
+    "achievements": [
+      "Offered a public, not merely aristocratic, version of a philosophical life.",
+      "The Principal Doctrines survive as a short checklist of the school."
+    ],
+    "failures": [
+      "The atomism and the theology are ancient physics, not a modern science.",
+      "Later centuries used his name for luxury he argued against."
+    ],
+    "contributions": "He is useful when a culture treats wanting more as the only serious ambition. His brake is not ascetic display. It is the claim that many desires manufacture the pain they promise to cure.",
+    "quotations": [
+      {
+        "text": "Epicurus treats the best pleasure as freedom from pain and from a disturbed mind, and treats many luxuries as desires that create the trouble they claim to solve.",
+        "source": "Paraphrase of the ethical core in the Letter to Menoeceus and the Principal Doctrines, as preserved by Diogenes Laërtius, not a single verbatim line.",
+        "certainty": "not_applicable",
+        "quoteType": "paraphrase"
+      }
+    ],
+    "books": [
+      "Letter to Menoeceus",
+      "Principal Doctrines"
+    ],
+    "criticism": "A doctrine of modest pleasure can become an excuse to withdraw from public harm. The Garden is not a complete politics.",
+    "modernLessons": "When a purchase is sold as peace of mind, ask whether it reduces disturbance or only adds a new thing to protect.",
+    "sources": [
+      {
+        "label": "Diogenes Laërtius",
+        "detail": "Lives of the Eminent Philosophers, book 10, preserves the letters and the Principal Doctrines.",
+        "url": "https://www.gutenberg.org/ebooks/57342"
+      }
+    ],
+    "plainWords": {
+      "meaning": "Epicurus means a life with less pain and less mental noise, not a life of luxury. Many wants create the very unrest they are supposed to cure.",
+      "example": "For example, a gadget bought for calm often becomes one more thing you have to mind."
+    }
+  },
+  {
+    "slug": "marcus-tullius-cicero",
+    "name": "Cicero",
+    "epithet": "A lawyer of the republic, writing as it failed",
+    "era": "106–43 BCE",
+    "region": "Arpinum and Rome",
+    "domains": [
+      "philosophy",
+      "statecraft"
+    ],
+    "bio": "Cicero translated Greek philosophy into Latin public speech: duties, friendship, and the end of a republic. He was a lawyer and consul, not a retired sage, and the speeches and the philosophical works pull in different directions.",
+    "background": "He suppressed the Catilinarian conspiracy as consul, later wrote the philosophica in political exile from power, and was killed in the proscriptions after Caesar’s death. De Officiis was addressed to his son.",
+    "principles": [
+      "A duty is not only what the law allows.",
+      "Friendship that cannot survive a disagreement was only an alliance."
+    ],
+    "achievements": [
+      "Made Stoic and Academic ethics available in Latin for later Europe.",
+      "The Philippics are a record of speech used against a concentrating power, at personal cost."
+    ],
+    "failures": [
+      "His consulship included executions he defended as necessity. That is a live charge, not a detail.",
+      "The philosophical calm of De Officiis sits beside a career of faction."
+    ],
+    "contributions": "He is the case of a person trying to say what office owes when the office is collapsing. Read him for the tension, not for a clean system.",
+    "quotations": [
+      {
+        "text": "Cicero argues that public duty is more than staying inside the law, and that a friendship which cannot bear a disagreement was only a bargain.",
+        "source": "Paraphrase of themes in De Officiis, not a verbatim sentence. Latin text; English readers often use Walter Miller’s Loeb or older public versions.",
+        "certainty": "not_applicable",
+        "quoteType": "paraphrase"
+      }
+    ],
+    "books": [
+      "De Officiis",
+      "De Amicitia"
+    ],
+    "criticism": "Eloquence can dress a faction as a principle. Cicero is not innocent of that, and neither is anyone quoting him only for the noble bits.",
+    "modernLessons": "When a partnership goes quiet the moment you disagree, notice that you had an alliance, not a friendship.",
+    "sources": [
+      {
+        "label": "De Officiis",
+        "detail": "Cicero’s last philosophical work, written to his son in 44 BCE.",
+        "url": "https://www.gutenberg.org/ebooks/47001"
+      }
+    ],
+    "plainWords": {
+      "meaning": "Cicero treats duty as more than what you can get away with, and friendship as something that has to survive a disagreement.",
+      "example": "For example, a colleague who only agrees with you is not yet a partner."
+    }
+  },
+  {
+    "slug": "plutarch",
+    "name": "Plutarch",
+    "epithet": "Parallel lives, and the moral use of biography",
+    "era": "c. 46–119",
+    "region": "Chaeronea",
+    "domains": [
+      "history",
+      "ethics"
+    ],
+    "bio": "Plutarch wrote parallel lives of Greek and Roman figures to study character under power, not to produce a modern archive. He says himself that he is interested in the signs of a soul, and a small habit can matter more to him than a battle.",
+    "background": "A priest at Delphi and a prolific essayist, he pairs a Greek life with a Roman one and then compares them. The Lives shaped how early modern Europe pictured antiquity, including Shakespeare’s Roman plays.",
+    "principles": [
+      "Character shows in the small choice as much as in the campaign.",
+      "Comparison is a moral instrument, and it can also flatten two people into a lesson."
+    ],
+    "achievements": [
+      "The Lives kept a usable set of ancient political biographies in circulation.",
+      "The Moralia collect essays on anger, talkativeness, and how to listen."
+    ],
+    "failures": [
+      "He is not a documentary historian. Speeches and anecdotes are shaped.",
+      "The pairing method invites neat morals that the lives do not always earn."
+    ],
+    "contributions": "He is the reminder that a biography is already an argument about what counts. Use him to watch the selection, not only the hero.",
+    "quotations": [
+      {
+        "text": "Plutarch writes lives in pairs so that character under power can be compared, and he often trusts a small habit more than a famous battle.",
+        "source": "Paraphrase of Plutarch’s own description of his method in the opening of the Alexander, not a verbatim English sentence.",
+        "certainty": "not_applicable",
+        "quoteType": "paraphrase"
+      }
+    ],
+    "books": [
+      "Parallel Lives",
+      "Moralia"
+    ],
+    "criticism": "A taste for moral anecdote can turn history into a book of examples. Plutarch sometimes does that, and says so.",
+    "modernLessons": "When you tell a colleague’s story, notice which incident you kept. That choice is already the lesson.",
+    "sources": [
+      {
+        "label": "Parallel Lives",
+        "detail": "Dryden/Clough English tradition of the Lives, widely reprinted. The Greek is the check.",
+        "url": "https://www.gutenberg.org/ebooks/674"
+      }
+    ],
+    "plainWords": {
+      "meaning": "Plutarch compares lives to see character, and a small repeated habit often matters more to him than the famous victory.",
+      "example": "For example, the story you choose to tell about a colleague is already a judgment."
+    }
+  },
+  {
+    "slug": "thucydides",
+    "name": "Thucydides",
+    "epithet": "A historian of how war strips speeches",
+    "era": "c. 460–400 BCE",
+    "region": "Athens",
+    "domains": [
+      "history",
+      "statecraft"
+    ],
+    "bio": "Thucydides wrote a contemporary history of the Peloponnesian War and said he wanted it to be useful to people who want to understand what human beings do under pressure. The speeches are composed, and he tells you they are as close as he could make them, not transcripts.",
+    "background": "An Athenian general exiled after a command failed, he had reason to know both the assembly and the camp. The plague narrative and the Melian dialogue are the passages later politics keeps quoting, often past the caution he built in.",
+    "principles": [
+      "War reveals what peace had been paying to hide.",
+      "A speech in his book is a reconstruction, and he says so."
+    ],
+    "achievements": [
+      "Set a standard for political history that includes fear, interest, and honour together.",
+      "The plague chapters are an early account of social breakdown under disease, written by a witness."
+    ],
+    "failures": [
+      "The speeches are not recordings. Treating a line from the Melian dialogue as a transcript is a mistake.",
+      "His austerity can be read as cynicism he does not fully endorse."
+    ],
+    "contributions": "He is the antidote to history as inspiration. The useful reading is how quickly a city talks itself into cruelty once fear is respectable.",
+    "quotations": [
+      {
+        "text": "Thucydides studies what people do under the pressure of war, and he warns that the speeches in his book are reconstructions, not transcripts.",
+        "source": "Paraphrase of the method stated in book 1 of the History of the Peloponnesian War, not a verbatim line.",
+        "certainty": "not_applicable",
+        "quoteType": "paraphrase"
+      }
+    ],
+    "books": [
+      "History of the Peloponnesian War"
+    ],
+    "criticism": "A hard style can be mistaken for a recommendation. The Melian dialogue is a scene of power, not a motto to live by.",
+    "modernLessons": "When a group says necessity left it no choice, write down what it still chose.",
+    "sources": [
+      {
+        "label": "Peloponnesian War",
+        "detail": "Richard Crawley’s public-domain English translation is a common entry. Check a modern annotated edition for the speeches.",
+        "url": "https://www.gutenberg.org/ebooks/7142"
+      }
+    ],
+    "plainWords": {
+      "meaning": "Thucydides watches how war changes what a city will say and do. The speeches are his careful reconstructions, not tape recordings.",
+      "example": "For example, when a team says it had no choice, write down the choice it still made."
+    }
+  },
+  {
+    "slug": "hypatia",
+    "name": "Hypatia",
+    "epithet": "A mathematician killed in a city’s religious politics",
+    "era": "c. 350–415",
+    "region": "Alexandria",
+    "domains": [
+      "science",
+      "philosophy"
+    ],
+    "bio": "Hypatia taught mathematics and philosophy in Alexandria and was murdered by a Christian mob in 415 amid a civic and religious conflict. Almost nothing of her own writing survives. What we have are reports, especially from her student Synesius and later hostile or admiring chronicles.",
+    "background": "Daughter of the mathematician Theon, she edited and taught astronomical and mathematical works in the Alexandrian tradition. She corresponded with Synesius, who became a bishop. Her death became a symbol far larger than the surviving evidence.",
+    "principles": [
+      "A life of teaching can be destroyed by a faction that does not need to refute it.",
+      "Absence of her books is not absence of her work. Students’ letters are part of the record."
+    ],
+    "achievements": [
+      "Kept a public mathematical teaching alive in late antique Alexandria.",
+      "Synesius’s letters show a student who treated her as an intellectual authority."
+    ],
+    "failures": [
+      "Later centuries invented a Hypatia to fit their quarrel, pagan martyr or feminist emblem, past the sources.",
+      "We cannot quote a treatise of hers, because we do not have one."
+    ],
+    "contributions": "She belongs in the library as a warning about how little text is required for a real intellectual life, and how quickly politics can end it. Do not put modern sentences in her mouth.",
+    "quotations": [
+      {
+        "text": "Hypatia taught mathematics and philosophy in Alexandria, and she was killed in a political-religious conflict. Her own books do not survive.",
+        "source": "There is no surviving treatise from which to lift a sentence. The record is Synesius’s letters and later historians such as Socrates Scholasticus.",
+        "certainty": "not_applicable",
+        "quoteType": "paraphrase"
+      }
+    ],
+    "books": [
+      "No extant treatise; known through students and historians"
+    ],
+    "criticism": "Using her death as a simple lesson about ‘religion versus science’ ignores the civic politics of Alexandria. The sources are thinner than the legend.",
+    "modernLessons": "Do not attribute a ringing modern sentence to a person whose books are lost. Say what the sources actually show.",
+    "sources": [
+      {
+        "label": "Synesius and Socrates Scholasticus",
+        "detail": "Letters of Synesius and the church history of Socrates Scholasticus are the main early reports. No work of Hypatia’s own is extant."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Hypatia was a working teacher of mathematics and philosophy in Alexandria. She was murdered in a city’s conflict, and her own books do not survive, so she should not be given modern slogans.",
+      "example": "For example, if you cannot point to her text, do not invent a sentence and put her name under it."
+    }
+  },
+  {
+    "slug": "augustine-of-hippo",
+    "name": "Augustine of Hippo",
+    "epithet": "A bishop writing the examined life as a confession",
+    "era": "354–430",
+    "region": "Thagaste and Hippo",
+    "domains": [
+      "philosophy",
+      "theology"
+    ],
+    "bio": "Augustine’s Confessions is a spiritual autobiography that also thinks hard about time, memory, and the will. The City of God, written after the sack of Rome, refuses to treat a political disaster as the end of the only city that matters.",
+    "background": "Born in North Africa, trained in rhetoric, he moved through Manichaeism and a serious reading of the Platonists before baptism. He was bishop of Hippo and a controversialist as well as a writer of inwardness.",
+    "principles": [
+      "Memory is not a storehouse you simply open.",
+      "A political city and a moral city are not the same object."
+    ],
+    "achievements": [
+      "The Confessions made first-person examination a literary form with philosophical weight.",
+      "The City of God gave later Europe a way to think about empire without worshipping it."
+    ],
+    "failures": [
+      "His theology of grace and his role in disputes over coercion are live criticisms, not footnotes.",
+      "The inward book can be used to ignore the politics he also wrote."
+    ],
+    "contributions": "He is here for the examination of memory and will, and for the refusal to identify a state with the whole of what a person is answerable to.",
+    "quotations": [
+      {
+        "text": "Augustine treats memory and the will as difficult, not as a cupboard of facts, and he separates the fate of a political city from the whole of a moral life.",
+        "source": "Paraphrase of themes in the Confessions, especially the discussions of memory and time, and of the City of God. Not a verbatim sentence.",
+        "certainty": "not_applicable",
+        "quoteType": "paraphrase"
+      }
+    ],
+    "books": [
+      "Confessions",
+      "City of God"
+    ],
+    "criticism": "A theology that can bless coercion of heretics is not rescued by beautiful pages on memory. Read both.",
+    "modernLessons": "When you narrate your own past as if every step was aimed at who you are now, you are doing what he learned to distrust.",
+    "sources": [
+      {
+        "label": "Confessions",
+        "detail": "Latin text. A standard public-domain English is E. B. Pusey’s translation.",
+        "url": "https://www.gutenberg.org/ebooks/3296"
+      }
+    ],
+    "plainWords": {
+      "meaning": "Augustine writes about memory and the will as hard work, not as a simple story of progress. A state can fall without that being the whole of a life.",
+      "example": "For example, telling your past as if every step led neatly to today is already a kind of editing."
+    }
+  },
+  {
+    "slug": "ibn-sina",
+    "name": "Ibn Sina",
+    "epithet": "The physician-philosopher Latin Europe called Avicenna",
+    "era": "c. 980–1037",
+    "region": "Bukhara and Isfahan",
+    "domains": [
+      "philosophy",
+      "science"
+    ],
+    "bio": "Ibn Sina organised a vast medical encyclopedia, the Canon, and a philosophical system that tried to join Aristotle with a Neoplatonic account of existence. For centuries both the medicine and the metaphysics were teaching books from Central Asia to Latin Europe.",
+    "background": "He was a court physician and a writer of extraordinary range, working in Arabic. The Canon’s authority lasted so long that it eventually became an obstacle, which is part of the story rather than a reason to skip him.",
+    "principles": [
+      "A science can be both a genuine advance and, later, a ceiling.",
+      "Existence is not the same question as what a thing is."
+    ],
+    "achievements": [
+      "The Canon organised Galenic and clinical knowledge into a book universities actually used.",
+      "His metaphysics set problems Latin scholastics had to answer."
+    ],
+    "failures": [
+      "Authority that lasts for centuries can delay correction. The Canon did.",
+      "The philosophical system borrows a framework later science does not share."
+    ],
+    "contributions": "He belongs here as a reminder that a serious synthesis can be both a gift and a trap. Usefulness is not the same as finality.",
+    "quotations": [
+      {
+        "text": "Ibn Sina built a medical encyclopedia and a metaphysics that taught for centuries. A book can be a real advance and later become the thing that blocks the next advance.",
+        "source": "Paraphrase of his distinction between essence and existence as discussed in the metaphysical sections of the Healing, not a verbatim line.",
+        "certainty": "not_applicable",
+        "quoteType": "paraphrase"
+      }
+    ],
+    "books": [
+      "The Canon of Medicine",
+      "The Book of Healing"
+    ],
+    "criticism": "Treating him as a mascot for ‘Islamic science’ without reading the actual claims repeats the slogan problem he does not need.",
+    "modernLessons": "When a standard manual has been right for a long time, ask what it now makes hard to see.",
+    "sources": [
+      {
+        "label": "Canon of Medicine",
+        "detail": "The Canon circulated in Arabic and in Latin translation as a standard medical textbook for centuries. This entry does not reproduce it."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Ibn Sina’s medical book taught for centuries, which was its achievement and later its limit. A trusted manual can hide the next correction.",
+      "example": "For example, a procedure everyone trusts because it is in the manual is the one worth re-reading."
+    }
+  },
+  {
+    "slug": "al-khwarizmi",
+    "name": "Muhammad ibn Musa al-Khwarizmi",
+    "epithet": "The book whose name became algebra",
+    "era": "c. 780–850",
+    "region": "Khwarezm and Baghdad",
+    "domains": [
+      "science",
+      "mathematics"
+    ],
+    "bio": "Al-Khwarizmi worked at the House of Wisdom in Baghdad and wrote the treatise on calculation by completion and balancing that gave algebra its name, and a book on Indian calculation that helped spread the decimal system. He is a writer of methods, not a mythical inventor of every later equation.",
+    "background": "The biographical detail is thinner than the books. What is solid is the Arabic treatise, later Latinised, and his astronomical tables. ‘Algorithm’ remembers his name through a chain of translations, which is itself a lesson.",
+    "principles": [
+      "A method you can repeat is a different achievement from a single clever answer.",
+      "Translation is how a technique moves, and it also changes the name of the thing."
+    ],
+    "achievements": [
+      "Gave systematic treatment of linear and quadratic equations in words, not modern symbols.",
+      "His arithmetic helped carry decimal calculation westward."
+    ],
+    "failures": [
+      "Later legend credits him with inventions that belong to a longer Indian, Persian, and Greek traffic.",
+      "The word ‘algebra’ names a book’s procedure, not a personality."
+    ],
+    "contributions": "He is the patron of step-by-step method. The modern use is to prefer a procedure you can check over a result you can only admire.",
+    "quotations": [
+      {
+        "text": "Al-Khwarizmi wrote a practical method for completing and balancing equations, and a book that helped carry decimal calculation. The achievement is a procedure others can repeat.",
+        "source": "The Arabic title concerns calculation by completion and balancing. This sentence is a description of that project, not a quotation.",
+        "certainty": "not_applicable",
+        "quoteType": "paraphrase"
+      }
+    ],
+    "books": [
+      "The Compendious Book on Calculation by Completion and Balancing"
+    ],
+    "criticism": "Turning him into a lone genius erases the Indian numerals and the Baghdad institution around the work.",
+    "modernLessons": "When you cannot show someone else the steps, you do not yet have his kind of result.",
+    "sources": [
+      {
+        "label": "Algebra",
+        "detail": "The Arabic treatise on completion and balancing, known in Latin as Algebra. Modern translations exist; this entry does not quote it."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Al-Khwarizmi’s importance is a method other people can carry out, not a single brilliant answer. A result you cannot repeat is not yet that kind of knowledge.",
+      "example": "For example, if you cannot show a colleague the steps, you have a hunch, not a method."
+    }
+  },
+  {
+    "slug": "ibn-al-haytham",
+    "name": "Ibn al-Haytham",
+    "epithet": "Optics by experiment, not by the eye’s vanity",
+    "era": "c. 965–1040",
+    "region": "Basra and Cairo",
+    "domains": [
+      "science"
+    ],
+    "bio": "Ibn al-Haytham argued, against the idea that the eye sends out rays, that vision happens when light comes to the eye, and he tested optical claims with instruments and geometry. The Book of Optics is the work. Later Latin Europe knew him as Alhazen.",
+    "background": "He worked in Cairo, including a famous, possibly embroidered, story about a failed Nile project and a period of confinement. The optics does not depend on that story. The experiments with cameras obscura and the geometry of reflection do.",
+    "principles": [
+      "An old theory of vision can be replaced by arranging light and measuring.",
+      "Geometry is part of the experiment, not a decoration after it."
+    ],
+    "achievements": [
+      "The Book of Optics shifted the account of vision toward incoming light.",
+      "Latin translations made the work a source for later European optics, including Kepler’s era."
+    ],
+    "failures": [
+      "Biographical anecdotes about imprisonment are less secure than the optical arguments.",
+      "He is not a modern laboratory scientist in seventeenth-century dress."
+    ],
+    "contributions": "He is here because he ties a claim about how we see to a setup you can arrange. That is the standard the library wants for ‘I saw it’.",
+    "quotations": [
+      {
+        "text": "Ibn al-Haytham argued that we see because light comes to the eye, and he tested optical claims with geometry and instruments rather than with the old story that the eye sends out rays.",
+        "source": "Paraphrase of the central optical claim of the Book of Optics, not a verbatim sentence.",
+        "certainty": "not_applicable",
+        "quoteType": "paraphrase"
+      }
+    ],
+    "books": [
+      "Book of Optics"
+    ],
+    "criticism": "Calling every later experiment ‘his method’ is too much. The debt is specific: incoming light, and the refusal to stop at the inherited picture.",
+    "modernLessons": "When you say you saw the problem, describe the setup. Otherwise you may only have seen your expectation.",
+    "sources": [
+      {
+        "label": "Book of Optics",
+        "detail": "Kitab al-Manazir, Latinised as the work of Alhazen, a major source for later optics."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Ibn al-Haytham replaced a flattering theory of vision with one you can test: light comes to the eye. Seeing is not the same as having sent out your own ray.",
+      "example": "For example, before you trust what you ‘saw’ in a meeting, say what would have shown you something else."
+    }
+  },
+  {
+    "slug": "al-biruni",
+    "name": "Al-Biruni",
+    "epithet": "A comparer of calendars, gems, and cultures",
+    "era": "973–1048",
+    "region": "Khwarezm and Ghazni",
+    "domains": [
+      "science",
+      "history"
+    ],
+    "bio": "Al-Biruni measured, compared, and refused to treat his own customs as the measure of the world. He wrote on astronomy, mineralogy, and India, including a serious attempt to understand a civilisation from its own texts rather than from conquest gossip.",
+    "background": "He travelled in the orbit of Mahmud of Ghazni’s court, which means the India book is written from a position of power. He is unusually careful anyway: he names sources, compares calendars, and distinguishes report from what he could check.",
+    "principles": [
+      "Comparison is a discipline, not a souvenir.",
+      "What you have not measured, you should not pretend to know."
+    ],
+    "achievements": [
+      "Geodetic and astronomical measurements of unusual care for his century.",
+      "The India book is an early attempt at describing another culture with its own categories in view."
+    ],
+    "failures": [
+      "He still writes from a conquering court. Curiosity does not cancel that.",
+      "Some reports remain second-hand, and he often says so."
+    ],
+    "contributions": "He is the model for looking at another practice without immediately ranking it as a failed version of yours. The measurements are the other half: respect is not a substitute for checking.",
+    "quotations": [
+      {
+        "text": "Al-Biruni compared calendars, minerals, and Indian learning, and he tried to separate what he had measured from what he had only been told.",
+        "source": "Paraphrase of his comparative method in the chronology and India books, not a verbatim line.",
+        "certainty": "not_applicable",
+        "quoteType": "paraphrase"
+      }
+    ],
+    "books": [
+      "Chronology of Ancient Nations",
+      "Kitab al-Hind"
+    ],
+    "criticism": "A fair description written beside an army is still written beside an army. Do not turn him into a modern anthropologist.",
+    "modernLessons": "When you explain another team’s habit, write their reason first, then your objection. He would recognise the order.",
+    "sources": [
+      {
+        "label": "India",
+        "detail": "Al-Biruni’s account of India, written in Arabic in the eleventh century. English translation by Edward Sachau is a standard scholarly entry."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Al-Biruni tried to understand another culture from its own books and to measure what could be measured. He marks the difference between a report and a check.",
+      "example": "For example, describe the other side’s reason before you rank it as a mistake."
+    }
+  },
+  {
+    "slug": "al-farabi",
+    "name": "Al-Farabi",
+    "epithet": "A philosopher of the virtuous city",
+    "era": "c. 870–950",
+    "region": "Farab and Baghdad",
+    "domains": [
+      "philosophy",
+      "statecraft"
+    ],
+    "bio": "Al-Farabi read Plato’s Republic and Aristotle together and asked what a city would look like if it were ordered toward genuine human excellence, not only toward survival or glory. He also wrote on music and on logic, and later philosophers treated him as a master of the tradition.",
+    "background": "He worked in the Arabic philosophical movement that translated and rethought Greek texts. The virtuous-city book is a philosophical politics, not a memoir of a government he ran.",
+    "principles": [
+      "A city has an aim, and survival is not the only candidate.",
+      "Logic is a civic skill when speech is how people are led."
+    ],
+    "achievements": [
+      "Gave the Arabic tradition a systematic political philosophy in conversation with Plato.",
+      "His commentaries helped later readers, including Ibn Sina, enter Aristotle."
+    ],
+    "failures": [
+      "The virtuous city is an ideal, and ideals of rule can excuse philosophers who want to be kings.",
+      "The Greek sources he used were themselves already selections."
+    ],
+    "contributions": "He is useful when a strategy discussion has forgotten to say what the institution is for. An aim is not a mission-statement exercise. It is a constraint on means.",
+    "quotations": [
+      {
+        "text": "Al-Farabi asks what a city is for, and he does not accept mere survival or glory as the only answer. The virtuous city is a philosophical picture, not a diary of a regime.",
+        "source": "Paraphrase of the project of On the Perfect State (The Virtuous City), not a verbatim sentence.",
+        "certainty": "not_applicable",
+        "quoteType": "paraphrase"
+      }
+    ],
+    "books": [
+      "The Virtuous City"
+    ],
+    "criticism": "Philosopher-ruler fantasies travel badly into actual offices. His book is a standard, not a staffing plan.",
+    "modernLessons": "Write the aim of the organisation in a sentence that would rule out a profitable means. If you cannot, you do not have his question yet.",
+    "sources": [
+      {
+        "label": "Virtuous City",
+        "detail": "Al-Farabi’s political treatise, often titled On the Perfect State or The Virtuous City."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Al-Farabi thinks a city should be judged by what it is trying to make of people, not only by whether it survives or wins.",
+      "example": "For example, if a profitable tactic would shame the aim you wrote down, you do not yet have an aim."
+    }
+  },
+  {
+    "slug": "al-ghazali",
+    "name": "Al-Ghazali",
+    "epithet": "A jurist who put philosophy on trial and then left the chair",
+    "era": "1058–1111",
+    "region": "Tus and Baghdad",
+    "domains": [
+      "philosophy",
+      "theology"
+    ],
+    "bio": "Al-Ghazali was the leading jurist and theologian of his moment in Baghdad, wrote The Incoherence of the Philosophers against what he took to be their overreach, and then left the post for a period of withdrawal recorded, carefully and not naively, in Deliverance from Error.",
+    "background": "He taught at the Nizamiyya, mastered law and kalam, studied the philosophers closely enough to summarise them before attacking them, and later wrote the immense Revival of the Religious Sciences. Ibn Rushd answered the Incoherence by name.",
+    "principles": [
+      "You may use a tool of argument without accepting every claim of the people who refined it.",
+      "A public career can become the thing that hides the question you started with."
+    ],
+    "achievements": [
+      "Forced a serious reckoning between philosophy and theology rather than a slogan about their conflict.",
+      "The Revival is a vast ethics of practice, not only a polemic."
+    ],
+    "failures": [
+      "His attack on causation was read, fairly or not, as a brake on natural science.",
+      "The autobiography is a shaped text. Treat it as an argument, not as unedited diary."
+    ],
+    "contributions": "He matters because he knew the opposing books. A criticism from someone who has not done that work is a different, thinner thing.",
+    "quotations": [
+      {
+        "text": "Al-Ghazali studied the philosophers carefully enough to state their claims, and then argued they had claimed more than they could secure. He also treated his own public success as a spiritual danger.",
+        "source": "Paraphrase of the project of The Incoherence of the Philosophers and of Deliverance from Error, not a verbatim sentence.",
+        "certainty": "not_applicable",
+        "quoteType": "paraphrase"
+      }
+    ],
+    "books": [
+      "The Incoherence of the Philosophers",
+      "Deliverance from Error"
+    ],
+    "criticism": "A brilliant polemic can still mis-state a science. Later readers should not take every charge as a finding.",
+    "modernLessons": "Before you dismiss a field, write its best argument in a form its practitioners would recognise. He did that work. Most meetings do not.",
+    "sources": [
+      {
+        "label": "Deliverance from Error",
+        "detail": "Al-Ghazali’s intellectual autobiography, and the Incoherence, his critique of the philosophers."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Al-Ghazali learned the other side well enough to restate it, and then said where he thought it had gone too far. He also distrusted the glamour of his own position.",
+      "example": "For example, if you cannot restate the view you reject, you are not finished opposing it."
+    }
+  },
+  {
+    "slug": "ibn-rushd",
+    "name": "Ibn Rushd",
+    "epithet": "Aristotle’s defender in Córdoba, known in Latin as Averroes",
+    "era": "1126–1198",
+    "region": "Córdoba and Marrakesh",
+    "domains": [
+      "philosophy"
+    ],
+    "bio": "Ibn Rushd wrote commentaries on Aristotle that became central to Latin scholastic debate, and he answered Al-Ghazali in The Incoherence of the Incoherence. He was also a judge and a physician. The philosophical work and the legal work belong to one life.",
+    "background": "A product of Córdoba’s learned culture, he served the Almohad court and later fell from favour. The commentaries, not the court career, are why his Latin name Averroes filled European margins for centuries.",
+    "principles": [
+      "A charge against philosophy should be met by reading the philosopher, not by a rumour about him.",
+      "Religious law and demonstrative argument are different instruments, and confusing them produces fake conflicts."
+    ],
+    "achievements": [
+      "Kept Aristotle readable and arguable for a Latin world that often met him through these commentaries.",
+      "Showed that a reply can be as serious as the attack it answers."
+    ],
+    "failures": [
+      "Some positions attributed to ‘Averroists’ are Latin arguments he did not make.",
+      "Court politics cut short a career. That is not a philosophical refutation, but it is a fact."
+    ],
+    "contributions": "He is the example of answering a strong book with a stronger reading. The use now is to separate what a person wrote from what a tradition later needed them to have written.",
+    "quotations": [
+      {
+        "text": "Ibn Rushd answered Al-Ghazali by going back to Aristotle and arguing the case, and he tried to keep religious law and philosophical demonstration from being forced into one confused fight.",
+        "source": "Paraphrase of the stance of The Incoherence of the Incoherence, not a verbatim sentence.",
+        "certainty": "not_applicable",
+        "quoteType": "paraphrase"
+      }
+    ],
+    "books": [
+      "Commentaries on Aristotle",
+      "The Incoherence of the Incoherence"
+    ],
+    "criticism": "A commentator can become more famous than the text. Students who stop at Averroes and never open Aristotle repeat a mistake he would have disliked.",
+    "modernLessons": "When a second-hand summary of a rival is going around the office, ask for the page. He built a career on that request.",
+    "sources": [
+      {
+        "label": "Incoherence of the Incoherence",
+        "detail": "Ibn Rushd’s reply to Al-Ghazali, and the Aristotelian commentaries transmitted to Latin as Averroes."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Ibn Rushd thought you answer a serious criticism by reading the original and replying, not by repeating a rumour. He also kept law and philosophy from being mashed into one argument.",
+      "example": "For example, before you repeat a summary of a rival, ask which page it came from."
+    }
+  },
+  {
+    "slug": "maimononides",
+    "name": "Maimonides",
+    "epithet": "A rabbi writing philosophy in Arabic",
+    "era": "1138–1204",
+    "region": "Córdoba and Fustat",
+    "domains": [
+      "philosophy",
+      "theology"
+    ],
+    "bio": "Maimonides belongs in this library because of The Guide for the Perplexed. a perplexed reader can hold revealed law and philosophical argument together without pretending they are the same kind of speech",
+    "background": "1138–1204; Córdoba and Fustat. The entry uses the published work as the authority and does not supply a famous sentence that the texts do not securely contain.",
+    "principles": [
+      "The centre of the work is a perplexed reader can hold revealed law and philosophical argument together without pretending they are the same kind of speech",
+      "A reading that skips The Guide for the Perplexed for a slogan has left the text."
+    ],
+    "achievements": [
+      "Made The Guide for the Perplexed a point later readers still have to answer.",
+      "Left a body of writing or a documented practice, not only a reputation."
+    ],
+    "failures": [
+      "The Guide is written for a prepared reader. Popular quotations that skip its cautions misrepresent it."
+    ],
+    "contributions": "The contribution kept here is specific: a perplexed reader can hold revealed law and philosophical argument together without pretending they are the same kind of speech",
+    "quotations": [
+      {
+        "text": "The position associated with Maimonides in The Guide for the Perplexed is that a perplexed reader can hold revealed law and philosophical argument together without pretending they are the same kind of speech",
+        "source": "Paraphrase of the project of The Guide for the Perplexed, not a verbatim quotation.",
+        "certainty": "not_applicable",
+        "quoteType": "paraphrase"
+      }
+    ],
+    "books": [
+      "The Guide for the Perplexed"
+    ],
+    "criticism": "The Guide is written for a prepared reader. Popular quotations that skip its cautions misrepresent it.",
+    "modernLessons": "For example, do not settle a hard policy by a one-line ‘Jewish’ or ‘philosophical’ answer he spent a book refusing to blur.",
+    "sources": [
+      {
+        "label": "The Guide for the Perplexed",
+        "detail": "Primary or standard scholarly point of entry for Maimonides. This library paraphrases; it does not invent lines."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Maimonides is here for The Guide for the Perplexed. a perplexed reader can hold revealed law and philosophical argument together without pretending they are the same kind of speech",
+      "example": "For example, do not settle a hard policy by a one-line ‘Jewish’ or ‘philosophical’ answer he spent a book refusing to blur."
+    }
+  },
+  {
+    "slug": "zhuangzi",
+    "name": "Zhuangzi",
+    "epithet": "A Daoist book of skill, dream, and uselessness",
+    "era": "4th century BCE, traditional",
+    "region": "China",
+    "domains": [
+      "philosophy"
+    ],
+    "bio": "Zhuangzi belongs in this library because of the Zhuangzi. skill that has become second nature is not the same thing as clinging to a rule, and usefulness is a poor measure of every life",
+    "background": "4th century BCE, traditional; China. The entry uses the published work as the authority and does not supply a famous sentence that the texts do not securely contain.",
+    "principles": [
+      "The centre of the work is skill that has become second nature is not the same thing as clinging to a rule, and usefulness is a poor measure of every life",
+      "A reading that skips the Zhuangzi for a slogan has left the text."
+    ],
+    "achievements": [
+      "Made the Zhuangzi a point later readers still have to answer.",
+      "Left a body of writing or a documented practice, not only a reputation."
+    ],
+    "failures": [
+      "The text is composite. Attributing every anecdote to one historical author is more than the philology supports."
+    ],
+    "contributions": "The contribution kept here is specific: skill that has become second nature is not the same thing as clinging to a rule, and usefulness is a poor measure of every life",
+    "quotations": [
+      {
+        "text": "The position associated with Zhuangzi in the Zhuangzi is that skill that has become second nature is not the same thing as clinging to a rule, and usefulness is a poor measure of every life",
+        "source": "Paraphrase of the project of the Zhuangzi, not a verbatim quotation.",
+        "certainty": "not_applicable",
+        "quoteType": "paraphrase"
+      }
+    ],
+    "books": [
+      "the Zhuangzi"
+    ],
+    "criticism": "The text is composite. Attributing every anecdote to one historical author is more than the philology supports.",
+    "modernLessons": "For example, the expert who can no longer say how they do the work is closer to this book than the expert who only recites the checklist.",
+    "sources": [
+      {
+        "label": "the Zhuangzi",
+        "detail": "Primary or standard scholarly point of entry for Zhuangzi. This library paraphrases; it does not invent lines."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Zhuangzi is here for the Zhuangzi. skill that has become second nature is not the same thing as clinging to a rule, and usefulness is a poor measure of every life",
+      "example": "For example, the expert who can no longer say how they do the work is closer to this book than the expert who only recites the checklist."
+    }
+  },
+  {
+    "slug": "mencius",
+    "name": "Mencius",
+    "epithet": "A Confucian argument that human tendency can be cultivated",
+    "era": "4th century BCE",
+    "region": "China",
+    "domains": [
+      "philosophy",
+      "statecraft"
+    ],
+    "bio": "Mencius belongs in this library because of the Mencius. people have the sprouts of moral feeling, and a ruler who ignores the people’s welfare has missed the point of rule",
+    "background": "4th century BCE; China. The entry uses the published work as the authority and does not supply a famous sentence that the texts do not securely contain.",
+    "principles": [
+      "The centre of the work is people have the sprouts of moral feeling, and a ruler who ignores the people’s welfare has missed the point of rule",
+      "A reading that skips the Mencius for a slogan has left the text."
+    ],
+    "achievements": [
+      "Made the Mencius a point later readers still have to answer.",
+      "Left a body of writing or a documented practice, not only a reputation."
+    ],
+    "failures": [
+      "‘Human nature is good’ is a classroom summary. The book is about cultivation, political economy, and argument, not a bumper sticker."
+    ],
+    "contributions": "The contribution kept here is specific: people have the sprouts of moral feeling, and a ruler who ignores the people’s welfare has missed the point of rule",
+    "quotations": [
+      {
+        "text": "The position associated with Mencius in the Mencius is that people have the sprouts of moral feeling, and a ruler who ignores the people’s welfare has missed the point of rule",
+        "source": "Paraphrase of the project of the Mencius, not a verbatim quotation.",
+        "certainty": "not_applicable",
+        "quoteType": "paraphrase"
+      }
+    ],
+    "books": [
+      "the Mencius"
+    ],
+    "criticism": "‘Human nature is good’ is a classroom summary. The book is about cultivation, political economy, and argument, not a bumper sticker.",
+    "modernLessons": "For example, a manager who talks about culture and starves the conditions for it has the problem Mencius puts to kings.",
+    "sources": [
+      {
+        "label": "the Mencius",
+        "detail": "Primary or standard scholarly point of entry for Mencius. This library paraphrases; it does not invent lines."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Mencius is here for the Mencius. people have the sprouts of moral feeling, and a ruler who ignores the people’s welfare has missed the point of rule",
+      "example": "For example, a manager who talks about culture and starves the conditions for it has the problem Mencius puts to kings."
+    }
+  },
+  {
+    "slug": "ban-zhao",
+    "name": "Ban Zhao",
+    "epithet": "A Han historian who also wrote a conduct book for women",
+    "era": "c. 45–116",
+    "region": "China",
+    "domains": [
+      "history",
+      "ethics"
+    ],
+    "bio": "Ban Zhao belongs in this library because of Lessons for Women and the Han histories. a woman at court could be a scholar of the dynasty’s records and still write inside the limits those records set for women",
+    "background": "c. 45–116; China. The entry uses the published work as the authority and does not supply a famous sentence that the texts do not securely contain.",
+    "principles": [
+      "The centre of the work is a woman at court could be a scholar of the dynasty’s records and still write inside the limits those records set for women",
+      "A reading that skips Lessons for Women and the Han histories for a slogan has left the text."
+    ],
+    "achievements": [
+      "Made Lessons for Women and the Han histories a point later readers still have to answer.",
+      "Left a body of writing or a documented practice, not only a reputation."
+    ],
+    "failures": [
+      "Lessons for Women has been used both as a historical source and as a script for obedience. It is a document of constraint, not a modern manifesto."
+    ],
+    "contributions": "The contribution kept here is specific: a woman at court could be a scholar of the dynasty’s records and still write inside the limits those records set for women",
+    "quotations": [
+      {
+        "text": "The position associated with Ban Zhao in Lessons for Women and the Han histories is that a woman at court could be a scholar of the dynasty’s records and still write inside the limits those records set for women",
+        "source": "Paraphrase of the project of Lessons for Women and the Han histories, not a verbatim quotation.",
+        "certainty": "not_applicable",
+        "quoteType": "paraphrase"
+      }
+    ],
+    "books": [
+      "Lessons for Women and the Han histories"
+    ],
+    "criticism": "Lessons for Women has been used both as a historical source and as a script for obedience. It is a document of constraint, not a modern manifesto.",
+    "modernLessons": "For example, read a conduct book as evidence of the pressure, not as proof that the pressure was wisdom.",
+    "sources": [
+      {
+        "label": "Lessons for Women and the Han histories",
+        "detail": "Primary or standard scholarly point of entry for Ban Zhao. This library paraphrases; it does not invent lines."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Ban Zhao is here for Lessons for Women and the Han histories. a woman at court could be a scholar of the dynasty’s records and still write inside the limits those records set for women",
+      "example": "For example, read a conduct book as evidence of the pressure, not as proof that the pressure was wisdom."
+    }
+  },
+  {
+    "slug": "sei-shonagon",
+    "name": "Sei Shonagon",
+    "epithet": "Lists, taste, and the Heian court seen from inside",
+    "era": "c. 966–1017",
+    "region": "Japan",
+    "domains": [
+      "arts",
+      "history"
+    ],
+    "bio": "Sei Shonagon belongs in this library because of The Pillow Book. attention to small social facts — a season, a letter, a failure of taste — is a way of knowing a court",
+    "background": "c. 966–1017; Japan. The entry uses the published work as the authority and does not supply a famous sentence that the texts do not securely contain.",
+    "principles": [
+      "The centre of the work is attention to small social facts — a season, a letter, a failure of taste — is a way of knowing a court",
+      "A reading that skips The Pillow Book for a slogan has left the text."
+    ],
+    "achievements": [
+      "Made The Pillow Book a point later readers still have to answer.",
+      "Left a body of writing or a documented practice, not only a reputation."
+    ],
+    "failures": [
+      "The diary-essay is aristocratic and sharp. It is not a general theory of society, and later editions arrange the lists differently."
+    ],
+    "contributions": "The contribution kept here is specific: attention to small social facts — a season, a letter, a failure of taste — is a way of knowing a court",
+    "quotations": [
+      {
+        "text": "The position associated with Sei Shonagon in The Pillow Book is that attention to small social facts — a season, a letter, a failure of taste — is a way of knowing a court",
+        "source": "Paraphrase of the project of The Pillow Book, not a verbatim quotation.",
+        "certainty": "not_applicable",
+        "quoteType": "paraphrase"
+      }
+    ],
+    "books": [
+      "The Pillow Book"
+    ],
+    "criticism": "The diary-essay is aristocratic and sharp. It is not a general theory of society, and later editions arrange the lists differently.",
+    "modernLessons": "For example, the way a room treats a late arrival tells you as much as the official agenda.",
+    "sources": [
+      {
+        "label": "The Pillow Book",
+        "detail": "Primary or standard scholarly point of entry for Sei Shonagon. This library paraphrases; it does not invent lines."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Sei Shonagon is here for The Pillow Book. attention to small social facts — a season, a letter, a failure of taste — is a way of knowing a court",
+      "example": "For example, the way a room treats a late arrival tells you as much as the official agenda."
+    }
+  },
+  {
+    "slug": "murasaki-shikibu",
+    "name": "Murasaki Shikibu",
+    "epithet": "The novelist of the Tale of Genji",
+    "era": "c. 973–1014",
+    "region": "Japan",
+    "domains": [
+      "arts"
+    ],
+    "bio": "Murasaki Shikibu belongs in this library because of The Tale of Genji. a long fiction can be a moral instrument, showing how charm and rank leave damage behind them",
+    "background": "c. 973–1014; Japan. The entry uses the published work as the authority and does not supply a famous sentence that the texts do not securely contain.",
+    "principles": [
+      "The centre of the work is a long fiction can be a moral instrument, showing how charm and rank leave damage behind them",
+      "A reading that skips The Tale of Genji for a slogan has left the text."
+    ],
+    "achievements": [
+      "Made The Tale of Genji a point later readers still have to answer.",
+      "Left a body of writing or a documented practice, not only a reputation."
+    ],
+    "failures": [
+      "Modern retellings sometimes soften the book’s cruelty. The original is not a romance poster."
+    ],
+    "contributions": "The contribution kept here is specific: a long fiction can be a moral instrument, showing how charm and rank leave damage behind them",
+    "quotations": [
+      {
+        "text": "The position associated with Murasaki Shikibu in The Tale of Genji is that a long fiction can be a moral instrument, showing how charm and rank leave damage behind them",
+        "source": "Paraphrase of the project of The Tale of Genji, not a verbatim quotation.",
+        "certainty": "not_applicable",
+        "quoteType": "paraphrase"
+      }
+    ],
+    "books": [
+      "The Tale of Genji"
+    ],
+    "criticism": "Modern retellings sometimes soften the book’s cruelty. The original is not a romance poster.",
+    "modernLessons": "For example, charm that everyone rewards can still be the cause of the harm in the next chapter.",
+    "sources": [
+      {
+        "label": "The Tale of Genji",
+        "detail": "Primary or standard scholarly point of entry for Murasaki Shikibu. This library paraphrases; it does not invent lines."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Murasaki Shikibu is here for The Tale of Genji. a long fiction can be a moral instrument, showing how charm and rank leave damage behind them",
+      "example": "For example, charm that everyone rewards can still be the cause of the harm in the next chapter."
+    }
+  },
+  {
+    "slug": "thomas-aquinas",
+    "name": "Thomas Aquinas",
+    "epithet": "A theologian who made questions into a method",
+    "era": "1225–1274",
+    "region": "Italy and Paris",
+    "domains": [
+      "philosophy",
+      "theology"
+    ],
+    "bio": "Thomas Aquinas belongs in this library because of the Summa Theologiae. a disputed question should state the objections fairly before it answers them",
+    "background": "1225–1274; Italy and Paris. The entry uses the published work as the authority and does not supply a famous sentence that the texts do not securely contain.",
+    "principles": [
+      "The centre of the work is a disputed question should state the objections fairly before it answers them",
+      "A reading that skips the Summa Theologiae for a slogan has left the text."
+    ],
+    "achievements": [
+      "Made the Summa Theologiae a point later readers still have to answer.",
+      "Left a body of writing or a documented practice, not only a reputation."
+    ],
+    "failures": [
+      "The Summa is a medieval Christian synthesis, not a neutral encyclopedia. Using one article as a slogan ignores the objections he printed first."
+    ],
+    "contributions": "The contribution kept here is specific: a disputed question should state the objections fairly before it answers them",
+    "quotations": [
+      {
+        "text": "The position associated with Thomas Aquinas in the Summa Theologiae is that a disputed question should state the objections fairly before it answers them",
+        "source": "Paraphrase of the project of the Summa Theologiae, not a verbatim quotation.",
+        "certainty": "not_applicable",
+        "quoteType": "paraphrase"
+      }
+    ],
+    "books": [
+      "the Summa Theologiae"
+    ],
+    "criticism": "The Summa is a medieval Christian synthesis, not a neutral encyclopedia. Using one article as a slogan ignores the objections he printed first.",
+    "modernLessons": "For example, write the strongest objection before your answer. That order is the part of his method that travels.",
+    "sources": [
+      {
+        "label": "the Summa Theologiae",
+        "detail": "Primary or standard scholarly point of entry for Thomas Aquinas. This library paraphrases; it does not invent lines."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Thomas Aquinas is here for the Summa Theologiae. a disputed question should state the objections fairly before it answers them",
+      "example": "For example, write the strongest objection before your answer. That order is the part of his method that travels."
+    }
+  },
+  {
+    "slug": "michel-de-montaigne",
+    "name": "Michel de Montaigne",
+    "epithet": "Essays that keep changing the writer’s mind",
+    "era": "1533–1592",
+    "region": "Périgord",
+    "domains": [
+      "philosophy",
+      "arts"
+    ],
+    "bio": "Michel de Montaigne belongs in this library because of the Essays. judgment is formed by returning to a subject and admitting where you have changed, including on yourself",
+    "background": "1533–1592; Périgord. The entry uses the published work as the authority and does not supply a famous sentence that the texts do not securely contain.",
+    "principles": [
+      "The centre of the work is judgment is formed by returning to a subject and admitting where you have changed, including on yourself",
+      "A reading that skips the Essays for a slogan has left the text."
+    ],
+    "achievements": [
+      "Made the Essays a point later readers still have to answer.",
+      "Left a body of writing or a documented practice, not only a reputation."
+    ],
+    "failures": [
+      "The famous ‘What do I know?’ is a motto attached to him; the essays are the evidence, and quotation out of a revised passage is easy to get wrong. This entry does not hang a single sentence on him."
+    ],
+    "contributions": "The contribution kept here is specific: judgment is formed by returning to a subject and admitting where you have changed, including on yourself",
+    "quotations": [
+      {
+        "text": "The position associated with Michel de Montaigne in the Essays is that judgment is formed by returning to a subject and admitting where you have changed, including on yourself",
+        "source": "Paraphrase of the project of the Essays, not a verbatim quotation.",
+        "certainty": "not_applicable",
+        "quoteType": "paraphrase"
+      }
+    ],
+    "books": [
+      "the Essays"
+    ],
+    "criticism": "The famous ‘What do I know?’ is a motto attached to him; the essays are the evidence, and quotation out of a revised passage is easy to get wrong. This entry does not hang a single sentence on him.",
+    "modernLessons": "For example, keep the earlier draft of a belief. The correction is the essay.",
+    "sources": [
+      {
+        "label": "the Essays",
+        "detail": "Primary or standard scholarly point of entry for Michel de Montaigne. This library paraphrases; it does not invent lines."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Michel de Montaigne is here for the Essays. judgment is formed by returning to a subject and admitting where you have changed, including on yourself",
+      "example": "For example, keep the earlier draft of a belief. The correction is the essay."
+    }
+  },
+  {
+    "slug": "christine-de-pizan",
+    "name": "Christine de Pizan",
+    "epithet": "A professional writer answering the slander of women",
+    "era": "1364–c. 1430",
+    "region": "Venice and Paris",
+    "domains": [
+      "philosophy",
+      "arts"
+    ],
+    "bio": "Christine de Pizan belongs in this library because of The Book of the City of Ladies. women’s reported vices were often men’s literary habits, and a city of counter-examples can be built from the same history",
+    "background": "1364–c. 1430; Venice and Paris. The entry uses the published work as the authority and does not supply a famous sentence that the texts do not securely contain.",
+    "principles": [
+      "The centre of the work is women’s reported vices were often men’s literary habits, and a city of counter-examples can be built from the same history",
+      "A reading that skips The Book of the City of Ladies for a slogan has left the text."
+    ],
+    "achievements": [
+      "Made The Book of the City of Ladies a point later readers still have to answer.",
+      "Left a body of writing or a documented practice, not only a reputation."
+    ],
+    "failures": [
+      "She writes inside late medieval Christian and courtly frames. She is not a nineteenth-century liberal, and should not be given one."
+    ],
+    "contributions": "The contribution kept here is specific: women’s reported vices were often men’s literary habits, and a city of counter-examples can be built from the same history",
+    "quotations": [
+      {
+        "text": "The position associated with Christine de Pizan in The Book of the City of Ladies is that women’s reported vices were often men’s literary habits, and a city of counter-examples can be built from the same history",
+        "source": "Paraphrase of the project of The Book of the City of Ladies, not a verbatim quotation.",
+        "certainty": "not_applicable",
+        "quoteType": "paraphrase"
+      }
+    ],
+    "books": [
+      "The Book of the City of Ladies"
+    ],
+    "criticism": "She writes inside late medieval Christian and courtly frames. She is not a nineteenth-century liberal, and should not be given one.",
+    "modernLessons": "For example, when a tradition calls a group unfit, collect the counter-examples the tradition itself recorded and then ignored.",
+    "sources": [
+      {
+        "label": "The Book of the City of Ladies",
+        "detail": "Primary or standard scholarly point of entry for Christine de Pizan. This library paraphrases; it does not invent lines."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Christine de Pizan is here for The Book of the City of Ladies. women’s reported vices were often men’s literary habits, and a city of counter-examples can be built from the same history",
+      "example": "For example, when a tradition calls a group unfit, collect the counter-examples the tradition itself recorded and then ignored."
+    }
+  },
+  {
+    "slug": "mary-wollstonecraft",
+    "name": "Mary Wollstonecraft",
+    "epithet": "A vindication of the rights of women as rational beings",
+    "era": "1759–1797",
+    "region": "England",
+    "domains": [
+      "philosophy",
+      "politics"
+    ],
+    "bio": "Mary Wollstonecraft belongs in this library because of A Vindication of the Rights of Woman. if women are scolded for being frivolous, look at the education that trained them to be, and at the rights denied alongside that education",
+    "background": "1759–1797; England. The entry uses the published work as the authority and does not supply a famous sentence that the texts do not securely contain.",
+    "principles": [
+      "The centre of the work is if women are scolded for being frivolous, look at the education that trained them to be, and at the rights denied alongside that education",
+      "A reading that skips A Vindication of the Rights of Woman for a slogan has left the text."
+    ],
+    "achievements": [
+      "Made A Vindication of the Rights of Woman a point later readers still have to answer.",
+      "Left a body of writing or a documented practice, not only a reputation."
+    ],
+    "failures": [
+      "Her novel and her life were later used as gossip against the argument. The argument is in the Vindication, not in her enemies’ summaries."
+    ],
+    "contributions": "The contribution kept here is specific: if women are scolded for being frivolous, look at the education that trained them to be, and at the rights denied alongside that education",
+    "quotations": [
+      {
+        "text": "The position associated with Mary Wollstonecraft in A Vindication of the Rights of Woman is that if women are scolded for being frivolous, look at the education that trained them to be, and at the rights denied alongside that education",
+        "source": "Paraphrase of the project of A Vindication of the Rights of Woman, not a verbatim quotation.",
+        "certainty": "not_applicable",
+        "quoteType": "paraphrase"
+      }
+    ],
+    "books": [
+      "A Vindication of the Rights of Woman"
+    ],
+    "criticism": "Her novel and her life were later used as gossip against the argument. The argument is in the Vindication, not in her enemies’ summaries.",
+    "modernLessons": "For example, a training programme that withholds the serious work and then complains of unseriousness is the pattern she names.",
+    "sources": [
+      {
+        "label": "A Vindication of the Rights of Woman",
+        "detail": "Primary or standard scholarly point of entry for Mary Wollstonecraft. This library paraphrases; it does not invent lines."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Mary Wollstonecraft is here for A Vindication of the Rights of Woman. if women are scolded for being frivolous, look at the education that trained them to be, and at the rights denied alongside that education",
+      "example": "For example, a training programme that withholds the serious work and then complains of unseriousness is the pattern she names."
+    }
+  },
+  {
+    "slug": "adam-smith",
+    "name": "Adam Smith",
+    "epithet": "The moral philosopher of the Wealth of Nations",
+    "era": "1723–1790",
+    "region": "Kirkcaldy and Glasgow",
+    "domains": [
+      "economics",
+      "philosophy"
+    ],
+    "bio": "Adam Smith belongs in this library because of The Wealth of Nations and The Theory of Moral Sentiments. the same author who described the division of labour also thought people judge themselves through the eyes of an impartial spectator",
+    "background": "1723–1790; Kirkcaldy and Glasgow. The entry uses the published work as the authority and does not supply a famous sentence that the texts do not securely contain.",
+    "principles": [
+      "The centre of the work is the same author who described the division of labour also thought people judge themselves through the eyes of an impartial spectator",
+      "A reading that skips The Wealth of Nations and The Theory of Moral Sentiments for a slogan has left the text."
+    ],
+    "achievements": [
+      "Made The Wealth of Nations and The Theory of Moral Sentiments a point later readers still have to answer.",
+      "Left a body of writing or a documented practice, not only a reputation."
+    ],
+    "failures": [
+      "‘Invisible hand’ is a rare phrase in his work, not the whole theory. Quoting it as his system is the common reduction."
+    ],
+    "contributions": "The contribution kept here is specific: the same author who described the division of labour also thought people judge themselves through the eyes of an impartial spectator",
+    "quotations": [
+      {
+        "text": "The position associated with Adam Smith in The Wealth of Nations and The Theory of Moral Sentiments is that the same author who described the division of labour also thought people judge themselves through the eyes of an impartial spectator",
+        "source": "Paraphrase of the project of The Wealth of Nations and The Theory of Moral Sentiments, not a verbatim quotation.",
+        "certainty": "not_applicable",
+        "quoteType": "paraphrase"
+      }
+    ],
+    "books": [
+      "The Wealth of Nations and The Theory of Moral Sentiments"
+    ],
+    "criticism": "‘Invisible hand’ is a rare phrase in his work, not the whole theory. Quoting it as his system is the common reduction.",
+    "modernLessons": "For example, a market argument that never mentions the moral book is using half of Smith.",
+    "sources": [
+      {
+        "label": "The Wealth of Nations and The Theory of Moral Sentiments",
+        "detail": "Primary or standard scholarly point of entry for Adam Smith. This library paraphrases; it does not invent lines."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Adam Smith is here for The Wealth of Nations and The Theory of Moral Sentiments. the same author who described the division of labour also thought people judge themselves through the eyes of an impartial spectator",
+      "example": "For example, a market argument that never mentions the moral book is using half of Smith."
+    }
+  },
+  {
+    "slug": "john-stuart-mill",
+    "name": "John Stuart Mill",
+    "epithet": "Liberty, experiments of living, and the subjection of women",
+    "era": "1806–1873",
+    "region": "London",
+    "domains": [
+      "philosophy",
+      "politics"
+    ],
+    "bio": "John Stuart Mill belongs in this library because of On Liberty and The Subjection of Women. the liberty he defends is protection against the tyranny of custom as well as of the magistrate, and the legal subordination of women is a surviving form of that tyranny",
+    "background": "1806–1873; London. The entry uses the published work as the authority and does not supply a famous sentence that the texts do not securely contain.",
+    "principles": [
+      "The centre of the work is the liberty he defends is protection against the tyranny of custom as well as of the magistrate, and the legal subordination of women is a surviving form of that tyranny",
+      "A reading that skips On Liberty and The Subjection of Women for a slogan has left the text."
+    ],
+    "achievements": [
+      "Made On Liberty and The Subjection of Women a point later readers still have to answer.",
+      "Left a body of writing or a documented practice, not only a reputation."
+    ],
+    "failures": [
+      "On Liberty’s harm principle is shorter in slogans than in the chapter, which is full of exceptions and of his own Victorian limits."
+    ],
+    "contributions": "The contribution kept here is specific: the liberty he defends is protection against the tyranny of custom as well as of the magistrate, and the legal subordination of women is a surviving form of that tyranny",
+    "quotations": [
+      {
+        "text": "The position associated with John Stuart Mill in On Liberty and The Subjection of Women is that the liberty he defends is protection against the tyranny of custom as well as of the magistrate, and the legal subordination of women is a surviving form of that tyranny",
+        "source": "Paraphrase of the project of On Liberty and The Subjection of Women, not a verbatim quotation.",
+        "certainty": "not_applicable",
+        "quoteType": "paraphrase"
+      }
+    ],
+    "books": [
+      "On Liberty and The Subjection of Women"
+    ],
+    "criticism": "On Liberty’s harm principle is shorter in slogans than in the chapter, which is full of exceptions and of his own Victorian limits.",
+    "modernLessons": "For example, a team norm that punishes an unfashionable argument is the social pressure he worried about, not only a government.",
+    "sources": [
+      {
+        "label": "On Liberty and The Subjection of Women",
+        "detail": "Primary or standard scholarly point of entry for John Stuart Mill. This library paraphrases; it does not invent lines."
+      }
+    ],
+    "plainWords": {
+      "meaning": "John Stuart Mill is here for On Liberty and The Subjection of Women. the liberty he defends is protection against the tyranny of custom as well as of the magistrate, and the legal subordination of women is a surviving form of that tyranny",
+      "example": "For example, a team norm that punishes an unfashionable argument is the social pressure he worried about, not only a government."
+    }
+  },
+  {
+    "slug": "alexis-de-tocqueville",
+    "name": "Alexis de Tocqueville",
+    "epithet": "Democracy observed, including its taste for conformity",
+    "era": "1805–1859",
+    "region": "France and America",
+    "domains": [
+      "politics",
+      "history"
+    ],
+    "bio": "Alexis de Tocqueville belongs in this library because of Democracy in America. democratic equality can come with a new pressure to think like everyone else, which laws alone do not fix",
+    "background": "1805–1859; France and America. The entry uses the published work as the authority and does not supply a famous sentence that the texts do not securely contain.",
+    "principles": [
+      "The centre of the work is democratic equality can come with a new pressure to think like everyone else, which laws alone do not fix",
+      "A reading that skips Democracy in America for a slogan has left the text."
+    ],
+    "achievements": [
+      "Made Democracy in America a point later readers still have to answer.",
+      "Left a body of writing or a documented practice, not only a reputation."
+    ],
+    "failures": [
+      "He is an aristocrat describing a country. The book is brilliant and partial, and the chapters on race are part of the record, not an embarrassment to skip."
+    ],
+    "contributions": "The contribution kept here is specific: democratic equality can come with a new pressure to think like everyone else, which laws alone do not fix",
+    "quotations": [
+      {
+        "text": "The position associated with Alexis de Tocqueville in Democracy in America is that democratic equality can come with a new pressure to think like everyone else, which laws alone do not fix",
+        "source": "Paraphrase of the project of Democracy in America, not a verbatim quotation.",
+        "certainty": "not_applicable",
+        "quoteType": "paraphrase"
+      }
+    ],
+    "books": [
+      "Democracy in America"
+    ],
+    "criticism": "He is an aristocrat describing a country. The book is brilliant and partial, and the chapters on race are part of the record, not an embarrassment to skip.",
+    "modernLessons": "For example, a culture that calls itself open and punishes the person who will not share its tone has met his worry.",
+    "sources": [
+      {
+        "label": "Democracy in America",
+        "detail": "Primary or standard scholarly point of entry for Alexis de Tocqueville. This library paraphrases; it does not invent lines."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Alexis de Tocqueville is here for Democracy in America. democratic equality can come with a new pressure to think like everyone else, which laws alone do not fix",
+      "example": "For example, a culture that calls itself open and punishes the person who will not share its tone has met his worry."
+    }
+  },
+  {
+    "slug": "karl-marx",
+    "name": "Karl Marx",
+    "epithet": "A critic of political economy, not a prophet’s poster",
+    "era": "1818–1883",
+    "region": "Trier and London",
+    "domains": [
+      "economics",
+      "philosophy"
+    ],
+    "bio": "Karl Marx belongs in this library because of Capital. labour under capital is organised so that the product faces the worker as an alien power, and slogans are a poor substitute for the analysis",
+    "background": "1818–1883; Trier and London. The entry uses the published work as the authority and does not supply a famous sentence that the texts do not securely contain.",
+    "principles": [
+      "The centre of the work is labour under capital is organised so that the product faces the worker as an alien power, and slogans are a poor substitute for the analysis",
+      "A reading that skips Capital for a slogan has left the text."
+    ],
+    "achievements": [
+      "Made Capital a point later readers still have to answer.",
+      "Left a body of writing or a documented practice, not only a reputation."
+    ],
+    "failures": [
+      "The Communist Manifesto is a pamphlet. Treating one line from it as the whole of Capital is how Marx is most often misread. This entry does not engrave a manifesto sentence."
+    ],
+    "contributions": "The contribution kept here is specific: labour under capital is organised so that the product faces the worker as an alien power, and slogans are a poor substitute for the analysis",
+    "quotations": [
+      {
+        "text": "The position associated with Karl Marx in Capital is that labour under capital is organised so that the product faces the worker as an alien power, and slogans are a poor substitute for the analysis",
+        "source": "Paraphrase of the project of Capital, not a verbatim quotation.",
+        "certainty": "not_applicable",
+        "quoteType": "paraphrase"
+      }
+    ],
+    "books": [
+      "Capital"
+    ],
+    "criticism": "The Communist Manifesto is a pamphlet. Treating one line from it as the whole of Capital is how Marx is most often misread. This entry does not engrave a manifesto sentence.",
+    "modernLessons": "For example, describe who actually controls the work before you praise the culture on the wall.",
+    "sources": [
+      {
+        "label": "Capital",
+        "detail": "Primary or standard scholarly point of entry for Karl Marx. This library paraphrases; it does not invent lines."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Karl Marx is here for Capital. labour under capital is organised so that the product faces the worker as an alien power, and slogans are a poor substitute for the analysis",
+      "example": "For example, describe who actually controls the work before you praise the culture on the wall."
+    }
+  },
+  {
+    "slug": "john-maynard-keynes",
+    "name": "John Maynard Keynes",
+    "epithet": "Demand, uncertainty, and the cost of waiting for the long run",
+    "era": "1883–1946",
+    "region": "Cambridge",
+    "domains": [
+      "economics"
+    ],
+    "bio": "John Maynard Keynes belongs in this library because of The General Theory. in a slump, waiting for wages and prices to adjust can waste years, because uncertainty and sticky contracts are part of the economy, not a footnote",
+    "background": "1883–1946; Cambridge. The entry uses the published work as the authority and does not supply a famous sentence that the texts do not securely contain.",
+    "principles": [
+      "The centre of the work is in a slump, waiting for wages and prices to adjust can waste years, because uncertainty and sticky contracts are part of the economy, not a footnote",
+      "A reading that skips The General Theory for a slogan has left the text."
+    ],
+    "achievements": [
+      "Made The General Theory a point later readers still have to answer.",
+      "Left a body of writing or a documented practice, not only a reputation."
+    ],
+    "failures": [
+      "‘In the long run we are all dead’ is a real remark in a 1923 tract about monetary policy, and it is constantly torn from that argument. This entry does not use it as a motto."
+    ],
+    "contributions": "The contribution kept here is specific: in a slump, waiting for wages and prices to adjust can waste years, because uncertainty and sticky contracts are part of the economy, not a footnote",
+    "quotations": [
+      {
+        "text": "The position associated with John Maynard Keynes in The General Theory is that in a slump, waiting for wages and prices to adjust can waste years, because uncertainty and sticky contracts are part of the economy, not a footnote",
+        "source": "Paraphrase of the project of The General Theory, not a verbatim quotation.",
+        "certainty": "not_applicable",
+        "quoteType": "paraphrase"
+      }
+    ],
+    "books": [
+      "The General Theory"
+    ],
+    "criticism": "‘In the long run we are all dead’ is a real remark in a 1923 tract about monetary policy, and it is constantly torn from that argument. This entry does not use it as a motto.",
+    "modernLessons": "For example, a firm that freezes every decision until perfect certainty arrives has chosen a policy, and the wait has a cost.",
+    "sources": [
+      {
+        "label": "The General Theory",
+        "detail": "Primary or standard scholarly point of entry for John Maynard Keynes. This library paraphrases; it does not invent lines."
+      }
+    ],
+    "plainWords": {
+      "meaning": "John Maynard Keynes is here for The General Theory. in a slump, waiting for wages and prices to adjust can waste years, because uncertainty and sticky contracts are part of the economy, not a footnote",
+      "example": "For example, a firm that freezes every decision until perfect certainty arrives has chosen a policy, and the wait has a cost."
+    }
+  },
+  {
+    "slug": "friedrich-hayek",
+    "name": "Friedrich Hayek",
+    "epithet": "Prices as a way of using knowledge nobody holds alone",
+    "era": "1899–1992",
+    "region": "Vienna and London",
+    "domains": [
+      "economics",
+      "philosophy"
+    ],
+    "bio": "Friedrich Hayek belongs in this library because of The Use of Knowledge in Society and The Road to Serfdom. a central plan cannot gather the local knowledge that prices, imperfectly, already move",
+    "background": "1899–1992; Vienna and London. The entry uses the published work as the authority and does not supply a famous sentence that the texts do not securely contain.",
+    "principles": [
+      "The centre of the work is a central plan cannot gather the local knowledge that prices, imperfectly, already move",
+      "A reading that skips The Use of Knowledge in Society and The Road to Serfdom for a slogan has left the text."
+    ],
+    "achievements": [
+      "Made The Use of Knowledge in Society and The Road to Serfdom a point later readers still have to answer.",
+      "Left a body of writing or a documented practice, not only a reputation."
+    ],
+    "failures": [
+      "The Road to Serfdom is a polemic with a serious core and a tendency to be waved as a prophecy. The 1945 essay on knowledge is the cleaner text for this library."
+    ],
+    "contributions": "The contribution kept here is specific: a central plan cannot gather the local knowledge that prices, imperfectly, already move",
+    "quotations": [
+      {
+        "text": "The position associated with Friedrich Hayek in The Use of Knowledge in Society and The Road to Serfdom is that a central plan cannot gather the local knowledge that prices, imperfectly, already move",
+        "source": "Paraphrase of the project of The Use of Knowledge in Society and The Road to Serfdom, not a verbatim quotation.",
+        "certainty": "not_applicable",
+        "quoteType": "paraphrase"
+      }
+    ],
+    "books": [
+      "The Use of Knowledge in Society and The Road to Serfdom"
+    ],
+    "criticism": "The Road to Serfdom is a polemic with a serious core and a tendency to be waved as a prophecy. The 1945 essay on knowledge is the cleaner text for this library.",
+    "modernLessons": "For example, a head office that sets every local price from a spreadsheet is running the experiment he thought would fail.",
+    "sources": [
+      {
+        "label": "The Use of Knowledge in Society and The Road to Serfdom",
+        "detail": "Primary or standard scholarly point of entry for Friedrich Hayek. This library paraphrases; it does not invent lines."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Friedrich Hayek is here for The Use of Knowledge in Society and The Road to Serfdom. a central plan cannot gather the local knowledge that prices, imperfectly, already move",
+      "example": "For example, a head office that sets every local price from a spreadsheet is running the experiment he thought would fail."
+    }
+  },
+  {
+    "slug": "joseph-schumpeter",
+    "name": "Joseph Schumpeter",
+    "epithet": "Innovation as creative destruction",
+    "era": "1883–1950",
+    "region": "Vienna and Harvard",
+    "domains": [
+      "economics"
+    ],
+    "bio": "Joseph Schumpeter belongs in this library because of Capitalism, Socialism and Democracy. capitalism’s characteristic motion is not smooth equilibrium but the destruction of old ways of doing things by new ones",
+    "background": "1883–1950; Vienna and Harvard. The entry uses the published work as the authority and does not supply a famous sentence that the texts do not securely contain.",
+    "principles": [
+      "The centre of the work is capitalism’s characteristic motion is not smooth equilibrium but the destruction of old ways of doing things by new ones",
+      "A reading that skips Capitalism, Socialism and Democracy for a slogan has left the text."
+    ],
+    "achievements": [
+      "Made Capitalism, Socialism and Democracy a point later readers still have to answer.",
+      "Left a body of writing or a documented practice, not only a reputation."
+    ],
+    "failures": [
+      "The phrase ‘creative destruction’ is his, in that book’s chapter on the process. Popular use often drops the destruction, which is the part that hurts actual people."
+    ],
+    "contributions": "The contribution kept here is specific: capitalism’s characteristic motion is not smooth equilibrium but the destruction of old ways of doing things by new ones",
+    "quotations": [
+      {
+        "text": "The position associated with Joseph Schumpeter in Capitalism, Socialism and Democracy is that capitalism’s characteristic motion is not smooth equilibrium but the destruction of old ways of doing things by new ones",
+        "source": "Paraphrase of the project of Capitalism, Socialism and Democracy, not a verbatim quotation.",
+        "certainty": "not_applicable",
+        "quoteType": "paraphrase"
+      }
+    ],
+    "books": [
+      "Capitalism, Socialism and Democracy"
+    ],
+    "criticism": "The phrase ‘creative destruction’ is his, in that book’s chapter on the process. Popular use often drops the destruction, which is the part that hurts actual people.",
+    "modernLessons": "For example, celebrate a new product only after you have named the craft it makes unpayable.",
+    "sources": [
+      {
+        "label": "Capitalism, Socialism and Democracy",
+        "detail": "Primary or standard scholarly point of entry for Joseph Schumpeter. This library paraphrases; it does not invent lines."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Joseph Schumpeter is here for Capitalism, Socialism and Democracy. capitalism’s characteristic motion is not smooth equilibrium but the destruction of old ways of doing things by new ones",
+      "example": "For example, celebrate a new product only after you have named the craft it makes unpayable."
+    }
+  },
+  {
+    "slug": "max-weber",
+    "name": "Max Weber",
+    "epithet": "Vocation, bureaucracy, and the ethic that rode with capitalism",
+    "era": "1864–1920",
+    "region": "Germany",
+    "domains": [
+      "sociology",
+      "history"
+    ],
+    "bio": "Max Weber belongs in this library because of The Protestant Ethic and the essays on science and politics as vocations. modern authority is often bureaucratic rationality, and a calling can become an iron cage of means",
+    "background": "1864–1920; Germany. The entry uses the published work as the authority and does not supply a famous sentence that the texts do not securely contain.",
+    "principles": [
+      "The centre of the work is modern authority is often bureaucratic rationality, and a calling can become an iron cage of means",
+      "A reading that skips The Protestant Ethic and the essays on science and politics as vocations for a slogan has left the text."
+    ],
+    "achievements": [
+      "Made The Protestant Ethic and the essays on science and politics as vocations a point later readers still have to answer.",
+      "Left a body of writing or a documented practice, not only a reputation."
+    ],
+    "failures": [
+      "The Protestant Ethic is an argument about elective affinities, not a proof that Protestantism ’caused’ capitalism in a single step. Lecture sentences about politics as a vocation are easy to clip into cynicism."
+    ],
+    "contributions": "The contribution kept here is specific: modern authority is often bureaucratic rationality, and a calling can become an iron cage of means",
+    "quotations": [
+      {
+        "text": "The position associated with Max Weber in The Protestant Ethic and the essays on science and politics as vocations is that modern authority is often bureaucratic rationality, and a calling can become an iron cage of means",
+        "source": "Paraphrase of the project of The Protestant Ethic and the essays on science and politics as vocations, not a verbatim quotation.",
+        "certainty": "not_applicable",
+        "quoteType": "paraphrase"
+      }
+    ],
+    "books": [
+      "The Protestant Ethic and the essays on science and politics as vocations"
+    ],
+    "criticism": "The Protestant Ethic is an argument about elective affinities, not a proof that Protestantism ’caused’ capitalism in a single step. Lecture sentences about politics as a vocation are easy to clip into cynicism.",
+    "modernLessons": "For example, a process that was built to serve a purpose and now only serves the process is the cage he described.",
+    "sources": [
+      {
+        "label": "The Protestant Ethic and the essays on science and politics as vocations",
+        "detail": "Primary or standard scholarly point of entry for Max Weber. This library paraphrases; it does not invent lines."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Max Weber is here for The Protestant Ethic and the essays on science and politics as vocations. modern authority is often bureaucratic rationality, and a calling can become an iron cage of means",
+      "example": "For example, a process that was built to serve a purpose and now only serves the process is the cage he described."
+    }
+  }
+]

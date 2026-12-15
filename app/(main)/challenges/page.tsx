@@ -1,18 +1,19 @@
 import Link from "next/link";
 import { PageTitle, SearchForm } from "@/components/bits";
-import { Elsewhere, EmptySearch } from "@/components/search-form";
+import { Elsewhere, EmptySearch, MoreLink } from "@/components/search-form";
 import { LibraryNav } from "@/components/section-nav";
 import { requireUser } from "@/lib/guard";
-import { elsewhere, matchesQuery } from "@/lib/library-search";
+import { elsewhere, matchesQuery, visiblePage } from "@/lib/library-search";
 import { shelfHitCounts } from "@/lib/shelf-hits";
 import { listChallenges } from "@/lib/store";
 
 export const dynamic = "force-dynamic";
 
-export default async function ChallengesPage({ searchParams }: { searchParams: Promise<{ q?: string }> }) {
+export default async function ChallengesPage({ searchParams }: { searchParams: Promise<{ q?: string; page?: string }> }) {
   await requireUser();
-  const { q = "" } = await searchParams;
+  const { q = "", page } = await searchParams;
   const challenges = (await listChallenges()).filter((item) => matchesQuery([item.title, item.prompt, item.body, item.themes], q));
+  const view = visiblePage(challenges, page);
   const links = elsewhere("challenges", await shelfHitCounts(q), q);
   return (
     <div className="page">
@@ -24,7 +25,7 @@ export default async function ChallengesPage({ searchParams }: { searchParams: P
       <Elsewhere links={links} />
       <EmptySearch show={Boolean(q.trim()) && challenges.length === 0} />
       <div className="stack">
-        {challenges.map((item) => (
+        {view.items.map((item) => (
           <Link key={item.id} href={`/challenges/${item.slug}`} className="card">
             <p className="kicker">{item.kind === "case" ? "Case" : "Reflection"} · {item.cadence}</p>
             <h2>{item.title}</h2>
@@ -32,6 +33,7 @@ export default async function ChallengesPage({ searchParams }: { searchParams: P
           </Link>
         ))}
       </div>
+      <MoreLink shown={view.items.length} total={view.total} q={q} page={view.page} />
     </div>
   );
 }

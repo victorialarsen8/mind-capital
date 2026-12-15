@@ -1,0 +1,959 @@
+[
+  {
+    "slug": "base-rate",
+    "name": "Base rates",
+    "meaning": "A base rate is how often something happens in the relevant class, before you hear a vivid story about one case. The story feels like information. The class is the information you forget.",
+    "whyItMatters": "Without the base rate, a dramatic anecdote outvotes a dull frequency, and plans are built on the anecdote.",
+    "whenToUse": "Use it when a single success or scandal is being asked to stand for a whole activity.",
+    "whenMisleading": "It misleads when the class is wrong. A base rate from another country or decade can be a confident irrelevance.",
+    "businessExample": "A founder who cites one unicorn and ignores how many firms in that cohort died is discarding the base rate. The dead firms are the class.",
+    "personalExample": "For example, one colleague who thrived without sleep is a story. The base rate of errors after short nights is the class.",
+    "exercisePrompt": "Apply Base rates to one decision you are avoiding.",
+    "exerciseSteps": [
+      "Write the decision in one sentence.",
+      "Name the one fact that would change it.",
+      "Say what you will do this week if that fact is true."
+    ],
+    "sources": [
+      {
+        "label": "Base rates",
+        "detail": "Original explanation for this library. The idea is standard in the field named in the entry; the wording is not taken from a textbook."
+      }
+    ],
+    "relatedSlugs": [
+      "confirmation-bias"
+    ],
+    "plainWords": {
+      "meaning": "A base rate is how often something happens in the relevant class, before you hear a vivid story about one case. The story feels like information. The class is the information you forget.",
+      "example": "For example, one colleague who thrived without sleep is a story. The base rate of errors after short nights is the class."
+    }
+  },
+  {
+    "slug": "regression-to-the-mean",
+    "name": "Regression to the mean",
+    "meaning": "Extreme performances tend to be followed by less extreme ones, because luck and noise do not repeat on command. Punishment and praise often get the credit for a return that statistics would have produced.",
+    "whyItMatters": "Managers 'learn' that yelling works because the bad week is followed by a normal week. The yelling rode along.",
+    "whenToUse": "Use it after a record quarter, a terrible month, or a star hire's first ninety days.",
+    "whenMisleading": "It is not a law that excellence fades. Skill is real. The point is not to give noise the credit.",
+    "businessExample": "A sales team punished after its worst month 'improves' and the punishment is canonised. Much of the improvement was regression.",
+    "personalExample": "For example, a child scolded after a terrible test often does better next time even when the scolding taught nothing.",
+    "exercisePrompt": "Apply Regression to the mean to one decision you are avoiding.",
+    "exerciseSteps": [
+      "Write the decision in one sentence.",
+      "Name the one fact that would change it.",
+      "Say what you will do this week if that fact is true."
+    ],
+    "sources": [
+      {
+        "label": "Regression to the mean",
+        "detail": "Original explanation for this library. The idea is standard in the field named in the entry; the wording is not taken from a textbook."
+      }
+    ],
+    "relatedSlugs": [
+      "base-rate"
+    ],
+    "plainWords": {
+      "meaning": "Extreme performances tend to be followed by less extreme ones, because luck and noise do not repeat on command. Punishment and praise often get the credit for a return that statistics would have produced.",
+      "example": "For example, a child scolded after a terrible test often does better next time even when the scolding taught nothing."
+    }
+  },
+  {
+    "slug": "availability",
+    "name": "Availability",
+    "meaning": "People judge how likely something is by how easily examples come to mind. Recent, vivid, and storied events are easy. Quiet frequencies are not.",
+    "whyItMatters": "Budgets and fears follow the news, not the table. The available risk crowds out the larger dull one.",
+    "whenToUse": "Use it when last week's incident is about to rewrite a policy.",
+    "whenMisleading": "Experts' availability is skewed too. Ease of recall is not only a novice's flaw.",
+    "businessExample": "A security policy rewritten after one spectacular breach, while the common leak is still an unlocked laptop, is availability at work.",
+    "personalExample": "For example, a disease you saw on a screen this morning will feel likelier than a duller risk the table ranks higher.",
+    "exercisePrompt": "Apply Availability to one decision you are avoiding.",
+    "exerciseSteps": [
+      "Write the decision in one sentence.",
+      "Name the one fact that would change it.",
+      "Say what you will do this week if that fact is true."
+    ],
+    "sources": [
+      {
+        "label": "Availability",
+        "detail": "Original explanation for this library. The idea is standard in the field named in the entry; the wording is not taken from a textbook."
+      }
+    ],
+    "relatedSlugs": [
+      "base-rate"
+    ],
+    "plainWords": {
+      "meaning": "People judge how likely something is by how easily examples come to mind. Recent, vivid, and storied events are easy. Quiet frequencies are not.",
+      "example": "For example, a disease you saw on a screen this morning will feel likelier than a duller risk the table ranks higher."
+    }
+  },
+  {
+    "slug": "anchoring",
+    "name": "Anchoring",
+    "meaning": "A number mentioned early, even an irrelevant one, pulls later estimates toward it. Negotiation and forecasts are full of anchors people deny using.",
+    "whyItMatters": "The first figure in the room becomes the geography of the argument. Walking away from it takes an explicit effort.",
+    "whenToUse": "Use it when a price, a deadline, or a headcount appeared before the analysis.",
+    "whenMisleading": "Not every first number is a trick. Some are real costs. The discipline is to notice the pull, not to ignore data.",
+    "businessExample": "A board pack that opens with last year's target makes every alternative look like a deviation. The target is the anchor.",
+    "personalExample": "For example, the first salary named in a hiring conversation changes the rest of the bargaining even if everyone calls it tentative.",
+    "exercisePrompt": "Apply Anchoring to one decision you are avoiding.",
+    "exerciseSteps": [
+      "Write the decision in one sentence.",
+      "Name the one fact that would change it.",
+      "Say what you will do this week if that fact is true."
+    ],
+    "sources": [
+      {
+        "label": "Anchoring",
+        "detail": "Original explanation for this library. The idea is standard in the field named in the entry; the wording is not taken from a textbook."
+      }
+    ],
+    "relatedSlugs": [
+      "availability"
+    ],
+    "plainWords": {
+      "meaning": "A number mentioned early, even an irrelevant one, pulls later estimates toward it. Negotiation and forecasts are full of anchors people deny using.",
+      "example": "For example, the first salary named in a hiring conversation changes the rest of the bargaining even if everyone calls it tentative."
+    }
+  },
+  {
+    "slug": "map-and-territory",
+    "name": "Map and territory",
+    "meaning": "A model, a metric, or an org chart is a map. The work is the territory. Confusing them is how a green dashboard coexists with a broken product.",
+    "whyItMatters": "People manage the measure because the measure is what they can see. The territory sends the bill later.",
+    "whenToUse": "Use it when a report is being treated as the thing it reports.",
+    "whenMisleading": "Maps are necessary. The error is worship, not drawing.",
+    "businessExample": "A store whose inventory system says the shelf is full, while the shelf is empty, is living the distinction.",
+    "personalExample": "For example, a fitness app that congratulates a step count while you feel worse has updated the map.",
+    "exercisePrompt": "Apply Map and territory to one decision you are avoiding.",
+    "exerciseSteps": [
+      "Write the decision in one sentence.",
+      "Name the one fact that would change it.",
+      "Say what you will do this week if that fact is true."
+    ],
+    "sources": [
+      {
+        "label": "Map and territory",
+        "detail": "Original explanation for this library. The idea is standard in the field named in the entry; the wording is not taken from a textbook."
+      }
+    ],
+    "relatedSlugs": [
+      "systems-thinking"
+    ],
+    "plainWords": {
+      "meaning": "A model, a metric, or an org chart is a map. The work is the territory. Confusing them is how a green dashboard coexists with a broken product.",
+      "example": "For example, a fitness app that congratulates a step count while you feel worse has updated the map."
+    }
+  },
+  {
+    "slug": "chestertons-fence",
+    "name": "Chesterton's fence",
+    "meaning": "Do not tear down a fence until you know why it was put up. The reformer's first job is the reason, not the demolition. G. K. Chesterton stated the image in a book about his era's reformers.",
+    "whyItMatters": "Institutions accumulate constraints that look pointless and sometimes prevent a repeat of an old disaster.",
+    "whenToUse": "Use it before you delete a control, a form, or a ritual everyone calls bureaucracy.",
+    "whenMisleading": "It becomes an excuse to keep every fence, including the ones built for a world that ended. Knowing the reason includes knowing the reason has expired.",
+    "businessExample": "A startup deletes a compliance check as friction and rediscovers, in public, why the check existed.",
+    "personalExample": "For example, a family recipe you 'simplify' by dropping a step may drop the step that kept the dish from collapsing.",
+    "exercisePrompt": "Apply Chesterton's fence to one decision you are avoiding.",
+    "exerciseSteps": [
+      "Write the decision in one sentence.",
+      "Name the one fact that would change it.",
+      "Say what you will do this week if that fact is true."
+    ],
+    "sources": [
+      {
+        "label": "Chesterton's fence",
+        "detail": "Original explanation for this library. The idea is standard in the field named in the entry; the wording is not taken from a textbook."
+      }
+    ],
+    "relatedSlugs": [
+      "inversion"
+    ],
+    "plainWords": {
+      "meaning": "Do not tear down a fence until you know why it was put up. The reformer's first job is the reason, not the demolition. G. K. Chesterton stated the image in a book about his era's reformers.",
+      "example": "For example, a family recipe you 'simplify' by dropping a step may drop the step that kept the dish from collapsing."
+    }
+  },
+  {
+    "slug": "goodharts-law",
+    "name": "Goodhart's law",
+    "meaning": "When a measure becomes a target, it stops being a good measure. Charles Goodhart said a version about monetary statistics. The wider point is Marilyn Strathern's tidy formulation of a known managerial fact.",
+    "whyItMatters": "People optimise the number. The purpose the number was proxying gets left behind.",
+    "whenToUse": "Use it whenever a bonus, a ranking, or a dashboard is about to be the job.",
+    "whenMisleading": "Not every target corrupts. A measure can stay honest if people can still see the work. The law is a warning, not a ban on counting.",
+    "businessExample": "A hospital targeted on waiting times finds ways to stop the clock without treating the patient. The number improves.",
+    "personalExample": "For example, a reading goal measured in pages invites skimming. The pages were a proxy for attention.",
+    "exercisePrompt": "Apply Goodhart's law to one decision you are avoiding.",
+    "exerciseSteps": [
+      "Write the decision in one sentence.",
+      "Name the one fact that would change it.",
+      "Say what you will do this week if that fact is true."
+    ],
+    "sources": [
+      {
+        "label": "Goodhart's law",
+        "detail": "Original explanation for this library. The idea is standard in the field named in the entry; the wording is not taken from a textbook."
+      }
+    ],
+    "relatedSlugs": [
+      "map-and-territory"
+    ],
+    "plainWords": {
+      "meaning": "When a measure becomes a target, it stops being a good measure. Charles Goodhart said a version about monetary statistics. The wider point is Marilyn Strathern's tidy formulation of a known managerial fact.",
+      "example": "For example, a reading goal measured in pages invites skimming. The pages were a proxy for attention."
+    }
+  },
+  {
+    "slug": "principal-agent",
+    "name": "Principal and agent",
+    "meaning": "When someone (the agent) acts for someone else (the principal), their information and their incentives differ. The gap is not a moral surprise. It is the structure.",
+    "whyItMatters": "Contracts, audits, and culture are all attempts to live with that gap. Pretending it is only a character problem produces sermons.",
+    "whenToUse": "Use it in any delegation: boards and executives, owners and managers, clients and advisers.",
+    "whenMisleading": "It can become cynical, as if no agent ever shares an aim. Some do. The model says not to rely on that as the only control.",
+    "businessExample": "An adviser paid for the transaction, not for the outcome the client lives with, is the textbook gap.",
+    "personalExample": "For example, a contractor paid to finish, not to make it maintainable, will finish.",
+    "exercisePrompt": "Apply Principal and agent to one decision you are avoiding.",
+    "exerciseSteps": [
+      "Write the decision in one sentence.",
+      "Name the one fact that would change it.",
+      "Say what you will do this week if that fact is true."
+    ],
+    "sources": [
+      {
+        "label": "Principal and agent",
+        "detail": "Original explanation for this library. The idea is standard in the field named in the entry; the wording is not taken from a textbook."
+      }
+    ],
+    "relatedSlugs": [
+      "goodharts-law"
+    ],
+    "plainWords": {
+      "meaning": "When someone (the agent) acts for someone else (the principal), their information and their incentives differ. The gap is not a moral surprise. It is the structure.",
+      "example": "For example, a contractor paid to finish, not to make it maintainable, will finish."
+    }
+  },
+  {
+    "slug": "comparative-advantage",
+    "name": "Comparative advantage",
+    "meaning": "Even if one party is better at everything, both can gain by specialising where the opportunity cost is lower. Ricardo's point is about relative cost, not absolute talent.",
+    "whyItMatters": "Teams waste the strongest person on tasks others could do, because absolute advantage feels like the only fact.",
+    "whenToUse": "Use it when you assign work by who is 'best' rather than by what each person's hour displaces.",
+    "whenMisleading": "It assumes trade is possible and ignores power. A 'comparative advantage' in unpleasant work can be a hierarchy wearing economics.",
+    "businessExample": "A founder who insists on approving every design because she is better at it traps the company at her calendar.",
+    "personalExample": "For example, the best cook in the house should not also be the only person allowed to take out the rubbish if that hour is the scarce one.",
+    "exercisePrompt": "Apply Comparative advantage to one decision you are avoiding.",
+    "exerciseSteps": [
+      "Write the decision in one sentence.",
+      "Name the one fact that would change it.",
+      "Say what you will do this week if that fact is true."
+    ],
+    "sources": [
+      {
+        "label": "Comparative advantage",
+        "detail": "Original explanation for this library. The idea is standard in the field named in the entry; the wording is not taken from a textbook."
+      }
+    ],
+    "relatedSlugs": [
+      "opportunity-cost"
+    ],
+    "plainWords": {
+      "meaning": "Even if one party is better at everything, both can gain by specialising where the opportunity cost is lower. Ricardo's point is about relative cost, not absolute talent.",
+      "example": "For example, the best cook in the house should not also be the only person allowed to take out the rubbish if that hour is the scarce one."
+    }
+  },
+  {
+    "slug": "creative-destruction",
+    "name": "Creative destruction",
+    "meaning": "New methods destroy old ones. Schumpeter's phrase names a motion, not a celebration. The destruction is borne by people who did the old thing well.",
+    "whyItMatters": "Strategy that loves the creative half and files the destruction under 'change management' has not used the idea.",
+    "whenToUse": "Use it when a new product is being praised and nobody has named who loses the old income.",
+    "whenMisleading": "It is not a reason to be casual about the people displaced. The description is not a permission.",
+    "businessExample": "A platform that makes a high-street service unnecessary has not 'added value' until the lost service is counted.",
+    "personalExample": "For example, a new tool that saves the firm an hour and deletes an apprentice's job has done both halves.",
+    "exercisePrompt": "Apply Creative destruction to one decision you are avoiding.",
+    "exerciseSteps": [
+      "Write the decision in one sentence.",
+      "Name the one fact that would change it.",
+      "Say what you will do this week if that fact is true."
+    ],
+    "sources": [
+      {
+        "label": "Creative destruction",
+        "detail": "Original explanation for this library. The idea is standard in the field named in the entry; the wording is not taken from a textbook."
+      }
+    ],
+    "relatedSlugs": [
+      "second-order-thinking"
+    ],
+    "plainWords": {
+      "meaning": "New methods destroy old ones. Schumpeter's phrase names a motion, not a celebration. The destruction is borne by people who did the old thing well.",
+      "example": "For example, a new tool that saves the firm an hour and deletes an apprentice's job has done both halves."
+    }
+  },
+  {
+    "slug": "diminishing-returns",
+    "name": "Diminishing returns",
+    "meaning": "After a point, each extra unit of input adds less output. The tenth hour, the tenth hire, and the tenth feature are not the first.",
+    "whyItMatters": "Plans that extrapolate the early slope forever promise a curve the work will not deliver.",
+    "whenToUse": "Use it when someone wants to double a budget because the first slice worked.",
+    "whenMisleading": "Some activities have increasing returns for a while: networks, learning. The model is a caution, not a universal tax.",
+    "businessExample": "A marketing channel that converted cheaply at small scale gets expensive as it is forced to reach people who were never the audience.",
+    "personalExample": "For example, the fifth hour of practice in a day often buys less skill than the first, and more resentment.",
+    "exercisePrompt": "Apply Diminishing returns to one decision you are avoiding.",
+    "exerciseSteps": [
+      "Write the decision in one sentence.",
+      "Name the one fact that would change it.",
+      "Say what you will do this week if that fact is true."
+    ],
+    "sources": [
+      {
+        "label": "Diminishing returns",
+        "detail": "Original explanation for this library. The idea is standard in the field named in the entry; the wording is not taken from a textbook."
+      }
+    ],
+    "relatedSlugs": [
+      "pareto"
+    ],
+    "plainWords": {
+      "meaning": "After a point, each extra unit of input adds less output. The tenth hour, the tenth hire, and the tenth feature are not the first.",
+      "example": "For example, the fifth hour of practice in a day often buys less skill than the first, and more resentment."
+    }
+  },
+  {
+    "slug": "economies-of-scale",
+    "name": "Economies of scale",
+    "meaning": "Some costs fall per unit as volume rises, because a fixed expense is spread. Scale is a real advantage and a real excuse.",
+    "whyItMatters": "Firms chase volume to 'get scale' and arrive with a larger version of a bad process.",
+    "whenToUse": "Use it when a fixed cost, a factory, or a platform truly dominates the economics.",
+    "whenMisleading": "It misleads when variable costs, complexity, or regulation rise with size. Big is not automatically cheap.",
+    "businessExample": "A software platform can spread a codebase. A services firm that adds clients by adding bespoke work often does not.",
+    "personalExample": "For example, cooking for eight can be cheaper per person than cooking for two, until the kitchen and the washing up erase the gain.",
+    "exercisePrompt": "Apply Economies of scale to one decision you are avoiding.",
+    "exerciseSteps": [
+      "Write the decision in one sentence.",
+      "Name the one fact that would change it.",
+      "Say what you will do this week if that fact is true."
+    ],
+    "sources": [
+      {
+        "label": "Economies of scale",
+        "detail": "Original explanation for this library. The idea is standard in the field named in the entry; the wording is not taken from a textbook."
+      }
+    ],
+    "relatedSlugs": [
+      "diminishing-returns"
+    ],
+    "plainWords": {
+      "meaning": "Some costs fall per unit as volume rises, because a fixed expense is spread. Scale is a real advantage and a real excuse.",
+      "example": "For example, cooking for eight can be cheaper per person than cooking for two, until the kitchen and the washing up erase the gain."
+    }
+  },
+  {
+    "slug": "switching-costs",
+    "name": "Switching costs",
+    "meaning": "The cost of leaving — learning, data, contracts, habit — can matter more than the price of staying. Lock-in is often designed.",
+    "whyItMatters": "A cheap first year is not the price. The price includes the pain of moving later.",
+    "whenToUse": "Use it when you adopt a tool, a supplier, or a city.",
+    "whenMisleading": "High switching costs can protect a customer from churn they would regret. Not every friction is a trap.",
+    "businessExample": "A company that stores your history in a format only its software reads has set the switching cost on purpose.",
+    "personalExample": "For example, a bank you dislike keeps you because moving the payments is a weekend you will not spend.",
+    "exercisePrompt": "Apply Switching costs to one decision you are avoiding.",
+    "exerciseSteps": [
+      "Write the decision in one sentence.",
+      "Name the one fact that would change it.",
+      "Say what you will do this week if that fact is true."
+    ],
+    "sources": [
+      {
+        "label": "Switching costs",
+        "detail": "Original explanation for this library. The idea is standard in the field named in the entry; the wording is not taken from a textbook."
+      }
+    ],
+    "relatedSlugs": [
+      "opportunity-cost"
+    ],
+    "plainWords": {
+      "meaning": "The cost of leaving — learning, data, contracts, habit — can matter more than the price of staying. Lock-in is often designed.",
+      "example": "For example, a bank you dislike keeps you because moving the payments is a weekend you will not spend."
+    }
+  },
+  {
+    "slug": "path-dependence",
+    "name": "Path dependence",
+    "meaning": "Early choices constrain later ones, even when a better design is now obvious. The QWERTY story is debated in its details; the general fact of lock-in is not.",
+    "whyItMatters": "Standards, cities, and careers keep a shape that was reasonable once and is now only familiar.",
+    "whenToUse": "Use it when a legacy system is defended only as 'how we have always done it'.",
+    "whenMisleading": "Not every path is a trap. Some early choices were good. The question is whether the reason is still alive.",
+    "businessExample": "A data model chosen in a weekend becomes the shape of ten years of reports. Changing it looks like a science project.",
+    "personalExample": "For example, a degree chosen at eighteen still frames a person at forty who no longer wants the work.",
+    "exercisePrompt": "Apply Path dependence to one decision you are avoiding.",
+    "exerciseSteps": [
+      "Write the decision in one sentence.",
+      "Name the one fact that would change it.",
+      "Say what you will do this week if that fact is true."
+    ],
+    "sources": [
+      {
+        "label": "Path dependence",
+        "detail": "Original explanation for this library. The idea is standard in the field named in the entry; the wording is not taken from a textbook."
+      }
+    ],
+    "relatedSlugs": [
+      "switching-costs"
+    ],
+    "plainWords": {
+      "meaning": "Early choices constrain later ones, even when a better design is now obvious. The QWERTY story is debated in its details; the general fact of lock-in is not.",
+      "example": "For example, a degree chosen at eighteen still frames a person at forty who no longer wants the work."
+    }
+  },
+  {
+    "slug": "legibility",
+    "name": "Legibility",
+    "meaning": "States and firms simplify a messy reality so they can count and control it. James C. Scott argued that the simplification often destroys the local knowledge that made the thing work.",
+    "whyItMatters": "A clear org chart can be a violent abstraction. What it cannot see, it tends to abolish.",
+    "whenToUse": "Use it when a cleanup, a census, or a standard is about to replace a practice people cannot fully explain.",
+    "whenMisleading": "Illegibility can also hide abuse. Not every local tangle deserves protection.",
+    "businessExample": "A forestry plan that replaces a mixed wood with one measurable species gains a spreadsheet and loses a forest. Scott's Seeing Like a State is the extended argument.",
+    "personalExample": "For example, a performance form that cannot represent care work will eventually redesign the job so the form fits.",
+    "exercisePrompt": "Apply Legibility to one decision you are avoiding.",
+    "exerciseSteps": [
+      "Write the decision in one sentence.",
+      "Name the one fact that would change it.",
+      "Say what you will do this week if that fact is true."
+    ],
+    "sources": [
+      {
+        "label": "Legibility",
+        "detail": "Original explanation for this library. The idea is standard in the field named in the entry; the wording is not taken from a textbook."
+      }
+    ],
+    "relatedSlugs": [
+      "map-and-territory"
+    ],
+    "plainWords": {
+      "meaning": "States and firms simplify a messy reality so they can count and control it. James C. Scott argued that the simplification often destroys the local knowledge that made the thing work.",
+      "example": "For example, a performance form that cannot represent care work will eventually redesign the job so the form fits."
+    }
+  },
+  {
+    "slug": "expected-value",
+    "name": "Expected value",
+    "meaning": "Multiply outcomes by their probabilities and add. A bet with a good story and a bad expected value is still a bad bet. The arithmetic does not capture everything that matters, and it captures more than mood does.",
+    "whyItMatters": "Decisions framed as 'possible upside' without the probability are advertisements.",
+    "whenToUse": "Use it when a proposal is all upside in the telling.",
+    "whenMisleading": "It misleads when the probabilities are fake, the downside is ruin, or the thing at stake is not the sort of good you should price.",
+    "businessExample": "A contract with a small chance of a huge win and a large chance of a quiet loss can have a negative expected value that the pitch never computes.",
+    "personalExample": "For example, a lottery ticket's feeling is not its expected value. The feeling is real. The value is still the calculation.",
+    "exercisePrompt": "Apply Expected value to one decision you are avoiding.",
+    "exerciseSteps": [
+      "Write the decision in one sentence.",
+      "Name the one fact that would change it.",
+      "Say what you will do this week if that fact is true."
+    ],
+    "sources": [
+      {
+        "label": "Expected value",
+        "detail": "Original explanation for this library. The idea is standard in the field named in the entry; the wording is not taken from a textbook."
+      }
+    ],
+    "relatedSlugs": [
+      "asymmetric-risk"
+    ],
+    "plainWords": {
+      "meaning": "Multiply outcomes by their probabilities and add. A bet with a good story and a bad expected value is still a bad bet. The arithmetic does not capture everything that matters, and it captures more than mood does.",
+      "example": "For example, a lottery ticket's feeling is not its expected value. The feeling is real. The value is still the calculation."
+    }
+  },
+  {
+    "slug": "bayesian-updating",
+    "name": "Bayesian updating",
+    "meaning": "Start with a prior, and move it in proportion to how surprising the new evidence is. Strong views require strong evidence. Weak evidence should move you a little.",
+    "whyItMatters": "People either ignore news that hurts a cherished view or swing wildly at a single headline. Updating is the middle art.",
+    "whenToUse": "Use it when a fact arrives and the room wants either denial or conversion.",
+    "whenMisleading": "A prior can be prejudice. Updating a bad prior slowly is not virtue. Say what the prior was.",
+    "businessExample": "A product team that treats every user interview as proof, or as nothing, has refused the proportion.",
+    "personalExample": "For example, one friend's bad meal should move your view of a restaurant a little, not to zero and not to certainty.",
+    "exercisePrompt": "Apply Bayesian updating to one decision you are avoiding.",
+    "exerciseSteps": [
+      "Write the decision in one sentence.",
+      "Name the one fact that would change it.",
+      "Say what you will do this week if that fact is true."
+    ],
+    "sources": [
+      {
+        "label": "Bayesian updating",
+        "detail": "Original explanation for this library. The idea is standard in the field named in the entry; the wording is not taken from a textbook."
+      }
+    ],
+    "relatedSlugs": [
+      "expected-value"
+    ],
+    "plainWords": {
+      "meaning": "Start with a prior, and move it in proportion to how surprising the new evidence is. Strong views require strong evidence. Weak evidence should move you a little.",
+      "example": "For example, one friend's bad meal should move your view of a restaurant a little, not to zero and not to certainty."
+    }
+  },
+  {
+    "slug": "pre-mortem",
+    "name": "Pre-mortem",
+    "meaning": "Imagine the project has already failed, and write the history. Gary Klein described the exercise as a way to surface risks that optimism suppresses.",
+    "whyItMatters": "A post-mortem is polite about a corpse. A pre-mortem still has time to change the plan.",
+    "whenToUse": "Use it before a launch, a hire of a star, or a merger.",
+    "whenMisleading": "It can become theatre if the same optimists write a playful failure they do not believe. The exercise needs permission to be bleak.",
+    "businessExample": "A launch team that writes 'the regulator said no because we never asked' has found a task, not a mood.",
+    "personalExample": "For example, imagine the move to a new city has gone badly, and list the reasons. One of them is probably already visible.",
+    "exercisePrompt": "Apply Pre-mortem to one decision you are avoiding.",
+    "exerciseSteps": [
+      "Write the decision in one sentence.",
+      "Name the one fact that would change it.",
+      "Say what you will do this week if that fact is true."
+    ],
+    "sources": [
+      {
+        "label": "Pre-mortem",
+        "detail": "Original explanation for this library. The idea is standard in the field named in the entry; the wording is not taken from a textbook."
+      }
+    ],
+    "relatedSlugs": [
+      "inversion"
+    ],
+    "plainWords": {
+      "meaning": "Imagine the project has already failed, and write the history. Gary Klein described the exercise as a way to surface risks that optimism suppresses.",
+      "example": "For example, imagine the move to a new city has gone badly, and list the reasons. One of them is probably already visible."
+    }
+  },
+  {
+    "slug": "via-negativa",
+    "name": "Via negativa",
+    "meaning": "Improvement often comes from removing a harm rather than adding a feature. The theological phrase means speaking of what something is not. In decisions it means: stop the thing that makes it worse.",
+    "whyItMatters": "Addition is visible and gets credit. Subtraction is quiet and gets forgotten.",
+    "whenToUse": "Use it when a system is already complicated and every proposal is a new layer.",
+    "whenMisleading": "Removal can be an excuse for neglect. Some goods have to be built. The bias corrected is toward addition, not a cult of emptiness.",
+    "businessExample": "A product with twelve half-used features gets better when three are deleted and the rest can be understood.",
+    "personalExample": "For example, a week improves more by cancelling one standing meeting than by adding a wellness app.",
+    "exercisePrompt": "Apply Via negativa to one decision you are avoiding.",
+    "exerciseSteps": [
+      "Write the decision in one sentence.",
+      "Name the one fact that would change it.",
+      "Say what you will do this week if that fact is true."
+    ],
+    "sources": [
+      {
+        "label": "Via negativa",
+        "detail": "Original explanation for this library. The idea is standard in the field named in the entry; the wording is not taken from a textbook."
+      }
+    ],
+    "relatedSlugs": [
+      "inversion"
+    ],
+    "plainWords": {
+      "meaning": "Improvement often comes from removing a harm rather than adding a feature. The theological phrase means speaking of what something is not. In decisions it means: stop the thing that makes it worse.",
+      "example": "For example, a week improves more by cancelling one standing meeting than by adding a wellness app."
+    }
+  },
+  {
+    "slug": "barbell",
+    "name": "Barbell",
+    "meaning": "Combine extreme safety with small, capped bets on upside, and avoid the mediocre middle that feels prudent and is exposed. Taleb popularised the image. The image is not a portfolio product.",
+    "whyItMatters": "The middle is where people hide: a bit of leverage, a bit of yield, a bit of risk they have not named.",
+    "whenToUse": "Use it when a 'balanced' plan is actually a moderate exposure to ruin.",
+    "whenMisleading": "It misleads if the 'safe' side is not safe, or if the risky side is not truly capped. A barbell of two gambles is just two gambles.",
+    "businessExample": "Cash plus a small portfolio of options is the picture. A portfolio of medium-risk bonds that all fail together is the false middle.",
+    "personalExample": "For example, a career with a reliable skill and a small public experiment is a barbell. A single client who pays well and can vanish is not.",
+    "exercisePrompt": "Apply Barbell to one decision you are avoiding.",
+    "exerciseSteps": [
+      "Write the decision in one sentence.",
+      "Name the one fact that would change it.",
+      "Say what you will do this week if that fact is true."
+    ],
+    "sources": [
+      {
+        "label": "Barbell",
+        "detail": "Original explanation for this library. The idea is standard in the field named in the entry; the wording is not taken from a textbook."
+      }
+    ],
+    "relatedSlugs": [
+      "asymmetric-risk"
+    ],
+    "plainWords": {
+      "meaning": "Combine extreme safety with small, capped bets on upside, and avoid the mediocre middle that feels prudent and is exposed. Taleb popularised the image. The image is not a portfolio product.",
+      "example": "For example, a career with a reliable skill and a small public experiment is a barbell. A single client who pays well and can vanish is not."
+    }
+  },
+  {
+    "slug": "fat-tails",
+    "name": "Fat tails",
+    "meaning": "Some distributions produce huge moves more often than a normal curve allows. Finance, wars, and pandemics are not well behaved. A model that assumes thin tails will call the crisis impossible until it happens.",
+    "whyItMatters": "Risk reports that say 'this should occur once in ten thousand years' have often assumed the wrong curve.",
+    "whenToUse": "Use it when a plan's safety depends on extremes being vanishingly rare.",
+    "whenMisleading": "Seeing fat tails everywhere can become an excuse never to use a simple average where the average is fine.",
+    "businessExample": "A trading desk hedged for ordinary days and naked to a gap is a thin-tail fantasy.",
+    "personalExample": "For example, a household budget with no slack assumes the expensive month is rare. Some years are made of expensive months.",
+    "exercisePrompt": "Apply Fat tails to one decision you are avoiding.",
+    "exerciseSteps": [
+      "Write the decision in one sentence.",
+      "Name the one fact that would change it.",
+      "Say what you will do this week if that fact is true."
+    ],
+    "sources": [
+      {
+        "label": "Fat tails",
+        "detail": "Original explanation for this library. The idea is standard in the field named in the entry; the wording is not taken from a textbook."
+      }
+    ],
+    "relatedSlugs": [
+      "barbell"
+    ],
+    "plainWords": {
+      "meaning": "Some distributions produce huge moves more often than a normal curve allows. Finance, wars, and pandemics are not well behaved. A model that assumes thin tails will call the crisis impossible until it happens.",
+      "example": "For example, a household budget with no slack assumes the expensive month is rare. Some years are made of expensive months."
+    }
+  },
+  {
+    "slug": "local-optimum",
+    "name": "Local optimum",
+    "meaning": "A small improvement can trap you on a hill that is not the highest hill. Getting to a better design may require a step that looks worse first.",
+    "whyItMatters": "Teams polish a local process and call it excellence. The neighbouring redesign looks like a decline from here.",
+    "whenToUse": "Use it when every incremental test says 'stay' and a larger change is being refused as risky.",
+    "whenMisleading": "Not every valley is worth crossing. Some local hills are the best available. The model only says the next step is not a global proof.",
+    "businessExample": "A product optimised for an old browser can win every A/B test against a rewrite and still be on the wrong hill.",
+    "personalExample": "For example, a commute you have perfected can hide that a different job would remove the commute.",
+    "exercisePrompt": "Apply Local optimum to one decision you are avoiding.",
+    "exerciseSteps": [
+      "Write the decision in one sentence.",
+      "Name the one fact that would change it.",
+      "Say what you will do this week if that fact is true."
+    ],
+    "sources": [
+      {
+        "label": "Local optimum",
+        "detail": "Original explanation for this library. The idea is standard in the field named in the entry; the wording is not taken from a textbook."
+      }
+    ],
+    "relatedSlugs": [
+      "path-dependence"
+    ],
+    "plainWords": {
+      "meaning": "A small improvement can trap you on a hill that is not the highest hill. Getting to a better design may require a step that looks worse first.",
+      "example": "For example, a commute you have perfected can hide that a different job would remove the commute."
+    }
+  },
+  {
+    "slug": "revealed-preference",
+    "name": "Revealed preference",
+    "meaning": "Watch what people give up, not what they say they value. The choice under constraint is the evidence. Samuelson gave the idea a formal life. The everyday version is older: behaviour is a vote.",
+    "whyItMatters": "Surveys and strategy offsites collect stated values. Calendars and budgets reveal them.",
+    "whenToUse": "Use it when a stated priority has no time or money attached.",
+    "whenMisleading": "People choose under pressure, ignorance, and addiction. Revealed preference is not a moral blank cheque. It is evidence, not a blessing.",
+    "businessExample": "A company that says safety is first and schedules maintenance last has revealed the order.",
+    "personalExample": "For example, a person who says family is first and never misses a status meeting has published a ranking.",
+    "exercisePrompt": "Apply Revealed preference to one decision you are avoiding.",
+    "exerciseSteps": [
+      "Write the decision in one sentence.",
+      "Name the one fact that would change it.",
+      "Say what you will do this week if that fact is true."
+    ],
+    "sources": [
+      {
+        "label": "Revealed preference",
+        "detail": "Original explanation for this library. The idea is standard in the field named in the entry; the wording is not taken from a textbook."
+      }
+    ],
+    "relatedSlugs": [
+      "map-and-territory"
+    ],
+    "plainWords": {
+      "meaning": "Watch what people give up, not what they say they value. The choice under constraint is the evidence. Samuelson gave the idea a formal life. The everyday version is older: behaviour is a vote.",
+      "example": "For example, a person who says family is first and never misses a status meeting has published a ranking."
+    }
+  },
+  {
+    "slug": "critical-mass",
+    "name": "Critical mass",
+    "meaning": "Some systems do little until they have enough participants, then change behaviour. The image comes from physics and is only a metaphor in social life. The useful part is the threshold.",
+    "whyItMatters": "A network, a standard, or a room can look dead and then, past a threshold, look inevitable. Linear plans miss the bend.",
+    "whenToUse": "Use it when early emptiness is being read as final failure, or when early buzz is being read as success.",
+    "whenMisleading": "Not everything has a threshold. Some efforts scale smoothly. Inventing a critical mass to excuse a failure to start is a misuse.",
+    "businessExample": "A marketplace with a handful of listings does not behave like a small version of a full one. It behaves like a different product.",
+    "personalExample": "For example, a weekly gathering with three people is not a small party. It is a different kind of meeting.",
+    "exercisePrompt": "Apply Critical mass to one decision you are avoiding.",
+    "exerciseSteps": [
+      "Write the decision in one sentence.",
+      "Name the one fact that would change it.",
+      "Say what you will do this week if that fact is true."
+    ],
+    "sources": [
+      {
+        "label": "Critical mass",
+        "detail": "Original explanation for this library. The idea is standard in the field named in the entry; the wording is not taken from a textbook."
+      }
+    ],
+    "relatedSlugs": [
+      "network-effects"
+    ],
+    "plainWords": {
+      "meaning": "Some systems do little until they have enough participants, then change behaviour. The image comes from physics and is only a metaphor in social life. The useful part is the threshold.",
+      "example": "For example, a weekly gathering with three people is not a small party. It is a different kind of meeting."
+    }
+  },
+  {
+    "slug": "bottleneck",
+    "name": "Bottleneck",
+    "meaning": "A system's pace is set by its slowest necessary step. Speeding up anything else builds a queue. Goldratt taught this to managers through a novel. The fact is older than the novel.",
+    "whyItMatters": "Local efficiency at a non-bottleneck is vanity. The pile in front of the slow step is the truth.",
+    "whenToUse": "Use it when a team is busy and the output is late.",
+    "whenMisleading": "Optimising only the bottleneck and starving maintenance creates the next bottleneck. The model is not a permission to ignore everything else forever.",
+    "businessExample": "A hiring process where interviews are fast and the offer approval sits for weeks has announced its bottleneck.",
+    "personalExample": "For example, a kitchen where the oven is the wait will not serve faster because you hired another person to plate.",
+    "exercisePrompt": "Apply Bottleneck to one decision you are avoiding.",
+    "exerciseSteps": [
+      "Write the decision in one sentence.",
+      "Name the one fact that would change it.",
+      "Say what you will do this week if that fact is true."
+    ],
+    "sources": [
+      {
+        "label": "Bottleneck",
+        "detail": "Original explanation for this library. The idea is standard in the field named in the entry; the wording is not taken from a textbook."
+      }
+    ],
+    "relatedSlugs": [
+      "systems-thinking"
+    ],
+    "plainWords": {
+      "meaning": "A system's pace is set by its slowest necessary step. Speeding up anything else builds a queue. Goldratt taught this to managers through a novel. The fact is older than the novel.",
+      "example": "For example, a kitchen where the oven is the wait will not serve faster because you hired another person to plate."
+    }
+  },
+  {
+    "slug": "redundancy",
+    "name": "Redundancy",
+    "meaning": "A spare part looks wasteful until the first part fails. Reliability is often bought with idle capacity. Efficiency programmes that strip every spare are programmes that strip resilience.",
+    "whyItMatters": "Nature and old engineering keep duplicates. Modern cost-cutting calls the duplicate waste and then writes a report after the outage.",
+    "whenToUse": "Use it when a design has a single path and a serious downside.",
+    "whenMisleading": "Redundancy can hide incompetence or hoarding. A spare that nobody can operate is not redundancy.",
+    "businessExample": "A payments system with one provider and a speech about uptime is a single point of failure wearing a metric.",
+    "personalExample": "For example, one person who knows the passwords is not a lean team. It is a risk.",
+    "exercisePrompt": "Apply Redundancy to one decision you are avoiding.",
+    "exerciseSteps": [
+      "Write the decision in one sentence.",
+      "Name the one fact that would change it.",
+      "Say what you will do this week if that fact is true."
+    ],
+    "sources": [
+      {
+        "label": "Redundancy",
+        "detail": "Original explanation for this library. The idea is standard in the field named in the entry; the wording is not taken from a textbook."
+      }
+    ],
+    "relatedSlugs": [
+      "slack"
+    ],
+    "plainWords": {
+      "meaning": "A spare part looks wasteful until the first part fails. Reliability is often bought with idle capacity. Efficiency programmes that strip every spare are programmes that strip resilience.",
+      "example": "For example, one person who knows the passwords is not a lean team. It is a risk."
+    }
+  },
+  {
+    "slug": "slack",
+    "name": "Slack",
+    "meaning": "A system with no unused time or inventory cannot absorb a shock or try a new idea. Tom DeMarco argued that slack is a managerial good, not a sin. The word in software means something else. Here it means spare capacity.",
+    "whyItMatters": "Full utilisation feels like virtue and produces brittleness and stupidity, because nobody has a margin in which to think.",
+    "whenToUse": "Use it when every hour is booked and the organisation says it has no time to improve.",
+    "whenMisleading": "Slack can be an excuse for low standards. The test is whether the spare capacity is available for a real shock or a real experiment.",
+    "businessExample": "A team scheduled at one hundred percent will do the urgent work and never the repair. The repair then becomes the urgent work.",
+    "personalExample": "For example, a day with no empty hour cannot hold the conversation that would have prevented next month's crisis.",
+    "exercisePrompt": "Apply Slack to one decision you are avoiding.",
+    "exerciseSteps": [
+      "Write the decision in one sentence.",
+      "Name the one fact that would change it.",
+      "Say what you will do this week if that fact is true."
+    ],
+    "sources": [
+      {
+        "label": "Slack",
+        "detail": "Original explanation for this library. The idea is standard in the field named in the entry; the wording is not taken from a textbook."
+      }
+    ],
+    "relatedSlugs": [
+      "redundancy"
+    ],
+    "plainWords": {
+      "meaning": "A system with no unused time or inventory cannot absorb a shock or try a new idea. Tom DeMarco argued that slack is a managerial good, not a sin. The word in software means something else. Here it means spare capacity.",
+      "example": "For example, a day with no empty hour cannot hold the conversation that would have prevented next month's crisis."
+    }
+  },
+  {
+    "slug": "status-quo-bias",
+    "name": "Status quo bias",
+    "meaning": "People prefer the current state partly because it is current. Loss aversion and mere familiarity both feed the bias. William Samuelson and Richard Zeckhauser named it in a 1988 paper.",
+    "whyItMatters": "Doing nothing feels like a neutral choice. It is a choice with a beneficiary.",
+    "whenToUse": "Use it when 'leave it' is not being costed.",
+    "whenMisleading": "Change for its own sake is the opposite error. The bias is a tilt, not a reason to churn.",
+    "businessExample": "A default retirement fund keeps members who never chose it. The default is a decision the firm made.",
+    "personalExample": "For example, staying in a city because moving is vivid and staying is invisible is the bias, not a proof that the city is right.",
+    "exercisePrompt": "Apply Status quo bias to one decision you are avoiding.",
+    "exerciseSteps": [
+      "Write the decision in one sentence.",
+      "Name the one fact that would change it.",
+      "Say what you will do this week if that fact is true."
+    ],
+    "sources": [
+      {
+        "label": "Status quo bias",
+        "detail": "Original explanation for this library. The idea is standard in the field named in the entry; the wording is not taken from a textbook."
+      }
+    ],
+    "relatedSlugs": [
+      "loss-aversion"
+    ],
+    "plainWords": {
+      "meaning": "People prefer the current state partly because it is current. Loss aversion and mere familiarity both feed the bias. William Samuelson and Richard Zeckhauser named it in a 1988 paper.",
+      "example": "For example, staying in a city because moving is vivid and staying is invisible is the bias, not a proof that the city is right."
+    }
+  },
+  {
+    "slug": "endowment-effect",
+    "name": "Endowment effect",
+    "meaning": "People demand more to give up a thing they have than they would pay to acquire it. Kahneman, Knetsch, and Thaler showed versions of this with mugs and other goods. Ownership changes the price in the head.",
+    "whyItMatters": "Strategy reviews overvalue the product, the office, and the line of business already owned.",
+    "whenToUse": "Use it when an internal asset is priced as if selling it would hurt more than buying it would have cost.",
+    "whenMisleading": "Some gaps are real transaction costs or pride, not a bias. Do not call every high reserve price a fallacy.",
+    "businessExample": "A division the company would not buy today is kept because selling it feels like a loss.",
+    "personalExample": "For example, a coat you would not buy at the market's price still feels underpriced when you are the one selling it.",
+    "exercisePrompt": "Apply Endowment effect to one decision you are avoiding.",
+    "exerciseSteps": [
+      "Write the decision in one sentence.",
+      "Name the one fact that would change it.",
+      "Say what you will do this week if that fact is true."
+    ],
+    "sources": [
+      {
+        "label": "Endowment effect",
+        "detail": "Original explanation for this library. The idea is standard in the field named in the entry; the wording is not taken from a textbook."
+      }
+    ],
+    "relatedSlugs": [
+      "loss-aversion"
+    ],
+    "plainWords": {
+      "meaning": "People demand more to give up a thing they have than they would pay to acquire it. Kahneman, Knetsch, and Thaler showed versions of this with mugs and other goods. Ownership changes the price in the head.",
+      "example": "For example, a coat you would not buy at the market's price still feels underpriced when you are the one selling it."
+    }
+  },
+  {
+    "slug": "planning-fallacy",
+    "name": "Planning fallacy",
+    "meaning": "People underestimate how long their own projects will take, even when they know similar projects ran late. Kahneman and Tversky described the pattern. The inside view is a story. The outside view is the base rate of lateness.",
+    "whyItMatters": "Schedules that ignore the outside view are wishes with dates.",
+    "whenToUse": "Use it at the start of any build, move, or book.",
+    "whenMisleading": "Padding without looking at past projects is not the cure. The cure is the reference class.",
+    "businessExample": "A software rewrite promised in a quarter by people whose last three rewrites took a year is the fallacy in a planning tool.",
+    "personalExample": "For example, a kitchen renovation scheduled from hope rather than from the last kitchen you watched will rediscover the same trades' delays.",
+    "exercisePrompt": "Apply Planning fallacy to one decision you are avoiding.",
+    "exerciseSteps": [
+      "Write the decision in one sentence.",
+      "Name the one fact that would change it.",
+      "Say what you will do this week if that fact is true."
+    ],
+    "sources": [
+      {
+        "label": "Planning fallacy",
+        "detail": "Original explanation for this library. The idea is standard in the field named in the entry; the wording is not taken from a textbook."
+      }
+    ],
+    "relatedSlugs": [
+      "base-rate"
+    ],
+    "plainWords": {
+      "meaning": "People underestimate how long their own projects will take, even when they know similar projects ran late. Kahneman and Tversky described the pattern. The inside view is a story. The outside view is the base rate of lateness.",
+      "example": "For example, a kitchen renovation scheduled from hope rather than from the last kitchen you watched will rediscover the same trades' delays."
+    }
+  },
+  {
+    "slug": "hindsight-bias",
+    "name": "Hindsight bias",
+    "meaning": "After an event, people believe they saw it coming. Baruch Fischhoff's work showed how outcomes rewrite memory of what was known. The past becomes obvious, and the decision-makers look foolish or prophetic on cue.",
+    "whyItMatters": "Inquiries conducted only in hindsight punish luck and canonise survivors.",
+    "whenToUse": "Use it when a review is about to say the failure was obvious.",
+    "whenMisleading": "It is not a ban on learning. It is a demand to reconstruct the information at the time.",
+    "businessExample": "A post-mortem that says everyone knew the launch would fail, written by people who approved it, is hindsight wearing honesty.",
+    "personalExample": "For example, a journey that ended badly is narrated as if the warning signs were clear on the morning you left.",
+    "exercisePrompt": "Apply Hindsight bias to one decision you are avoiding.",
+    "exerciseSteps": [
+      "Write the decision in one sentence.",
+      "Name the one fact that would change it.",
+      "Say what you will do this week if that fact is true."
+    ],
+    "sources": [
+      {
+        "label": "Hindsight bias",
+        "detail": "Original explanation for this library. The idea is standard in the field named in the entry; the wording is not taken from a textbook."
+      }
+    ],
+    "relatedSlugs": [
+      "planning-fallacy"
+    ],
+    "plainWords": {
+      "meaning": "After an event, people believe they saw it coming. Baruch Fischhoff's work showed how outcomes rewrite memory of what was known. The past becomes obvious, and the decision-makers look foolish or prophetic on cue.",
+      "example": "For example, a journey that ended badly is narrated as if the warning signs were clear on the morning you left."
+    }
+  },
+  {
+    "slug": "narrative-fallacy",
+    "name": "Narrative fallacy",
+    "meaning": "A coherent story feels truer than a mess of causes. Taleb pressed this point: we edit life into plots and then believe the plot was the mechanism.",
+    "whyItMatters": "Strategies built as stories resist facts that will not fit the arc.",
+    "whenToUse": "Use it when a case study has a hero, a turning point, and no base rate.",
+    "whenMisleading": "Humans need narratives. The error is treating fluency as evidence.",
+    "businessExample": "A founder myth with a single insight usually hides a dozen contingent breaks. The insight is the editable part.",
+    "personalExample": "For example, a friendship retold as destiny leaves out the evenings that nearly ended it.",
+    "exercisePrompt": "Apply Narrative fallacy to one decision you are avoiding.",
+    "exerciseSteps": [
+      "Write the decision in one sentence.",
+      "Name the one fact that would change it.",
+      "Say what you will do this week if that fact is true."
+    ],
+    "sources": [
+      {
+        "label": "Narrative fallacy",
+        "detail": "Original explanation for this library. The idea is standard in the field named in the entry; the wording is not taken from a textbook."
+      }
+    ],
+    "relatedSlugs": [
+      "hindsight-bias"
+    ],
+    "plainWords": {
+      "meaning": "A coherent story feels truer than a mess of causes. Taleb pressed this point: we edit life into plots and then believe the plot was the mechanism.",
+      "example": "For example, a friendship retold as destiny leaves out the evenings that nearly ended it."
+    }
+  },
+  {
+    "slug": "fundamental-attribution",
+    "name": "Fundamental attribution error",
+    "meaning": "Observers explain other people's behaviour by character and their own by circumstance. Lee Ross and others described the tilt. The situation is doing more work than the story of personality allows.",
+    "whyItMatters": "Hiring, blame, and praise all over-read character. The same person in another system is a different performer.",
+    "whenToUse": "Use it before you call someone lazy, brilliant, or political.",
+    "whenMisleading": "Situation is not destiny either. The error is the asymmetry, not the existence of character.",
+    "businessExample": "A star hire who fades may have left the system that made the star, not suddenly lost a soul.",
+    "personalExample": "For example, you call the driver who cut you in reckless, and you call your own late merge a necessity.",
+    "exercisePrompt": "Apply Fundamental attribution error to one decision you are avoiding.",
+    "exerciseSteps": [
+      "Write the decision in one sentence.",
+      "Name the one fact that would change it.",
+      "Say what you will do this week if that fact is true."
+    ],
+    "sources": [
+      {
+        "label": "Fundamental attribution error",
+        "detail": "Original explanation for this library. The idea is standard in the field named in the entry; the wording is not taken from a textbook."
+      }
+    ],
+    "relatedSlugs": [
+      "narrative-fallacy"
+    ],
+    "plainWords": {
+      "meaning": "Observers explain other people's behaviour by character and their own by circumstance. Lee Ross and others described the tilt. The situation is doing more work than the story of personality allows.",
+      "example": "For example, you call the driver who cut you in reckless, and you call your own late merge a necessity."
+    }
+  }
+]

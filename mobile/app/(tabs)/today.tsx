@@ -78,7 +78,10 @@ export default function Today() {
 
   return (
     <View style={[styles.screen, { backgroundColor: face.page }]}>
-      {look.artwork ? <Ground uri={`${API_URL}${look.artwork}`} /> : null}
+      {user?.hasBackground && user.profile.cardBackground === "own" && token ? (
+        <Image source={{ uri: `${API_URL}/api/background`, headers: { Authorization: `Bearer ${token}` } }} style={[styles.art, { opacity: 0.45 }]} blurRadius={12} />
+      ) : null}
+      {look.artwork && !(user?.hasBackground && user.profile.cardBackground === "own") ? <Ground uri={`${API_URL}${look.artwork}`} /> : null}
       <FlipCard
         front={
           <View ref={shot as never} collapsable={false} style={[styles.card, { backgroundColor: face.cardFront, borderColor }]}>

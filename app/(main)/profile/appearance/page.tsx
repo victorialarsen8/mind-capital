@@ -1,4 +1,5 @@
 import { AppearancePicker } from "@/components/appearance-picker";
+import { hasBackground } from "@/lib/background";
 import { MemberNav } from "@/components/section-nav";
 import { appearanceById, loadAppearance } from "@/lib/appearance";
 import { loadDaily } from "@/lib/daily";
@@ -41,6 +42,8 @@ export default async function AppearancePage() {
         fontStyle={user.profile.fontStyle}
         textSize={user.profile.textSize}
         cardFinish={user.profile.cardFinish}
+        cardBackground={user.profile.cardBackground}
+        hasBackground={await hasBackground(user.id)}
         quote={quote}
         attribution={attribution}
         edition={editionNumber(today)}

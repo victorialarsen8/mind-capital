@@ -1,19 +1,20 @@
 import Link from "next/link";
 import { createListAction } from "@/app/actions";
 import { PageTitle, SearchForm } from "@/components/bits";
-import { Elsewhere, EmptySearch } from "@/components/search-form";
+import { Elsewhere, EmptySearch, MoreLink } from "@/components/search-form";
 import { LibraryNav } from "@/components/section-nav";
 import { requireUser } from "@/lib/guard";
-import { elsewhere, matchesQuery } from "@/lib/library-search";
+import { elsewhere, matchesQuery, visiblePage } from "@/lib/library-search";
 import { shelfHitCounts } from "@/lib/shelf-hits";
 import { listBooks, listReadingLists, listReadingProgress } from "@/lib/store";
 
 export const dynamic = "force-dynamic";
 
-export default async function LibraryPage({ searchParams }: { searchParams: Promise<{ q?: string }> }) {
+export default async function LibraryPage({ searchParams }: { searchParams: Promise<{ q?: string; page?: string }> }) {
   const user = await requireUser();
-  const { q = "" } = await searchParams;
+  const { q = "", page } = await searchParams;
   const books = (await listBooks()).filter((book) => matchesQuery([book.title, book.authors, book.summary, book.domains], q));
+  const view = visiblePage(books, page);
   const links = elsewhere("books", await shelfHitCounts(q), q);
   const progress = new Map((await listReadingProgress(user.id)).map((item) => [item.bookId, item.status]));
   const lists = await listReadingLists(user.id);
@@ -32,7 +33,7 @@ export default async function LibraryPage({ searchParams }: { searchParams: Prom
       </form>
       {lists.length ? <p className="small muted">Your lists: {lists.map((list) => list.name).join(" · ")}</p> : null}
       <div className="cards" style={{ marginTop: "1rem" }}>
-        {books.map((book) => (
+        {view.items.map((book) => (
           <Link key={book.id} href={`/library/${book.slug}`} className="card">
             <p className="kicker">{book.year} · {book.difficulty}</p>
             <h2>{book.title}</h2>
@@ -41,6 +42,7 @@ export default async function LibraryPage({ searchParams }: { searchParams: Prom
           </Link>
         ))}
       </div>
+      <MoreLink shown={view.items.length} total={view.total} q={q} page={view.page} />
     </div>
   );
 }

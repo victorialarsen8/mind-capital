@@ -1,19 +1,20 @@
 import Link from "next/link";
 import { PageTitle, SearchForm } from "@/components/bits";
-import { Elsewhere, EmptySearch } from "@/components/search-form";
+import { Elsewhere, EmptySearch, MoreLink } from "@/components/search-form";
 import { FlipCard } from "@/components/flip-card";
 import { LibraryNav } from "@/components/section-nav";
 import { requireUser } from "@/lib/guard";
-import { elsewhere, matchesQuery } from "@/lib/library-search";
+import { elsewhere, matchesQuery, visiblePage } from "@/lib/library-search";
 import { shelfHitCounts } from "@/lib/shelf-hits";
 import { listContrasts } from "@/lib/store";
 
 export const dynamic = "force-dynamic";
 
-export default async function PerspectivesPage({ searchParams }: { searchParams: Promise<{ q?: string }> }) {
+export default async function PerspectivesPage({ searchParams }: { searchParams: Promise<{ q?: string; page?: string }> }) {
   await requireUser();
-  const { q = "" } = await searchParams;
+  const { q = "", page } = await searchParams;
   const items = (await listContrasts()).filter((item) => matchesQuery([item.title, item.prompt, item.sideATitle, item.sideBTitle, item.sideABody, item.sideBBody], q));
+  const view = visiblePage(items, page);
   const links = elsewhere("perspectives", await shelfHitCounts(q), q);
   return (
     <div className="page">
@@ -25,7 +26,7 @@ export default async function PerspectivesPage({ searchParams }: { searchParams:
       <Elsewhere links={links} />
       <EmptySearch show={Boolean(q.trim()) && items.length === 0} />
       <div className="preview-grid">
-        {items.map((item) => (
+        {view.items.map((item) => (
           <FlipCard
             key={item.id}
             compact
@@ -40,6 +41,7 @@ export default async function PerspectivesPage({ searchParams }: { searchParams:
           />
         ))}
       </div>
+      <MoreLink shown={view.items.length} total={view.total} q={q} page={view.page} />
     </div>
   );
 }

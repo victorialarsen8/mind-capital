@@ -23,6 +23,12 @@ export function matchesQuery(parts: Array<string | readonly string[] | null | un
   return haystack.includes(needle);
 }
 
+export function visiblePage<T>(items: T[], pageRaw: string | undefined, size = 24) {
+  const parsed = Number.parseInt(pageRaw || "1", 10);
+  const page = Number.isFinite(parsed) && parsed > 0 ? parsed : 1;
+  return { page, total: items.length, items: items.slice(0, page * size) };
+}
+
 export function elsewhere(current: ShelfId, hits: Partial<Record<ShelfId, number>>, query: string) {
   const q = query.trim();
   if (!q) return [];

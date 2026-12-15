@@ -66,6 +66,7 @@ test("a profile remembers the card and how the day arrives", () => {
   assert.equal(fresh.fontStyle, "classic");
   assert.equal(fresh.textSize, "standard");
   assert.equal(fresh.cardFinish, "gold");
+  assert.equal(fresh.cardBackground, "default");
   const tuned = parseProfile({ fontStyle: "clean", textSize: "large", cardFinish: "none" });
   assert.equal(tuned.fontStyle, "clean");
   assert.equal(tuned.textSize, "large");

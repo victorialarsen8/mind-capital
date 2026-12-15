@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Discussion } from "@/components/discussion";
 import { TodayCard } from "@/components/today-card";
+import { hasBackground } from "@/lib/background";
 import { appearanceById } from "@/lib/appearance";
 import { loadDaily } from "@/lib/daily";
 import { requireUser } from "@/lib/guard";
@@ -45,6 +46,7 @@ export default async function TodayPage({ searchParams }: { searchParams: Promis
   const dateLabel = formatLongDate(date);
   const themeLine = `${theme?.name ?? "Thought"} · ${thought.subtopic}`;
   const look = appearanceById(user.profile.cardTheme);
+  const userBackground = user.profile.cardBackground === "own" && await hasBackground(user.id);
   const face = user.theme === "dark" ? look.dark : look.light;
   return (
     <>
@@ -72,6 +74,7 @@ export default async function TodayPage({ searchParams }: { searchParams: Promis
       fontStyle={user.profile.fontStyle}
       textSize={user.profile.textSize}
       cardFinish={user.profile.cardFinish}
+      userBackground={userBackground}
     />
     <Discussion thoughtId={thought.id} localDate={date} />
     </>

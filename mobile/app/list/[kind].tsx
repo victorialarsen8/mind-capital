@@ -17,6 +17,7 @@ export default function ListShelf() {
   const { kind } = useLocalSearchParams<{ kind: string }>();
   const [rows, setRows] = useState<Row[]>([]);
   const [q, setQ] = useState("");
+  const [limit, setLimit] = useState(24);
   useEffect(() => {
     const path = kind === "themes" ? "themes" : kind === "cases" ? "cases" : kind;
     api<Record<string, unknown[]>>(path).then((data) => {
@@ -30,7 +31,8 @@ export default function ListShelf() {
     }).catch(() => setRows([]));
   }, [kind]);
   const needle = q.trim().toLowerCase();
-  const shown = needle ? rows.filter((row) => row.search.includes(needle)) : rows;
+  const matched = needle ? rows.filter((row) => row.search.includes(needle)) : rows;
+  const shown = matched.slice(0, limit);
   return (
     <ScrollView style={styles.screen} contentContainerStyle={styles.content}>
       <Text style={styles.title}>{kind}</Text>
@@ -40,6 +42,7 @@ export default function ListShelf() {
       </View>
       {needle && shown.length === 0 ? <Text style={styles.empty}>No matches</Text> : null}
       {shown.map((row) => <Link key={row.id} href={row.href as never} style={styles.row}>{row.title}</Link>)}
+      {matched.length > shown.length ? <Pressable onPress={() => setLimit((value) => value + 24)}><Text style={styles.empty}>More</Text></Pressable> : null}
     </ScrollView>
   );
 }

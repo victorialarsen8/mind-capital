@@ -25,6 +25,7 @@ export function SearchForm({ placeholder, value = "" }: { placeholder: string; v
       const trimmed = next.trim();
       if (trimmed) search.set("q", trimmed);
       else search.delete("q");
+      search.delete("page");
       const href = search.toString() ? `${pathname}?${search}` : pathname;
       router.replace(href, { scroll: false });
     };
@@ -72,6 +73,14 @@ export function SearchForm({ placeholder, value = "" }: { placeholder: string; v
       <button className="btn" type="submit">Search</button>
     </form>
   );
+}
+
+export function MoreLink({ shown, total, q, page }: { shown: number; total: number; q: string; page: number }) {
+  if (shown >= total) return null;
+  const search = new URLSearchParams();
+  if (q.trim()) search.set("q", q.trim());
+  search.set("page", String(page + 1));
+  return <p className="more-row"><a className="text-link" href={`?${search}`}>More</a></p>;
 }
 
 export function EmptySearch({ show }: { show: boolean }) {

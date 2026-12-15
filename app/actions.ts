@@ -81,6 +81,7 @@ function profileFromForm(formData: FormData, push = false) {
     fontStyle: String(formData.get("fontStyle") || "classic"),
     textSize: String(formData.get("textSize") || "standard"),
     cardFinish: String(formData.get("cardFinish") || "gold"),
+    cardBackground: String(formData.get("cardBackground") || "default"),
     notifications: {
       thoughtOfDay: formData.get("thoughtOfDay") === "on",
       reflection: formData.get("reflection") === "on",
@@ -174,8 +175,9 @@ export async function setAppearanceAction(formData: FormData) {
   const fontStyle = String(formData.get("fontStyle") || user.profile.fontStyle);
   const textSize = String(formData.get("textSize") || user.profile.textSize);
   const cardFinish = String(formData.get("cardFinish") || user.profile.cardFinish);
+  const cardBackground = String(formData.get("cardBackground") || user.profile.cardBackground);
   if (!loadAppearance().some((theme) => theme.id === cardTheme)) return;
-  const parsed = profileSchema.safeParse({ ...user.profile, cardTheme, fontStyle, textSize, cardFinish });
+  const parsed = profileSchema.safeParse({ ...user.profile, cardTheme, fontStyle, textSize, cardFinish, cardBackground });
   if (!parsed.success) return;
   await updateUser(user.id, { profile: parsed.data });
   redirect("/today");

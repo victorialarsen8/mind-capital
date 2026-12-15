@@ -60,6 +60,7 @@ export function PreferenceFields({
       <input type="hidden" name="fontStyle" value={profile.fontStyle} />
       <input type="hidden" name="textSize" value={profile.textSize} />
       <input type="hidden" name="cardFinish" value={profile.cardFinish} />
+      <input type="hidden" name="cardBackground" value={profile.cardBackground} />
       <DeliverySelect defaultValue={profile.deliveryChoice} configured={Boolean(pushConfigured)} />
       <MorningNote configured={Boolean(pushConfigured)} />
       <p className="small muted">On the phone, add the Mind Capital widget from your home screen.</p>

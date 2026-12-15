@@ -42,9 +42,11 @@ test("curated library meets the launch targets", () => {
   for (const item of [...library.thinkers, ...library.models, ...library.books, ...library.contrasts, ...library.challenges]) {
     assert.ok(item.plainWords?.meaning && item.plainWords.example.startsWith("For example"), item.slug);
   }
-  assert.ok(library.thinkers.length >= 25, `thinkers ${library.thinkers.length}`);
-  assert.ok(library.books.length >= 30, `books ${library.books.length}`);
-  assert.equal(library.contrasts.length, 12);
+  assert.ok(library.thinkers.length >= 100, `thinkers ${library.thinkers.length}`);
+  assert.ok(library.books.length >= 100, `books ${library.books.length}`);
+  assert.ok(library.models.length >= 60, `models ${library.models.length}`);
+  assert.ok(library.contrasts.length >= 60, `contrasts ${library.contrasts.length}`);
+  assert.ok(library.challenges.length >= 60, `challenges ${library.challenges.length}`);
   assert.ok(library.challenges.some((item) => item.kind === "case"));
   assert.ok(library.challenges.some((item) => item.kind === "reflection"));
   const themes = new Set(library.thoughts.map((thought) => thought.theme));

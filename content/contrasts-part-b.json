@@ -1,0 +1,1394 @@
+[
+  {
+    "slug": "speed-and-thoroughness",
+    "title": "Speed and Thoroughness",
+    "sideATitle": "Speed",
+    "sideABody": "Speed is how a team learns while the chance still exists. A late perfect answer is often an answer to a problem that left.",
+    "sideAMerits": "Speed concentrates effort and makes a long project rational.",
+    "sideALimits": "Speed without a limit consumes the people who carry it and can no longer say what would count as enough.",
+    "sideBTitle": "Thoroughness",
+    "sideBBody": "Thoroughness is how you avoid paying twice. A fast error in a regulated or irreversible setting is not a lesson. It is a scar.",
+    "sideBMerits": "Thoroughness protects attention and keeps a downside from being ignored.",
+    "sideBLimits": "Thoroughness can be an excuse for a low ceiling, or for a comfort that only the already secure can afford.",
+    "thinkersA": [
+      "Speed"
+    ],
+    "thinkersB": [
+      "Thoroughness"
+    ],
+    "prompt": "Where would a week's delay change the outcome, and where would a day's haste make the work unusable?",
+    "sources": [
+      {
+        "label": "decision",
+        "detail": "Original contrast for this library. The two sides are serious positions, not caricatures, and no quotation is invented."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Speed: Speed is how a team learns while the chance still exists. A late perfect answer is often an answer to a problem that left. Thoroughness: Thoroughness is how you avoid paying twice. A fast error in a regulated or irreversible setting is not a lesson. It is a scar.",
+      "example": "For example, a decision that only hears one of these names has not yet held the argument."
+    }
+  },
+  {
+    "slug": "centralisation-and-local-knowledge",
+    "title": "Centralisation and Local knowledge",
+    "sideATitle": "Centralisation",
+    "sideABody": "A centre can set a standard, move resources, and stop a local abuse that a village will not stop itself.",
+    "sideAMerits": "Centralisation concentrates effort and makes a long project rational.",
+    "sideALimits": "Centralisation without a limit consumes the people who carry it and can no longer say what would count as enough.",
+    "sideBTitle": "Local knowledge",
+    "sideBBody": "The people closest to the work know exceptions the centre's form cannot see. Hayek's point about prices is one version of this side.",
+    "sideBMerits": "Local knowledge protects attention and keeps a downside from being ignored.",
+    "sideBLimits": "Local knowledge can be an excuse for a low ceiling, or for a comfort that only the already secure can afford.",
+    "thinkersA": [
+      "Centralisation"
+    ],
+    "thinkersB": [
+      "Local knowledge"
+    ],
+    "prompt": "Which decisions in your firm are made too far from the work, and which abuses survive because they are local?",
+    "sources": [
+      {
+        "label": "business",
+        "detail": "Original contrast for this library. The two sides are serious positions, not caricatures, and no quotation is invented."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Centralisation: A centre can set a standard, move resources, and stop a local abuse that a village will not stop itself. Local knowledge: The people closest to the work know exceptions the centre's form cannot see. Hayek's point about prices is one version of this side.",
+      "example": "For example, a decision that only hears one of these names has not yet held the argument."
+    }
+  },
+  {
+    "slug": "transparency-and-strategy",
+    "title": "Candour and Reserve",
+    "sideATitle": "Candour",
+    "sideABody": "Candour builds trust and speeds correction. A hidden error grows.",
+    "sideAMerits": "Candour concentrates effort and makes a long project rational.",
+    "sideALimits": "Candour without a limit consumes the people who carry it and can no longer say what would count as enough.",
+    "sideBTitle": "Reserve",
+    "sideBBody": "Reserve protects a negotiation, a person's privacy, and a plan that rivals would copy. Not every fact is a public good.",
+    "sideBMerits": "Reserve protects attention and keeps a downside from being ignored.",
+    "sideBLimits": "Reserve can be an excuse for a low ceiling, or for a comfort that only the already secure can afford.",
+    "thinkersA": [
+      "Candour"
+    ],
+    "thinkersB": [
+      "Reserve"
+    ],
+    "prompt": "Name one fact you are hiding that is only protecting you, and one you are sharing that is only performing honesty.",
+    "sources": [
+      {
+        "label": "power",
+        "detail": "Original contrast for this library. The two sides are serious positions, not caricatures, and no quotation is invented."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Candour: Candour builds trust and speeds correction. A hidden error grows. Reserve: Reserve protects a negotiation, a person's privacy, and a plan that rivals would copy. Not every fact is a public good.",
+      "example": "For example, a decision that only hears one of these names has not yet held the argument."
+    }
+  },
+  {
+    "slug": "merit-and-luck",
+    "title": "Merit and Luck",
+    "sideATitle": "Merit",
+    "sideABody": "Reward for skill and effort is what makes practice rational and stops a team from treating results as weather.",
+    "sideAMerits": "Merit concentrates effort and makes a long project rational.",
+    "sideALimits": "Merit without a limit consumes the people who carry it and can no longer say what would count as enough.",
+    "sideBTitle": "Luck",
+    "sideBBody": "A large share of outcomes is luck, timing, and inheritance. A system that cannot say so will moralise accidents.",
+    "sideBMerits": "Luck protects attention and keeps a downside from being ignored.",
+    "sideBLimits": "Luck can be an excuse for a low ceiling, or for a comfort that only the already secure can afford.",
+    "thinkersA": [
+      "Merit"
+    ],
+    "thinkersB": [
+      "Luck"
+    ],
+    "prompt": "In the last success you celebrated, what was skill and what would not survive a different year?",
+    "sources": [
+      {
+        "label": "wealth",
+        "detail": "Original contrast for this library. The two sides are serious positions, not caricatures, and no quotation is invented."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Merit: Reward for skill and effort is what makes practice rational and stops a team from treating results as weather. Luck: A large share of outcomes is luck, timing, and inheritance. A system that cannot say so will moralise accidents.",
+      "example": "For example, a decision that only hears one of these names has not yet held the argument."
+    }
+  },
+  {
+    "slug": "tradition-and-reform",
+    "title": "Tradition and Reform",
+    "sideATitle": "Tradition",
+    "sideABody": "A practice that survived has often done so for a reason Chesterton asked you to learn before you demolish it.",
+    "sideAMerits": "Tradition concentrates effort and makes a long project rational.",
+    "sideALimits": "Tradition without a limit consumes the people who carry it and can no longer say what would count as enough.",
+    "sideBTitle": "Reform",
+    "sideBBody": "A practice that survived can be an injustice with seniority. Reform is how a fence built for the powerful gets a gate.",
+    "sideBMerits": "Reform protects attention and keeps a downside from being ignored.",
+    "sideBLimits": "Reform can be an excuse for a low ceiling, or for a comfort that only the already secure can afford.",
+    "thinkersA": [
+      "Tradition"
+    ],
+    "thinkersB": [
+      "Reform"
+    ],
+    "prompt": "Which rule would you explain to a newcomer with respect, and which would you be ashamed to explain?",
+    "sources": [
+      {
+        "label": "philosophy",
+        "detail": "Original contrast for this library. The two sides are serious positions, not caricatures, and no quotation is invented."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Tradition: A practice that survived has often done so for a reason Chesterton asked you to learn before you demolish it. Reform: A practice that survived can be an injustice with seniority. Reform is how a fence built for the powerful gets a gate.",
+      "example": "For example, a decision that only hears one of these names has not yet held the argument."
+    }
+  },
+  {
+    "slug": "expertise-and-democracy",
+    "title": "Expertise and Democracy",
+    "sideATitle": "Expertise",
+    "sideABody": "Some questions have better and worse answers, and training is how you find them. A bridge is not a poll.",
+    "sideAMerits": "Expertise concentrates effort and makes a long project rational.",
+    "sideALimits": "Expertise without a limit consumes the people who carry it and can no longer say what would count as enough.",
+    "sideBTitle": "Democracy",
+    "sideBBody": "Experts are a class with interests. A public that cannot overrule them has handed politics to a guild.",
+    "sideBMerits": "Democracy protects attention and keeps a downside from being ignored.",
+    "sideBLimits": "Democracy can be an excuse for a low ceiling, or for a comfort that only the already secure can afford.",
+    "thinkersA": [
+      "Expertise"
+    ],
+    "thinkersB": [
+      "Democracy"
+    ],
+    "prompt": "Where should a specialist be able to veto the room, and where should the room be able to veto the specialist?",
+    "sources": [
+      {
+        "label": "power",
+        "detail": "Original contrast for this library. The two sides are serious positions, not caricatures, and no quotation is invented."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Expertise: Some questions have better and worse answers, and training is how you find them. A bridge is not a poll. Democracy: Experts are a class with interests. A public that cannot overrule them has handed politics to a guild.",
+      "example": "For example, a decision that only hears one of these names has not yet held the argument."
+    }
+  },
+  {
+    "slug": "short-term-and-long-term",
+    "title": "The short term and The long term",
+    "sideATitle": "The short term",
+    "sideABody": "Payroll, safety, and trust are short-term facts. A long-term story that misses them is a story about a firm that will not be there.",
+    "sideAMerits": "The short term concentrates effort and makes a long project rational.",
+    "sideALimits": "The short term without a limit consumes the people who carry it and can no longer say what would count as enough.",
+    "sideBTitle": "The long term",
+    "sideBBody": "A firm that only survives the quarter never builds the thing that needed five years. Keynes's warning was about bad monetary advice, not about ignoring the future.",
+    "sideBMerits": "The long term protects attention and keeps a downside from being ignored.",
+    "sideBLimits": "The long term can be an excuse for a low ceiling, or for a comfort that only the already secure can afford.",
+    "thinkersA": [
+      "The short term"
+    ],
+    "thinkersB": [
+      "The long term"
+    ],
+    "prompt": "What would you still fund if you had to show a result in ninety days, and what would you be a fool to judge that fast?",
+    "sources": [
+      {
+        "label": "business",
+        "detail": "Original contrast for this library. The two sides are serious positions, not caricatures, and no quotation is invented."
+      }
+    ],
+    "plainWords": {
+      "meaning": "The short term: Payroll, safety, and trust are short-term facts. A long-term story that misses them is a story about a firm that will not be there. The long term: A firm that only survives the quarter never builds the thing that needed five years. Keynes's warning was about bad monetary advice, not about ignoring the future.",
+      "example": "For example, a decision that only hears one of these names has not yet held the argument."
+    }
+  },
+  {
+    "slug": "competition-and-cooperation",
+    "title": "Competition and Cooperation",
+    "sideATitle": "Competition",
+    "sideABody": "Competition reveals cost and punishes complacency. A monopoly of kindness can be a monopoly.",
+    "sideAMerits": "Competition concentrates effort and makes a long project rational.",
+    "sideALimits": "Competition without a limit consumes the people who carry it and can no longer say what would count as enough.",
+    "sideBTitle": "Cooperation",
+    "sideBBody": "Many goods, from science to safety, exist because people are not bidding against each other. A team that only competes internally has no team.",
+    "sideBMerits": "Cooperation protects attention and keeps a downside from being ignored.",
+    "sideBLimits": "Cooperation can be an excuse for a low ceiling, or for a comfort that only the already secure can afford.",
+    "thinkersA": [
+      "Competition"
+    ],
+    "thinkersB": [
+      "Cooperation"
+    ],
+    "prompt": "Where does rivalry make the work better, and where does it make people hide information the work needs?",
+    "sources": [
+      {
+        "label": "business",
+        "detail": "Original contrast for this library. The two sides are serious positions, not caricatures, and no quotation is invented."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Competition: Competition reveals cost and punishes complacency. A monopoly of kindness can be a monopoly. Cooperation: Many goods, from science to safety, exist because people are not bidding against each other. A team that only competes internally has no team.",
+      "example": "For example, a decision that only hears one of these names has not yet held the argument."
+    }
+  },
+  {
+    "slug": "universalism-and-particular-ties",
+    "title": "Universal rules and Particular ties",
+    "sideATitle": "Universal rules",
+    "sideABody": "A rule that bends for friends is the beginning of corruption. Impartiality is how strangers trust an institution.",
+    "sideAMerits": "Universal rules concentrates effort and makes a long project rational.",
+    "sideALimits": "Universal rules without a limit consumes the people who carry it and can no longer say what would count as enough.",
+    "sideBTitle": "Particular ties",
+    "sideBBody": "A life with no special duties to parent, colleague, or place is a theory. Loyalty is not always a scandal.",
+    "sideBMerits": "Particular ties protects attention and keeps a downside from being ignored.",
+    "sideBLimits": "Particular ties can be an excuse for a low ceiling, or for a comfort that only the already secure can afford.",
+    "thinkersA": [
+      "Universal rules"
+    ],
+    "thinkersB": [
+      "Particular ties"
+    ],
+    "prompt": "Which exception do you grant your own people that you would punish in a rival?",
+    "sources": [
+      {
+        "label": "philosophy",
+        "detail": "Original contrast for this library. The two sides are serious positions, not caricatures, and no quotation is invented."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Universal rules: A rule that bends for friends is the beginning of corruption. Impartiality is how strangers trust an institution. Particular ties: A life with no special duties to parent, colleague, or place is a theory. Loyalty is not always a scandal.",
+      "example": "For example, a decision that only hears one of these names has not yet held the argument."
+    }
+  },
+  {
+    "slug": "optimism-and-prudence",
+    "title": "Optimism and Prudence",
+    "sideATitle": "Optimism",
+    "sideABody": "A venture that cannot imagine success will not start. Optimism is a fuel, not only a bias.",
+    "sideAMerits": "Optimism concentrates effort and makes a long project rational.",
+    "sideALimits": "Optimism without a limit consumes the people who carry it and can no longer say what would count as enough.",
+    "sideBTitle": "Prudence",
+    "sideBBody": "Prudence is what keeps a fuel from becoming a fire. Taleb's point about ruin is the limit of a cheerful forecast.",
+    "sideBMerits": "Prudence protects attention and keeps a downside from being ignored.",
+    "sideBLimits": "Prudence can be an excuse for a low ceiling, or for a comfort that only the already secure can afford.",
+    "thinkersA": [
+      "Optimism"
+    ],
+    "thinkersB": [
+      "Prudence"
+    ],
+    "prompt": "Write the upside you are allowed to want, and the loss you are not allowed to risk.",
+    "sources": [
+      {
+        "label": "decision",
+        "detail": "Original contrast for this library. The two sides are serious positions, not caricatures, and no quotation is invented."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Optimism: A venture that cannot imagine success will not start. Optimism is a fuel, not only a bias. Prudence: Prudence is what keeps a fuel from becoming a fire. Taleb's point about ruin is the limit of a cheerful forecast.",
+      "example": "For example, a decision that only hears one of these names has not yet held the argument."
+    }
+  },
+  {
+    "slug": "speech-and-harm",
+    "title": "Open speech and Protection from harm",
+    "sideATitle": "Open speech",
+    "sideABody": "A community that cannot say the unpopular thing cannot correct itself. Mill's worry about custom belongs here.",
+    "sideAMerits": "Open speech concentrates effort and makes a long project rational.",
+    "sideALimits": "Open speech without a limit consumes the people who carry it and can no longer say what would count as enough.",
+    "sideBTitle": "Protection from harm",
+    "sideBBody": "Speech is also an action. Harassment and incitement are not 'ideas' in any useful sense.",
+    "sideBMerits": "Protection from harm protects attention and keeps a downside from being ignored.",
+    "sideBLimits": "Protection from harm can be an excuse for a low ceiling, or for a comfort that only the already secure can afford.",
+    "thinkersA": [
+      "Open speech"
+    ],
+    "thinkersB": [
+      "Protection from harm"
+    ],
+    "prompt": "Where is your line between a view you dislike and conduct you will stop?",
+    "sources": [
+      {
+        "label": "power",
+        "detail": "Original contrast for this library. The two sides are serious positions, not caricatures, and no quotation is invented."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Open speech: A community that cannot say the unpopular thing cannot correct itself. Mill's worry about custom belongs here. Protection from harm: Speech is also an action. Harassment and incitement are not 'ideas' in any useful sense.",
+      "example": "For example, a decision that only hears one of these names has not yet held the argument."
+    }
+  },
+  {
+    "slug": "craft-and-scale",
+    "title": "Craft and Scale",
+    "sideATitle": "Craft",
+    "sideABody": "A thing made with care teaches the maker and earns trust unit by unit.",
+    "sideAMerits": "Craft concentrates effort and makes a long project rational.",
+    "sideALimits": "Craft without a limit consumes the people who carry it and can no longer say what would count as enough.",
+    "sideBTitle": "Scale",
+    "sideBBody": "Some goods only exist if they are cheap enough for many people. Scale is not always a sellout.",
+    "sideBMerits": "Scale protects attention and keeps a downside from being ignored.",
+    "sideBLimits": "Scale can be an excuse for a low ceiling, or for a comfort that only the already secure can afford.",
+    "thinkersA": [
+      "Craft"
+    ],
+    "thinkersB": [
+      "Scale"
+    ],
+    "prompt": "What would be destroyed if you made ten times as many, and who cannot have it if you refuse?",
+    "sources": [
+      {
+        "label": "business",
+        "detail": "Original contrast for this library. The two sides are serious positions, not caricatures, and no quotation is invented."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Craft: A thing made with care teaches the maker and earns trust unit by unit. Scale: Some goods only exist if they are cheap enough for many people. Scale is not always a sellout.",
+      "example": "For example, a decision that only hears one of these names has not yet held the argument."
+    }
+  },
+  {
+    "slug": "data-and-judgment",
+    "title": "Data and Judgment",
+    "sideATitle": "Data",
+    "sideABody": "A measurement resists the charm of a story. Without it, the loudest person decides.",
+    "sideAMerits": "Data concentrates effort and makes a long project rational.",
+    "sideALimits": "Data without a limit consumes the people who carry it and can no longer say what would count as enough.",
+    "sideBTitle": "Judgment",
+    "sideBBody": "A number is a map. Judgment is what you do when the number is silent or bought.",
+    "sideBMerits": "Judgment protects attention and keeps a downside from being ignored.",
+    "sideBLimits": "Judgment can be an excuse for a low ceiling, or for a comfort that only the already secure can afford.",
+    "thinkersA": [
+      "Data"
+    ],
+    "thinkersB": [
+      "Judgment"
+    ],
+    "prompt": "Which decision are you hiding behind a dashboard, and which are you making with no count at all?",
+    "sources": [
+      {
+        "label": "decision",
+        "detail": "Original contrast for this library. The two sides are serious positions, not caricatures, and no quotation is invented."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Data: A measurement resists the charm of a story. Without it, the loudest person decides. Judgment: A number is a map. Judgment is what you do when the number is silent or bought.",
+      "example": "For example, a decision that only hears one of these names has not yet held the argument."
+    }
+  },
+  {
+    "slug": "autonomy-and-guidance",
+    "title": "Autonomy and Guidance",
+    "sideATitle": "Autonomy",
+    "sideABody": "Adults learn by choosing, including by choosing badly. A system that prevents every mistake prevents skill.",
+    "sideAMerits": "Autonomy concentrates effort and makes a long project rational.",
+    "sideALimits": "Autonomy without a limit consumes the people who carry it and can no longer say what would count as enough.",
+    "sideBTitle": "Guidance",
+    "sideBBody": "Novices and the vulnerable are not served by a romance of sinking alone. Guidance is a duty, not an insult.",
+    "sideBMerits": "Guidance protects attention and keeps a downside from being ignored.",
+    "sideBLimits": "Guidance can be an excuse for a low ceiling, or for a comfort that only the already secure can afford.",
+    "thinkersA": [
+      "Autonomy"
+    ],
+    "thinkersB": [
+      "Guidance"
+    ],
+    "prompt": "Where are you abandoning someone under the name of autonomy?",
+    "sources": [
+      {
+        "label": "philosophy",
+        "detail": "Original contrast for this library. The two sides are serious positions, not caricatures, and no quotation is invented."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Autonomy: Adults learn by choosing, including by choosing badly. A system that prevents every mistake prevents skill. Guidance: Novices and the vulnerable are not served by a romance of sinking alone. Guidance is a duty, not an insult.",
+      "example": "For example, a decision that only hears one of these names has not yet held the argument."
+    }
+  },
+  {
+    "slug": "privacy-and-accountability",
+    "title": "Privacy and Accountability",
+    "sideATitle": "Privacy",
+    "sideABody": "A person who is always watched performs. Some thought only happens offstage.",
+    "sideAMerits": "Privacy concentrates effort and makes a long project rational.",
+    "sideALimits": "Privacy without a limit consumes the people who carry it and can no longer say what would count as enough.",
+    "sideBTitle": "Accountability",
+    "sideBBody": "Power that cannot be inspected becomes abuse. Sunlight is not a slogan. It is a control.",
+    "sideBMerits": "Accountability protects attention and keeps a downside from being ignored.",
+    "sideBLimits": "Accountability can be an excuse for a low ceiling, or for a comfort that only the already secure can afford.",
+    "thinkersA": [
+      "Privacy"
+    ],
+    "thinkersB": [
+      "Accountability"
+    ],
+    "prompt": "What should never be in a dashboard, and what must be, if the same people handle money?",
+    "sources": [
+      {
+        "label": "power",
+        "detail": "Original contrast for this library. The two sides are serious positions, not caricatures, and no quotation is invented."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Privacy: A person who is always watched performs. Some thought only happens offstage. Accountability: Power that cannot be inspected becomes abuse. Sunlight is not a slogan. It is a control.",
+      "example": "For example, a decision that only hears one of these names has not yet held the argument."
+    }
+  },
+  {
+    "slug": "forgiveness-and-consequence",
+    "title": "Forgiveness and Consequence",
+    "sideATitle": "Forgiveness",
+    "sideABody": "A team that cannot forgive a good-faith error will hide the next one. Repair is a skill.",
+    "sideAMerits": "Forgiveness concentrates effort and makes a long project rational.",
+    "sideALimits": "Forgiveness without a limit consumes the people who carry it and can no longer say what would count as enough.",
+    "sideBTitle": "Consequence",
+    "sideBBody": "A team that cannot consequence a repeated harm teaches that apologies are a strategy.",
+    "sideBMerits": "Consequence protects attention and keeps a downside from being ignored.",
+    "sideBLimits": "Consequence can be an excuse for a low ceiling, or for a comfort that only the already secure can afford.",
+    "thinkersA": [
+      "Forgiveness"
+    ],
+    "thinkersB": [
+      "Consequence"
+    ],
+    "prompt": "Which mistake should be survivable here, and which should end a responsibility?",
+    "sources": [
+      {
+        "label": "psychology",
+        "detail": "Original contrast for this library. The two sides are serious positions, not caricatures, and no quotation is invented."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Forgiveness: A team that cannot forgive a good-faith error will hide the next one. Repair is a skill. Consequence: A team that cannot consequence a repeated harm teaches that apologies are a strategy.",
+      "example": "For example, a decision that only hears one of these names has not yet held the argument."
+    }
+  },
+  {
+    "slug": "specialist-and-generalist",
+    "title": "The specialist and The generalist",
+    "sideATitle": "The specialist",
+    "sideABody": "Depth is what makes a diagnosis possible. A generalist who has never gone deep borrows opinions.",
+    "sideAMerits": "The specialist concentrates effort and makes a long project rational.",
+    "sideALimits": "The specialist without a limit consumes the people who carry it and can no longer say what would count as enough.",
+    "sideBTitle": "The generalist",
+    "sideBBody": "A specialist who cannot see the neighbouring field will optimise a part and wreck the whole.",
+    "sideBMerits": "The generalist protects attention and keeps a downside from being ignored.",
+    "sideBLimits": "The generalist can be an excuse for a low ceiling, or for a comfort that only the already secure can afford.",
+    "thinkersA": [
+      "The specialist"
+    ],
+    "thinkersB": [
+      "The generalist"
+    ],
+    "prompt": "Where do you need a person who has done one thing for twenty years, and where a person who can connect four?",
+    "sources": [
+      {
+        "label": "innovation",
+        "detail": "Original contrast for this library. The two sides are serious positions, not caricatures, and no quotation is invented."
+      }
+    ],
+    "plainWords": {
+      "meaning": "The specialist: Depth is what makes a diagnosis possible. A generalist who has never gone deep borrows opinions. The generalist: A specialist who cannot see the neighbouring field will optimise a part and wreck the whole.",
+      "example": "For example, a decision that only hears one of these names has not yet held the argument."
+    }
+  },
+  {
+    "slug": "planning-and-discovery",
+    "title": "Planning and Discovery",
+    "sideATitle": "Planning",
+    "sideABody": "A plan allocates scarce attention. Without it, the urgent eats the work.",
+    "sideAMerits": "Planning concentrates effort and makes a long project rational.",
+    "sideALimits": "Planning without a limit consumes the people who carry it and can no longer say what would count as enough.",
+    "sideBTitle": "Discovery",
+    "sideBBody": "A plan that cannot be surprised is a script. Discovery is how you find the fact the plan assumed away.",
+    "sideBMerits": "Discovery protects attention and keeps a downside from being ignored.",
+    "sideBLimits": "Discovery can be an excuse for a low ceiling, or for a comfort that only the already secure can afford.",
+    "thinkersA": [
+      "Planning"
+    ],
+    "thinkersB": [
+      "Discovery"
+    ],
+    "prompt": "What part of the next quarter should be protected from the plan?",
+    "sources": [
+      {
+        "label": "innovation",
+        "detail": "Original contrast for this library. The two sides are serious positions, not caricatures, and no quotation is invented."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Planning: A plan allocates scarce attention. Without it, the urgent eats the work. Discovery: A plan that cannot be surprised is a script. Discovery is how you find the fact the plan assumed away.",
+      "example": "For example, a decision that only hears one of these names has not yet held the argument."
+    }
+  },
+  {
+    "slug": "equality-and-excellence",
+    "title": "Equality and Excellence",
+    "sideATitle": "Equality",
+    "sideABody": "A start that depends on your parents' postcode is not a meritocracy, whatever the prizes say.",
+    "sideAMerits": "Equality concentrates effort and makes a long project rational.",
+    "sideALimits": "Equality without a limit consumes the people who carry it and can no longer say what would count as enough.",
+    "sideBTitle": "Excellence",
+    "sideBBody": "Excellence is real. Flattening every distinction to avoid an awkward gap also flattens the work.",
+    "sideBMerits": "Excellence protects attention and keeps a downside from being ignored.",
+    "sideBLimits": "Excellence can be an excuse for a low ceiling, or for a comfort that only the already secure can afford.",
+    "thinkersA": [
+      "Equality"
+    ],
+    "thinkersB": [
+      "Excellence"
+    ],
+    "prompt": "Where is a gap an injustice, and where is it the result of a practice you do not want to punish?",
+    "sources": [
+      {
+        "label": "philosophy",
+        "detail": "Original contrast for this library. The two sides are serious positions, not caricatures, and no quotation is invented."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Equality: A start that depends on your parents' postcode is not a meritocracy, whatever the prizes say. Excellence: Excellence is real. Flattening every distinction to avoid an awkward gap also flattens the work.",
+      "example": "For example, a decision that only hears one of these names has not yet held the argument."
+    }
+  },
+  {
+    "slug": "roots-and-mobility",
+    "title": "Roots and Mobility",
+    "sideATitle": "Roots",
+    "sideABody": "A place, a language, and a long neighbourliness are goods. A labour market that treats people as freight wastes them.",
+    "sideAMerits": "Roots concentrates effort and makes a long project rational.",
+    "sideALimits": "Roots without a limit consumes the people who carry it and can no longer say what would count as enough.",
+    "sideBTitle": "Mobility",
+    "sideBBody": "The freedom to leave a bad town, a bad firm, or a bad family is also a good. Roots can be a trap with a lovely story.",
+    "sideBMerits": "Mobility protects attention and keeps a downside from being ignored.",
+    "sideBLimits": "Mobility can be an excuse for a low ceiling, or for a comfort that only the already secure can afford.",
+    "thinkersA": [
+      "Roots"
+    ],
+    "thinkersB": [
+      "Mobility"
+    ],
+    "prompt": "What would you lose by moving, and who is not allowed to move?",
+    "sources": [
+      {
+        "label": "global",
+        "detail": "Original contrast for this library. The two sides are serious positions, not caricatures, and no quotation is invented."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Roots: A place, a language, and a long neighbourliness are goods. A labour market that treats people as freight wastes them. Mobility: The freedom to leave a bad town, a bad firm, or a bad family is also a good. Roots can be a trap with a lovely story.",
+      "example": "For example, a decision that only hears one of these names has not yet held the argument."
+    }
+  },
+  {
+    "slug": "wealth-and-status",
+    "title": "Wealth as security and Status",
+    "sideATitle": "Wealth as security",
+    "sideABody": "Security — the ability to absorb a shock — is a rational aim. Housel's 'enough' lives here.",
+    "sideAMerits": "Wealth as security concentrates effort and makes a long project rational.",
+    "sideALimits": "Wealth as security without a limit consumes the people who carry it and can no longer say what would count as enough.",
+    "sideBTitle": "Status",
+    "sideBBody": "Status is the hidden currency. People trade security for a title and call it ambition.",
+    "sideBMerits": "Status protects attention and keeps a downside from being ignored.",
+    "sideBLimits": "Status can be an excuse for a low ceiling, or for a comfort that only the already secure can afford.",
+    "thinkersA": [
+      "Wealth as security"
+    ],
+    "thinkersB": [
+      "Status"
+    ],
+    "prompt": "Which recent purchase was safety, and which was an audience?",
+    "sources": [
+      {
+        "label": "wealth",
+        "detail": "Original contrast for this library. The two sides are serious positions, not caricatures, and no quotation is invented."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Wealth as security: Security — the ability to absorb a shock — is a rational aim. Housel's 'enough' lives here. Status: Status is the hidden currency. People trade security for a title and call it ambition.",
+      "example": "For example, a decision that only hears one of these names has not yet held the argument."
+    }
+  },
+  {
+    "slug": "science-and-precaution",
+    "title": "Inquiry and Precaution",
+    "sideATitle": "Inquiry",
+    "sideABody": "A question you are not allowed to ask becomes a dogma. Carson's critics tried this move, and the evidence still mattered.",
+    "sideAMerits": "Inquiry concentrates effort and makes a long project rational.",
+    "sideALimits": "Inquiry without a limit consumes the people who carry it and can no longer say what would count as enough.",
+    "sideBTitle": "Precaution",
+    "sideBBody": "Some experiments harm people who did not volunteer. Precaution is not anti-science. It is a rule about whose body is the lab.",
+    "sideBMerits": "Precaution protects attention and keeps a downside from being ignored.",
+    "sideBLimits": "Precaution can be an excuse for a low ceiling, or for a comfort that only the already secure can afford.",
+    "thinkersA": [
+      "Inquiry"
+    ],
+    "thinkersB": [
+      "Precaution"
+    ],
+    "prompt": "What would you want known before a product reached your own child?",
+    "sources": [
+      {
+        "label": "innovation",
+        "detail": "Original contrast for this library. The two sides are serious positions, not caricatures, and no quotation is invented."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Inquiry: A question you are not allowed to ask becomes a dogma. Carson's critics tried this move, and the evidence still mattered. Precaution: Some experiments harm people who did not volunteer. Precaution is not anti-science. It is a rule about whose body is the lab.",
+      "example": "For example, a decision that only hears one of these names has not yet held the argument."
+    }
+  },
+  {
+    "slug": "humour-and-seriousness",
+    "title": "Humour and Seriousness",
+    "sideATitle": "Humour",
+    "sideABody": "Humour is how a group tells the truth when solemnity is captured. It punctures rank.",
+    "sideAMerits": "Humour concentrates effort and makes a long project rational.",
+    "sideALimits": "Humour without a limit consumes the people who carry it and can no longer say what would count as enough.",
+    "sideBTitle": "Seriousness",
+    "sideBBody": "Humour is also how cruelty gets a laugh and ends the discussion. Not every joke is a critique.",
+    "sideBMerits": "Seriousness protects attention and keeps a downside from being ignored.",
+    "sideBLimits": "Seriousness can be an excuse for a low ceiling, or for a comfort that only the already secure can afford.",
+    "thinkersA": [
+      "Humour"
+    ],
+    "thinkersB": [
+      "Seriousness"
+    ],
+    "prompt": "Which joke in your last meeting was courage, and which was a way to avoid a fact?",
+    "sources": [
+      {
+        "label": "psychology",
+        "detail": "Original contrast for this library. The two sides are serious positions, not caricatures, and no quotation is invented."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Humour: Humour is how a group tells the truth when solemnity is captured. It punctures rank. Seriousness: Humour is also how cruelty gets a laugh and ends the discussion. Not every joke is a critique.",
+      "example": "For example, a decision that only hears one of these names has not yet held the argument."
+    }
+  },
+  {
+    "slug": "loyalty-to-people-and-loyalty-to-principles",
+    "title": "Loyalty to people and Loyalty to principles",
+    "sideATitle": "Loyalty to people",
+    "sideABody": "Institutions are made of persons. Abandoning them at the first disappointment produces no one who will stay for a hard reform.",
+    "sideAMerits": "Loyalty to people concentrates effort and makes a long project rational.",
+    "sideALimits": "Loyalty to people without a limit consumes the people who carry it and can no longer say what would count as enough.",
+    "sideBTitle": "Loyalty to principles",
+    "sideBBody": "Loyalty to a person who has left the principle is how scandals ripen. The friend is not the standard.",
+    "sideBMerits": "Loyalty to principles protects attention and keeps a downside from being ignored.",
+    "sideBLimits": "Loyalty to principles can be an excuse for a low ceiling, or for a comfort that only the already secure can afford.",
+    "thinkersA": [
+      "Loyalty to people"
+    ],
+    "thinkersB": [
+      "Loyalty to principles"
+    ],
+    "prompt": "Who would you disappoint in order to keep a rule you have preached?",
+    "sources": [
+      {
+        "label": "philosophy",
+        "detail": "Original contrast for this library. The two sides are serious positions, not caricatures, and no quotation is invented."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Loyalty to people: Institutions are made of persons. Abandoning them at the first disappointment produces no one who will stay for a hard reform. Loyalty to principles: Loyalty to a person who has left the principle is how scandals ripen. The friend is not the standard.",
+      "example": "For example, a decision that only hears one of these names has not yet held the argument."
+    }
+  },
+  {
+    "slug": "global-trade-and-local-resilience",
+    "title": "Trade and Local resilience",
+    "sideATitle": "Trade",
+    "sideABody": "Trade is how a place escapes the limits of its soil and its skills. Autarky has a body count.",
+    "sideAMerits": "Trade concentrates effort and makes a long project rational.",
+    "sideALimits": "Trade without a limit consumes the people who carry it and can no longer say what would count as enough.",
+    "sideBTitle": "Local resilience",
+    "sideBBody": "A supply chain with no slack is a fair-weather miracle. Resilience is a cost, not a nostalgia.",
+    "sideBMerits": "Local resilience protects attention and keeps a downside from being ignored.",
+    "sideBLimits": "Local resilience can be an excuse for a low ceiling, or for a comfort that only the already secure can afford.",
+    "thinkersA": [
+      "Trade"
+    ],
+    "thinkersB": [
+      "Local resilience"
+    ],
+    "prompt": "What do you buy from far away that you could not survive a year without, and what spare would you pay for?",
+    "sources": [
+      {
+        "label": "global",
+        "detail": "Original contrast for this library. The two sides are serious positions, not caricatures, and no quotation is invented."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Trade: Trade is how a place escapes the limits of its soil and its skills. Autarky has a body count. Local resilience: A supply chain with no slack is a fair-weather miracle. Resilience is a cost, not a nostalgia.",
+      "example": "For example, a decision that only hears one of these names has not yet held the argument."
+    }
+  },
+  {
+    "slug": "punishment-and-repair",
+    "title": "Punishment and Repair",
+    "sideATitle": "Punishment",
+    "sideABody": "A sanction that never arrives teaches the calculation. Deterrence is not sadism. It is information.",
+    "sideAMerits": "Punishment concentrates effort and makes a long project rational.",
+    "sideALimits": "Punishment without a limit consumes the people who carry it and can no longer say what would count as enough.",
+    "sideBTitle": "Repair",
+    "sideBBody": "A sanction that cannot restore the harmed person is only a spectacle. Repair asks what would make the damage smaller.",
+    "sideBMerits": "Repair protects attention and keeps a downside from being ignored.",
+    "sideBLimits": "Repair can be an excuse for a low ceiling, or for a comfort that only the already secure can afford.",
+    "thinkersA": [
+      "Punishment"
+    ],
+    "thinkersB": [
+      "Repair"
+    ],
+    "prompt": "After the last breach of trust you handled, who was protected, and who was only displayed?",
+    "sources": [
+      {
+        "label": "power",
+        "detail": "Original contrast for this library. The two sides are serious positions, not caricatures, and no quotation is invented."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Punishment: A sanction that never arrives teaches the calculation. Deterrence is not sadism. It is information. Repair: A sanction that cannot restore the harmed person is only a spectacle. Repair asks what would make the damage smaller.",
+      "example": "For example, a decision that only hears one of these names has not yet held the argument."
+    }
+  },
+  {
+    "slug": "charisma-and-institutions",
+    "title": "Charisma and Institutions",
+    "sideATitle": "Charisma",
+    "sideABody": "A person can move a stuck organisation. Weber's charismatic authority is a real force, not a smear.",
+    "sideAMerits": "Charisma concentrates effort and makes a long project rational.",
+    "sideALimits": "Charisma without a limit consumes the people who carry it and can no longer say what would count as enough.",
+    "sideBTitle": "Institutions",
+    "sideBBody": "A result that depends on one person's mood will not survive their boredom. Institutions are how a good idea outlives a face.",
+    "sideBMerits": "Institutions protects attention and keeps a downside from being ignored.",
+    "sideBLimits": "Institutions can be an excuse for a low ceiling, or for a comfort that only the already secure can afford.",
+    "thinkersA": [
+      "Charisma"
+    ],
+    "thinkersB": [
+      "Institutions"
+    ],
+    "prompt": "What in your firm would still happen if the most admired person left in June?",
+    "sources": [
+      {
+        "label": "business",
+        "detail": "Original contrast for this library. The two sides are serious positions, not caricatures, and no quotation is invented."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Charisma: A person can move a stuck organisation. Weber's charismatic authority is a real force, not a smear. Institutions: A result that depends on one person's mood will not survive their boredom. Institutions are how a good idea outlives a face.",
+      "example": "For example, a decision that only hears one of these names has not yet held the argument."
+    }
+  },
+  {
+    "slug": "digital-speed-and-embodied-work",
+    "title": "Digital speed and Embodied work",
+    "sideATitle": "Digital speed",
+    "sideABody": "Software can copy a solution at almost no marginal cost. That fact reorganises industries.",
+    "sideAMerits": "Digital speed concentrates effort and makes a long project rational.",
+    "sideALimits": "Digital speed without a limit consumes the people who carry it and can no longer say what would count as enough.",
+    "sideBTitle": "Embodied work",
+    "sideBBody": "Care, food, repair, and teaching happen in bodies and places. A model that treats them as content will underpay them and then act surprised.",
+    "sideBMerits": "Embodied work protects attention and keeps a downside from being ignored.",
+    "sideBLimits": "Embodied work can be an excuse for a low ceiling, or for a comfort that only the already secure can afford.",
+    "thinkersA": [
+      "Digital speed"
+    ],
+    "thinkersB": [
+      "Embodied work"
+    ],
+    "prompt": "Which part of your product is a copy, and which part still requires a person in a room?",
+    "sources": [
+      {
+        "label": "innovation",
+        "detail": "Original contrast for this library. The two sides are serious positions, not caricatures, and no quotation is invented."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Digital speed: Software can copy a solution at almost no marginal cost. That fact reorganises industries. Embodied work: Care, food, repair, and teaching happen in bodies and places. A model that treats them as content will underpay them and then act surprised.",
+      "example": "For example, a decision that only hears one of these names has not yet held the argument."
+    }
+  },
+  {
+    "slug": "history-and-analogy",
+    "title": "History and Analogy",
+    "sideATitle": "History",
+    "sideABody": "History is the record of constraints. Ignoring it is how firms repeat a regulation's origin story as if it were spite.",
+    "sideAMerits": "History concentrates effort and makes a long project rational.",
+    "sideALimits": "History without a limit consumes the people who carry it and can no longer say what would count as enough.",
+    "sideBTitle": "Analogy",
+    "sideBBody": "Analogy is how a past case kidnaps a present one. Two situations that rhyme can still differ in the one fact that matters.",
+    "sideBMerits": "Analogy protects attention and keeps a downside from being ignored.",
+    "sideBLimits": "Analogy can be an excuse for a low ceiling, or for a comfort that only the already secure can afford.",
+    "thinkersA": [
+      "History"
+    ],
+    "thinkersB": [
+      "Analogy"
+    ],
+    "prompt": "Which past example is running your decision, and which fact would make it a bad rhyme?",
+    "sources": [
+      {
+        "label": "history",
+        "detail": "Original contrast for this library. The two sides are serious positions, not caricatures, and no quotation is invented."
+      }
+    ],
+    "plainWords": {
+      "meaning": "History: History is the record of constraints. Ignoring it is how firms repeat a regulation's origin story as if it were spite. Analogy: Analogy is how a past case kidnaps a present one. Two situations that rhyme can still differ in the one fact that matters.",
+      "example": "For example, a decision that only hears one of these names has not yet held the argument."
+    }
+  },
+  {
+    "slug": "faith-and-reason",
+    "title": "Faith and Reason",
+    "sideATitle": "Faith",
+    "sideABody": "A tradition of worship holds goods — limit, gratitude, a people — that a meeting agenda will not generate.",
+    "sideAMerits": "Faith concentrates effort and makes a long project rational.",
+    "sideALimits": "Faith without a limit consumes the people who carry it and can no longer say what would count as enough.",
+    "sideBTitle": "Reason",
+    "sideBBody": "A faith that cannot survive a question has already chosen fear. Reason is not an enemy of reverence. It is an enemy of exemption.",
+    "sideBMerits": "Reason protects attention and keeps a downside from being ignored.",
+    "sideBLimits": "Reason can be an excuse for a low ceiling, or for a comfort that only the already secure can afford.",
+    "thinkersA": [
+      "Faith"
+    ],
+    "thinkersB": [
+      "Reason"
+    ],
+    "prompt": "Where does your own tradition ask to be spared a question you would put to someone else's?",
+    "sources": [
+      {
+        "label": "philosophy",
+        "detail": "Original contrast for this library. The two sides are serious positions, not caricatures, and no quotation is invented."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Faith: A tradition of worship holds goods — limit, gratitude, a people — that a meeting agenda will not generate. Reason: A faith that cannot survive a question has already chosen fear. Reason is not an enemy of reverence. It is an enemy of exemption.",
+      "example": "For example, a decision that only hears one of these names has not yet held the argument."
+    }
+  },
+  {
+    "slug": "individual-genius-and-collective-craft",
+    "title": "Individual genius and Collective craft",
+    "sideATitle": "Individual genius",
+    "sideABody": "Some breakthroughs really do have a name attached. Pretending otherwise is a different myth.",
+    "sideAMerits": "Individual genius concentrates effort and makes a long project rational.",
+    "sideALimits": "Individual genius without a limit consumes the people who carry it and can no longer say what would count as enough.",
+    "sideBTitle": "Collective craft",
+    "sideBBody": "Most durable work is a craft of many hands. The genius story is often the editable part of a narrative fallacy.",
+    "sideBMerits": "Collective craft protects attention and keeps a downside from being ignored.",
+    "sideBLimits": "Collective craft can be an excuse for a low ceiling, or for a comfort that only the already secure can afford.",
+    "thinkersA": [
+      "Individual genius"
+    ],
+    "thinkersB": [
+      "Collective craft"
+    ],
+    "prompt": "Whose name is on the work, and who would have to be removed for the work to stop?",
+    "sources": [
+      {
+        "label": "innovation",
+        "detail": "Original contrast for this library. The two sides are serious positions, not caricatures, and no quotation is invented."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Individual genius: Some breakthroughs really do have a name attached. Pretending otherwise is a different myth. Collective craft: Most durable work is a craft of many hands. The genius story is often the editable part of a narrative fallacy.",
+      "example": "For example, a decision that only hears one of these names has not yet held the argument."
+    }
+  },
+  {
+    "slug": "growth-and-maintenance",
+    "title": "Growth and Maintenance",
+    "sideATitle": "Growth",
+    "sideABody": "Growth is how new people get a livelihood and how a decaying system is replaced.",
+    "sideAMerits": "Growth concentrates effort and makes a long project rational.",
+    "sideALimits": "Growth without a limit consumes the people who carry it and can no longer say what would count as enough.",
+    "sideBTitle": "Maintenance",
+    "sideBBody": "Maintenance is the unglamorous condition of not falling down. A culture that only rewards the new will inherit ruins.",
+    "sideBMerits": "Maintenance protects attention and keeps a downside from being ignored.",
+    "sideBLimits": "Maintenance can be an excuse for a low ceiling, or for a comfort that only the already secure can afford.",
+    "thinkersA": [
+      "Growth"
+    ],
+    "thinkersB": [
+      "Maintenance"
+    ],
+    "prompt": "What are you failing to maintain because it does not look like a launch?",
+    "sources": [
+      {
+        "label": "business",
+        "detail": "Original contrast for this library. The two sides are serious positions, not caricatures, and no quotation is invented."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Growth: Growth is how new people get a livelihood and how a decaying system is replaced. Maintenance: Maintenance is the unglamorous condition of not falling down. A culture that only rewards the new will inherit ruins.",
+      "example": "For example, a decision that only hears one of these names has not yet held the argument."
+    }
+  },
+  {
+    "slug": "honesty-and-kindness",
+    "title": "Honesty and Kindness",
+    "sideATitle": "Honesty",
+    "sideABody": "A kindness that lies about a performance leaves the person unarmed. Honesty is a form of respect.",
+    "sideAMerits": "Honesty concentrates effort and makes a long project rational.",
+    "sideALimits": "Honesty without a limit consumes the people who carry it and can no longer say what would count as enough.",
+    "sideBTitle": "Kindness",
+    "sideBBody": "Honesty without care is often status. The pleasure of being the truth-teller is not a virtue.",
+    "sideBMerits": "Kindness protects attention and keeps a downside from being ignored.",
+    "sideBLimits": "Kindness can be an excuse for a low ceiling, or for a comfort that only the already secure can afford.",
+    "thinkersA": [
+      "Honesty"
+    ],
+    "thinkersB": [
+      "Kindness"
+    ],
+    "prompt": "Where have you used honesty to win, and where have you used kindness to avoid a fact?",
+    "sources": [
+      {
+        "label": "psychology",
+        "detail": "Original contrast for this library. The two sides are serious positions, not caricatures, and no quotation is invented."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Honesty: A kindness that lies about a performance leaves the person unarmed. Honesty is a form of respect. Kindness: Honesty without care is often status. The pleasure of being the truth-teller is not a virtue.",
+      "example": "For example, a decision that only hears one of these names has not yet held the argument."
+    }
+  },
+  {
+    "slug": "exit-and-voice",
+    "title": "Exit and Voice",
+    "sideATitle": "Exit",
+    "sideABody": "Hirschman argued that leaving — a job, a product, a country — is one way to signal failure. Exit is information.",
+    "sideAMerits": "Exit concentrates effort and makes a long project rational.",
+    "sideALimits": "Exit without a limit consumes the people who carry it and can no longer say what would count as enough.",
+    "sideBTitle": "Voice",
+    "sideBBody": "Voice is the other way: staying to argue. A firm that makes exit easy and voice useless will only hear from people as they go.",
+    "sideBMerits": "Voice protects attention and keeps a downside from being ignored.",
+    "sideBLimits": "Voice can be an excuse for a low ceiling, or for a comfort that only the already secure can afford.",
+    "thinkersA": [
+      "Exit"
+    ],
+    "thinkersB": [
+      "Voice"
+    ],
+    "prompt": "Do people in your organisation fix things, or do they update their résumés?",
+    "sources": [
+      {
+        "label": "business",
+        "detail": "Original contrast for this library. The two sides are serious positions, not caricatures, and no quotation is invented."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Exit: Hirschman argued that leaving — a job, a product, a country — is one way to signal failure. Exit is information. Voice: Voice is the other way: staying to argue. A firm that makes exit easy and voice useless will only hear from people as they go.",
+      "example": "For example, a decision that only hears one of these names has not yet held the argument."
+    }
+  },
+  {
+    "slug": "measurement-and-meaning",
+    "title": "Measurement and Meaning",
+    "sideATitle": "Measurement",
+    "sideABody": "What you do not measure, you will romanticise or ignore. A count is a discipline.",
+    "sideAMerits": "Measurement concentrates effort and makes a long project rational.",
+    "sideALimits": "Measurement without a limit consumes the people who carry it and can no longer say what would count as enough.",
+    "sideBTitle": "Meaning",
+    "sideBBody": "What you measure becomes the meaning. Goodhart's warning sits on this side. A life reduced to indicators is a thin life.",
+    "sideBMerits": "Meaning protects attention and keeps a downside from being ignored.",
+    "sideBLimits": "Meaning can be an excuse for a low ceiling, or for a comfort that only the already secure can afford.",
+    "thinkersA": [
+      "Measurement"
+    ],
+    "thinkersB": [
+      "Meaning"
+    ],
+    "prompt": "Which number has started to replace the purpose it was meant to serve?",
+    "sources": [
+      {
+        "label": "decision",
+        "detail": "Original contrast for this library. The two sides are serious positions, not caricatures, and no quotation is invented."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Measurement: What you do not measure, you will romanticise or ignore. A count is a discipline. Meaning: What you measure becomes the meaning. Goodhart's warning sits on this side. A life reduced to indicators is a thin life.",
+      "example": "For example, a decision that only hears one of these names has not yet held the argument."
+    }
+  },
+  {
+    "slug": "courage-and-recklessness",
+    "title": "Courage and Recklessness",
+    "sideATitle": "Courage",
+    "sideABody": "Courage is action when the risk is real and the reason is sufficient. Without it, prudence is only fear with a vocabulary.",
+    "sideAMerits": "Courage concentrates effort and makes a long project rational.",
+    "sideALimits": "Courage without a limit consumes the people who carry it and can no longer say what would count as enough.",
+    "sideBTitle": "Recklessness",
+    "sideBBody": "Recklessness is courage's costume when the downside falls on someone else. Skin in the game is the test.",
+    "sideBMerits": "Recklessness protects attention and keeps a downside from being ignored.",
+    "sideBLimits": "Recklessness can be an excuse for a low ceiling, or for a comfort that only the already secure can afford.",
+    "thinkersA": [
+      "Courage"
+    ],
+    "thinkersB": [
+      "Recklessness"
+    ],
+    "prompt": "Whose loss is it if you are wrong, and did you say that before you asked them to applaud?",
+    "sources": [
+      {
+        "label": "decision",
+        "detail": "Original contrast for this library. The two sides are serious positions, not caricatures, and no quotation is invented."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Courage: Courage is action when the risk is real and the reason is sufficient. Without it, prudence is only fear with a vocabulary. Recklessness: Recklessness is courage's costume when the downside falls on someone else. Skin in the game is the test.",
+      "example": "For example, a decision that only hears one of these names has not yet held the argument."
+    }
+  },
+  {
+    "slug": "memory-and-forgetting",
+    "title": "Memory and Forgetting",
+    "sideATitle": "Memory",
+    "sideABody": "A firm that forgets its last accident will schedule the next one. Memory is a safety system.",
+    "sideAMerits": "Memory concentrates effort and makes a long project rational.",
+    "sideALimits": "Memory without a limit consumes the people who carry it and can no longer say what would count as enough.",
+    "sideBTitle": "Forgetting",
+    "sideBBody": "A firm that cannot forget a grievance cannot hire, merge, or change. Forgetting, chosen rather than denied, is also a skill.",
+    "sideBMerits": "Forgetting protects attention and keeps a downside from being ignored.",
+    "sideBLimits": "Forgetting can be an excuse for a low ceiling, or for a comfort that only the already secure can afford.",
+    "thinkersA": [
+      "Memory"
+    ],
+    "thinkersB": [
+      "Forgetting"
+    ],
+    "prompt": "What should be written down so it cannot be lost, and what should be formally laid down so it cannot rule?",
+    "sources": [
+      {
+        "label": "psychology",
+        "detail": "Original contrast for this library. The two sides are serious positions, not caricatures, and no quotation is invented."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Memory: A firm that forgets its last accident will schedule the next one. Memory is a safety system. Forgetting: A firm that cannot forget a grievance cannot hire, merge, or change. Forgetting, chosen rather than denied, is also a skill.",
+      "example": "For example, a decision that only hears one of these names has not yet held the argument."
+    }
+  },
+  {
+    "slug": "abundance-and-focus",
+    "title": "Abundance and Focus",
+    "sideATitle": "Abundance",
+    "sideABody": "Optionality — keeping several paths — is rational when the future is wide. Closing too early is a way of being wrong forever.",
+    "sideAMerits": "Abundance concentrates effort and makes a long project rational.",
+    "sideALimits": "Abundance without a limit consumes the people who carry it and can no longer say what would count as enough.",
+    "sideBTitle": "Focus",
+    "sideBBody": "Focus is how a path becomes a skill. Infinite options are a way of never paying the cost of a choice.",
+    "sideBMerits": "Focus protects attention and keeps a downside from being ignored.",
+    "sideBLimits": "Focus can be an excuse for a low ceiling, or for a comfort that only the already secure can afford.",
+    "thinkersA": [
+      "Abundance"
+    ],
+    "thinkersB": [
+      "Focus"
+    ],
+    "prompt": "What are you keeping open that is now only a way to avoid the work?",
+    "sources": [
+      {
+        "label": "decision",
+        "detail": "Original contrast for this library. The two sides are serious positions, not caricatures, and no quotation is invented."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Abundance: Optionality — keeping several paths — is rational when the future is wide. Closing too early is a way of being wrong forever. Focus: Focus is how a path becomes a skill. Infinite options are a way of never paying the cost of a choice.",
+      "example": "For example, a decision that only hears one of these names has not yet held the argument."
+    }
+  },
+  {
+    "slug": "humanism-and-technique",
+    "title": "Humanism and Technique",
+    "sideATitle": "Humanism",
+    "sideABody": "A technique that cannot say what it is for will optimise a process into a harm. The question of ends is not soft.",
+    "sideAMerits": "Humanism concentrates effort and makes a long project rational.",
+    "sideALimits": "Humanism without a limit consumes the people who carry it and can no longer say what would count as enough.",
+    "sideBTitle": "Technique",
+    "sideBBody": "Ends without technique are speeches. Someone still has to be able to do the thing. Contempt for skill is a luxury.",
+    "sideBMerits": "Technique protects attention and keeps a downside from being ignored.",
+    "sideBLimits": "Technique can be an excuse for a low ceiling, or for a comfort that only the already secure can afford.",
+    "thinkersA": [
+      "Humanism"
+    ],
+    "thinkersB": [
+      "Technique"
+    ],
+    "prompt": "Where has a tool started choosing the goal, and where has a value refused to learn a method?",
+    "sources": [
+      {
+        "label": "philosophy",
+        "detail": "Original contrast for this library. The two sides are serious positions, not caricatures, and no quotation is invented."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Humanism: A technique that cannot say what it is for will optimise a process into a harm. The question of ends is not soft. Technique: Ends without technique are speeches. Someone still has to be able to do the thing. Contempt for skill is a luxury.",
+      "example": "For example, a decision that only hears one of these names has not yet held the argument."
+    }
+  },
+  {
+    "slug": "elite-and-common-knowledge",
+    "title": "Expert knowledge and Common knowledge",
+    "sideATitle": "Expert knowledge",
+    "sideABody": "A trained eye sees what a crowd misses. Dismissing that as elitism gets people killed in hospitals and in cockpits.",
+    "sideAMerits": "Expert knowledge concentrates effort and makes a long project rational.",
+    "sideALimits": "Expert knowledge without a limit consumes the people who carry it and can no longer say what would count as enough.",
+    "sideBTitle": "Common knowledge",
+    "sideBBody": "A closed elite starts to talk only to itself. Common knowledge — what everyone knows that everyone knows — is how a standard spreads.",
+    "sideBMerits": "Common knowledge protects attention and keeps a downside from being ignored.",
+    "sideBLimits": "Common knowledge can be an excuse for a low ceiling, or for a comfort that only the already secure can afford.",
+    "thinkersA": [
+      "Expert knowledge"
+    ],
+    "thinkersB": [
+      "Common knowledge"
+    ],
+    "prompt": "What does your profession know that it will not explain in plain words, and is the secrecy still serving the public?",
+    "sources": [
+      {
+        "label": "power",
+        "detail": "Original contrast for this library. The two sides are serious positions, not caricatures, and no quotation is invented."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Expert knowledge: A trained eye sees what a crowd misses. Dismissing that as elitism gets people killed in hospitals and in cockpits. Common knowledge: A closed elite starts to talk only to itself. Common knowledge — what everyone knows that everyone knows — is how a standard spreads.",
+      "example": "For example, a decision that only hears one of these names has not yet held the argument."
+    }
+  },
+  {
+    "slug": "stability-and-experiment",
+    "title": "Stability and Experiment",
+    "sideATitle": "Stability",
+    "sideABody": "People build lives on predictable rules. A firm that experiments with payroll and safety is not bold. It is careless.",
+    "sideAMerits": "Stability concentrates effort and makes a long project rational.",
+    "sideALimits": "Stability without a limit consumes the people who carry it and can no longer say what would count as enough.",
+    "sideBTitle": "Experiment",
+    "sideBBody": "A firm that never experiments ages inside a rule that the world has left. Small, reversible tests are how you learn without betting the house.",
+    "sideBMerits": "Experiment protects attention and keeps a downside from being ignored.",
+    "sideBLimits": "Experiment can be an excuse for a low ceiling, or for a comfort that only the already secure can afford.",
+    "thinkersA": [
+      "Stability"
+    ],
+    "thinkersB": [
+      "Experiment"
+    ],
+    "prompt": "Which experiments are you refusing because they would embarrass a senior person?",
+    "sources": [
+      {
+        "label": "innovation",
+        "detail": "Original contrast for this library. The two sides are serious positions, not caricatures, and no quotation is invented."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Stability: People build lives on predictable rules. A firm that experiments with payroll and safety is not bold. It is careless. Experiment: A firm that never experiments ages inside a rule that the world has left. Small, reversible tests are how you learn without betting the house.",
+      "example": "For example, a decision that only hears one of these names has not yet held the argument."
+    }
+  },
+  {
+    "slug": "self-reliance-and-dependence",
+    "title": "Self-reliance and Dependence",
+    "sideATitle": "Self-reliance",
+    "sideABody": "The ability to stand without a patron is a real freedom. Emerson's theme, stripped of his cosmos, still names a dignity.",
+    "sideAMerits": "Self-reliance concentrates effort and makes a long project rational.",
+    "sideALimits": "Self-reliance without a limit consumes the people who carry it and can no longer say what would count as enough.",
+    "sideBTitle": "Dependence",
+    "sideBBody": "Every able person stands on teachers, infrastructure, and luck. A myth of pure self-reliance is usually a forgetfulness.",
+    "sideBMerits": "Dependence protects attention and keeps a downside from being ignored.",
+    "sideBLimits": "Dependence can be an excuse for a low ceiling, or for a comfort that only the already secure can afford.",
+    "thinkersA": [
+      "Self-reliance"
+    ],
+    "thinkersB": [
+      "Dependence"
+    ],
+    "prompt": "What help are you unwilling to acknowledge because it would complicate a story of merit?",
+    "sources": [
+      {
+        "label": "philosophy",
+        "detail": "Original contrast for this library. The two sides are serious positions, not caricatures, and no quotation is invented."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Self-reliance: The ability to stand without a patron is a real freedom. Emerson's theme, stripped of his cosmos, still names a dignity. Dependence: Every able person stands on teachers, infrastructure, and luck. A myth of pure self-reliance is usually a forgetfulness.",
+      "example": "For example, a decision that only hears one of these names has not yet held the argument."
+    }
+  },
+  {
+    "slug": "beauty-and-utility",
+    "title": "Beauty and Utility",
+    "sideATitle": "Beauty",
+    "sideABody": "A thing made only to function often fails to function, because people will not care for it. Beauty is a kind of durability.",
+    "sideAMerits": "Beauty concentrates effort and makes a long project rational.",
+    "sideALimits": "Beauty without a limit consumes the people who carry it and can no longer say what would count as enough.",
+    "sideBTitle": "Utility",
+    "sideBBody": "Beauty can be a tax on the people who pay for someone else's taste. Utility is how a tool reaches a person who is not your client of taste.",
+    "sideBMerits": "Utility protects attention and keeps a downside from being ignored.",
+    "sideBLimits": "Utility can be an excuse for a low ceiling, or for a comfort that only the already secure can afford.",
+    "thinkersA": [
+      "Beauty"
+    ],
+    "thinkersB": [
+      "Utility"
+    ],
+    "prompt": "What have you made lovely for the buyer and hard for the person who has to live with it?",
+    "sources": [
+      {
+        "label": "arts",
+        "detail": "Original contrast for this library. The two sides are serious positions, not caricatures, and no quotation is invented."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Beauty: A thing made only to function often fails to function, because people will not care for it. Beauty is a kind of durability. Utility: Beauty can be a tax on the people who pay for someone else's taste. Utility is how a tool reaches a person who is not your client of taste.",
+      "example": "For example, a decision that only hears one of these names has not yet held the argument."
+    }
+  },
+  {
+    "slug": "national-interest-and-human-dignity",
+    "title": "National interest and Human dignity",
+    "sideATitle": "National interest",
+    "sideABody": "A state that cannot prefer its own people's safety will not remain a state, and the sermon that denies this does not govern.",
+    "sideAMerits": "National interest concentrates effort and makes a long project rational.",
+    "sideALimits": "National interest without a limit consumes the people who carry it and can no longer say what would count as enough.",
+    "sideBTitle": "Human dignity",
+    "sideBBody": "A national interest defined so that outsiders have no standing becomes a permission for cruelty. Dignity is the limit on the interest.",
+    "sideBMerits": "Human dignity protects attention and keeps a downside from being ignored.",
+    "sideBLimits": "Human dignity can be an excuse for a low ceiling, or for a comfort that only the already secure can afford.",
+    "thinkersA": [
+      "National interest"
+    ],
+    "thinkersB": [
+      "Human dignity"
+    ],
+    "prompt": "Where does your country's interest, or your firm's, stop being a reason and start being an alibi?",
+    "sources": [
+      {
+        "label": "global",
+        "detail": "Original contrast for this library. The two sides are serious positions, not caricatures, and no quotation is invented."
+      }
+    ],
+    "plainWords": {
+      "meaning": "National interest: A state that cannot prefer its own people's safety will not remain a state, and the sermon that denies this does not govern. Human dignity: A national interest defined so that outsiders have no standing becomes a permission for cruelty. Dignity is the limit on the interest.",
+      "example": "For example, a decision that only hears one of these names has not yet held the argument."
+    }
+  },
+  {
+    "slug": "patience-and-urgency",
+    "title": "Patience and Urgency",
+    "sideATitle": "Patience",
+    "sideABody": "Compounding, skill, and trust are patient goods. Urgency that raids them for a quarterly story spends the seed.",
+    "sideAMerits": "Patience concentrates effort and makes a long project rational.",
+    "sideALimits": "Patience without a limit consumes the people who carry it and can no longer say what would count as enough.",
+    "sideBTitle": "Urgency",
+    "sideBBody": "Urgency is how you meet a real deadline: a person in danger, a market window, a failing structure. Patience can be the costume of neglect.",
+    "sideBMerits": "Urgency protects attention and keeps a downside from being ignored.",
+    "sideBLimits": "Urgency can be an excuse for a low ceiling, or for a comfort that only the already secure can afford.",
+    "thinkersA": [
+      "Patience"
+    ],
+    "thinkersB": [
+      "Urgency"
+    ],
+    "prompt": "What are you calling patience that is fear, and what are you calling urgency that is panic?",
+    "sources": [
+      {
+        "label": "decision",
+        "detail": "Original contrast for this library. The two sides are serious positions, not caricatures, and no quotation is invented."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Patience: Compounding, skill, and trust are patient goods. Urgency that raids them for a quarterly story spends the seed. Urgency: Urgency is how you meet a real deadline: a person in danger, a market window, a failing structure. Patience can be the costume of neglect.",
+      "example": "For example, a decision that only hears one of these names has not yet held the argument."
+    }
+  },
+  {
+    "slug": "imitation-and-originality",
+    "title": "Imitation and Originality",
+    "sideATitle": "Imitation",
+    "sideABody": "Most skill begins by copying a master. Refusing imitation in the name of originality is how amateurs stay amateur.",
+    "sideAMerits": "Imitation concentrates effort and makes a long project rational.",
+    "sideALimits": "Imitation without a limit consumes the people who carry it and can no longer say what would count as enough.",
+    "sideBTitle": "Originality",
+    "sideBBody": "A firm that only imitates arrives late to a market someone else defined. Originality is the bet that the copy is the risk.",
+    "sideBMerits": "Originality protects attention and keeps a downside from being ignored.",
+    "sideBLimits": "Originality can be an excuse for a low ceiling, or for a comfort that only the already secure can afford.",
+    "thinkersA": [
+      "Imitation"
+    ],
+    "thinkersB": [
+      "Originality"
+    ],
+    "prompt": "What are you copying that you should credit, and what are you copying that you should stop?",
+    "sources": [
+      {
+        "label": "innovation",
+        "detail": "Original contrast for this library. The two sides are serious positions, not caricatures, and no quotation is invented."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Imitation: Most skill begins by copying a master. Refusing imitation in the name of originality is how amateurs stay amateur. Originality: A firm that only imitates arrives late to a market someone else defined. Originality is the bet that the copy is the risk.",
+      "example": "For example, a decision that only hears one of these names has not yet held the argument."
+    }
+  },
+  {
+    "slug": "wealth-creation-and-distribution",
+    "title": "Creation and Distribution",
+    "sideATitle": "Creation",
+    "sideABody": "Without creation there is nothing to distribute but scarcity and a fight. Incentives to build are not a vice.",
+    "sideAMerits": "Creation concentrates effort and makes a long project rational.",
+    "sideALimits": "Creation without a limit consumes the people who carry it and can no longer say what would count as enough.",
+    "sideBTitle": "Distribution",
+    "sideBBody": "Creation that cannot say who is excluded from the gain becomes a story the gainers tell. Distribution is a political choice, not an afterthought.",
+    "sideBMerits": "Distribution protects attention and keeps a downside from being ignored.",
+    "sideBLimits": "Distribution can be an excuse for a low ceiling, or for a comfort that only the already secure can afford.",
+    "thinkersA": [
+      "Creation"
+    ],
+    "thinkersB": [
+      "Distribution"
+    ],
+    "prompt": "Who is outside the gain of the last thing you built, and was that a necessity or a habit?",
+    "sources": [
+      {
+        "label": "wealth",
+        "detail": "Original contrast for this library. The two sides are serious positions, not caricatures, and no quotation is invented."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Creation: Without creation there is nothing to distribute but scarcity and a fight. Incentives to build are not a vice. Distribution: Creation that cannot say who is excluded from the gain becomes a story the gainers tell. Distribution is a political choice, not an afterthought.",
+      "example": "For example, a decision that only hears one of these names has not yet held the argument."
+    }
+  },
+  {
+    "slug": "secular-hope-and-tragic-sense",
+    "title": "Hope and A tragic sense",
+    "sideATitle": "Hope",
+    "sideABody": "Hope is what makes a long reform rational. A politics with no hope is a management of decline.",
+    "sideAMerits": "Hope concentrates effort and makes a long project rational.",
+    "sideALimits": "Hope without a limit consumes the people who carry it and can no longer say what would count as enough.",
+    "sideBTitle": "A tragic sense",
+    "sideBBody": "A tragic sense remembers that goods conflict and that luck is real. Hope that denies this becomes propaganda.",
+    "sideBMerits": "A tragic sense protects attention and keeps a downside from being ignored.",
+    "sideBLimits": "A tragic sense can be an excuse for a low ceiling, or for a comfort that only the already secure can afford.",
+    "thinkersA": [
+      "Hope"
+    ],
+    "thinkersB": [
+      "A tragic sense"
+    ],
+    "prompt": "Where are you selling a hope that your own evidence does not support?",
+    "sources": [
+      {
+        "label": "philosophy",
+        "detail": "Original contrast for this library. The two sides are serious positions, not caricatures, and no quotation is invented."
+      }
+    ],
+    "plainWords": {
+      "meaning": "Hope: Hope is what makes a long reform rational. A politics with no hope is a management of decline. A tragic sense: A tragic sense remembers that goods conflict and that luck is real. Hope that denies this becomes propaganda.",
+      "example": "For example, a decision that only hears one of these names has not yet held the argument."
+    }
+  }
+]

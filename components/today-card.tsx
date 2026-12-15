@@ -100,6 +100,7 @@ export function TodayCard({
   fontStyle = "classic",
   textSize = "standard",
   cardFinish = "gold",
+  userBackground = false,
 }: {
   look: CardLook;
   edition: string;
@@ -124,8 +125,10 @@ export function TodayCard({
   fontStyle?: string;
   textSize?: string;
   cardFinish?: string;
+  userBackground?: boolean;
 }) {
   const typeClass = `card-font-${fontStyle} card-size-${textSize} finish-${cardFinish}`;
+  const ground = userBackground ? { ["--user-bg" as string]: "url(/api/background)" } : undefined;
   const [open, setOpen] = useState(false);
   const [leaving, setLeaving] = useState(false);
   const titleRef = useRef<HTMLHeadingElement>(null);
@@ -154,8 +157,8 @@ export function TodayCard({
 
   if (open) {
     return (
-      <div className="themed-ground" style={style}>
-        {look.artwork ? <img className="atmosphere" src={look.artwork} alt="" /> : null}
+      <div className={`themed-ground${userBackground ? " has-user-bg" : ""}`} style={{ ...style, ...ground }}>
+        {look.artwork && !userBackground ? <img className="atmosphere" src={look.artwork} alt="" /> : null}
         <article className={`reading-view ${typeClass}`}>
           <p className="reading-return">
             <button type="button" className="text-link" onClick={closeReading}>Return to the card</button>
@@ -174,8 +177,8 @@ export function TodayCard({
   }
 
   return (
-    <div className={`stage themed${leaving ? " is-leaving" : ""}`} style={style}>
-      {look.artwork ? <img className="atmosphere" src={look.artwork} alt="" /> : null}
+    <div className={`stage themed${leaving ? " is-leaving" : ""}${userBackground ? " has-user-bg" : ""}`} style={{ ...style, ...ground }}>
+      {look.artwork && !userBackground ? <img className="atmosphere" src={look.artwork} alt="" /> : null}
       <FlipCard
         className={`invite ornament-${look.ornament} ${typeClass}`}
         label={`Thought of the Day, ${edition}`}
