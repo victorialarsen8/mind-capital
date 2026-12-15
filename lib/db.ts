@@ -45,10 +45,33 @@ export function resetDbForTests(client: Client | null) {
 
 const PLAIN_TABLES = ["thinkers", "thoughts", "models", "books", "contrasts", "challenges"];
 
+function resetCachedDb() {
+  globalForDb.__dpClient = undefined;
+  globalForDb.__dpReady = undefined;
+}
+
+export function isTransientDbError(error: unknown) {
+  const parts: string[] = [];
+  let current: unknown = error;
+  for (let depth = 0; depth < 6 && current; depth += 1) {
+    if (current instanceof Error) {
+      parts.push(current.message);
+      const code = (current as { code?: string }).code;
+      if (code) parts.push(code);
+      current = current.cause;
+    } else {
+      parts.push(String(current));
+      break;
+    }
+  }
+  const text = parts.join(" ").toLowerCase();
+  return ["fetch failed", "etimedout", "econnreset", "econnrefused", "socket hang up"].some((token) => text.includes(token));
+}
+
 export async function ensureReady() {
   if (!globalForDb.__dpReady) {
     const client = getDb();
-    globalForDb.__dpReady = client.executeMultiple(SCHEMA).then(async () => {
+    const ready = client.executeMultiple(SCHEMA).then(async () => {
       for (const table of PLAIN_TABLES) {
         const info = await client.execute(`PRAGMA table_info(${table})`);
         const names = info.rows.map((row) => String(row.name));
@@ -56,14 +79,30 @@ export async function ensureReady() {
           await client.execute(`ALTER TABLE ${table} ADD COLUMN plain_words TEXT NOT NULL DEFAULT ''`);
         }
       }
+    }).catch((error: unknown) => {
+      if (globalForDb.__dpReady === ready) resetCachedDb();
+      throw error;
     });
+    globalForDb.__dpReady = ready;
   }
   return globalForDb.__dpReady;
 }
 
+function waitForRetry() {
+  return new Promise((resolve) => setTimeout(resolve, 300));
+}
+
 export async function run(sql: string, args: InValue[] = []) {
-  await ensureReady();
-  return getDb().execute({ sql, args });
+  try {
+    await ensureReady();
+    return await getDb().execute({ sql, args });
+  } catch (error) {
+    if (!isTransientDbError(error)) throw error;
+    resetCachedDb();
+    await waitForRetry();
+    await ensureReady();
+    return getDb().execute({ sql, args });
+  }
 }
 
 export async function one<T extends Record<string, unknown>>(sql: string, args: InValue[] = []) {

@@ -359,6 +359,11 @@ CREATE TABLE IF NOT EXISTS discussion_blocks (
   PRIMARY KEY (blocker_id, blocked_id)
 );
 
+CREATE TABLE IF NOT EXISTS app_meta (
+  key TEXT PRIMARY KEY,
+  value TEXT NOT NULL
+);
+
 CREATE INDEX IF NOT EXISTS idx_discussion_thought ON discussion_posts(thought_id, created_at);
 CREATE INDEX IF NOT EXISTS idx_assignments_user_date ON assignments(user_id, local_date);
 CREATE INDEX IF NOT EXISTS idx_journal_user ON journal_entries(user_id, updated_at);
