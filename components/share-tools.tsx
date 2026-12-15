@@ -52,12 +52,11 @@ export function ShareTools({
     ctx.strokeStyle = accent;
     ctx.lineWidth = 2;
     ctx.strokeRect(86, 86, 908, 1268);
-    ctx.beginPath();
-    ctx.arc(168, 168, 26, 0, Math.PI * 2);
-    ctx.stroke();
+    const mark = new Image();
+    mark.src = "/brand/monogram-ivory.png";
+    await mark.decode().catch(() => undefined);
+    if (mark.complete && mark.naturalWidth) ctx.drawImage(mark, 128, 132, 56, 56);
     ctx.fillStyle = muted;
-    ctx.font = "500 16px Georgia, serif";
-    ctx.fillText("MC", 152, 174);
     ctx.font = "400 22px Inter, sans-serif";
     ctx.fillText(dateLabel, 214, 174);
     ctx.textAlign = "right";

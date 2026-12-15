@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Pressable, StyleSheet, Text, TextInput, View } from "react-native";
+import { Image, Pressable, StyleSheet, Text, TextInput, View } from "react-native";
 import { Link, router } from "expo-router";
 import { useSession } from "../src/session";
 
@@ -10,8 +10,7 @@ export default function Login() {
   const [error, setError] = useState("");
   return (
     <View style={styles.screen}>
-      <Text style={styles.mark}>MC</Text>
-      <Text style={styles.title}>Mind Capital</Text>
+      <Image source={require("../assets/lockup-burgundy.png")} style={styles.lockup} accessibilityLabel="Mind Capital" />
       <Text style={styles.quiet}>Think deeper. Lead better. See differently.</Text>
       {error ? <Text style={styles.error}>{error}</Text> : null}
       <TextInput autoCapitalize="none" keyboardType="email-address" placeholder="Email" value={email} onChangeText={setEmail} style={styles.input} />
@@ -26,8 +25,7 @@ export default function Login() {
 
 const styles = StyleSheet.create({
   screen: { flex: 1, backgroundColor: "#f3eee6", justifyContent: "center", padding: 28 },
-  mark: { fontFamily: "CormorantGaramond_500Medium", fontSize: 22, color: "#6e2433" },
-  title: { fontFamily: "CormorantGaramond_500Medium", fontSize: 42, color: "#2a2420", marginTop: 8 },
+  lockup: { width: 220, height: 156, resizeMode: "contain", marginBottom: 8 },
   quiet: { color: "#7a6e64", marginBottom: 22 },
   input: { borderBottomWidth: 1, borderBottomColor: "rgba(42,36,32,0.2)", paddingVertical: 12, marginBottom: 8, fontFamily: "Inter_400Regular" },
   button: { marginTop: 18 },

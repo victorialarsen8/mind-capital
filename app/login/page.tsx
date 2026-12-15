@@ -1,13 +1,12 @@
 import Link from "next/link";
 import { LegalFooter } from "@/components/legal-footer";
-import { Crest } from "@/components/shell";
+import { Lockup } from "@/components/shell";
 import { LoginForm } from "@/components/auth-forms";
 
 export default function LoginPage() {
   return (
     <main className="gate">
-      <Crest size={42} />
-      <p className="gate-name">Mind Capital</p>
+      <Lockup width={240} />
       <p className="gate-line">Think deeper. Lead better. See differently.</p>
       <hr className="rule" />
       <h1>Enter</h1>

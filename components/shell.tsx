@@ -38,9 +38,14 @@ function current(pathname: string, href: string) {
 }
 
 export function Crest({ size = 28 }: { size?: number }) {
+  return <span className="crest" style={{ width: size, height: size }} aria-hidden />;
+}
+
+export function Lockup({ width = 220 }: { width?: number }) {
   return (
-    <span className="crest" style={{ width: size, height: size }} aria-hidden>
-      MC
+    <span className="lockup" style={{ width }}>
+      <img className="for-light" src="/brand/lockup-burgundy.png" alt="Mind Capital" />
+      <img className="for-dark" src="/brand/lockup-ivory.png" alt="" />
     </span>
   );
 }

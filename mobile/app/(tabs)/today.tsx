@@ -77,6 +77,7 @@ export default function Today() {
         front={
           <View ref={shot as never} collapsable={false} style={[styles.card, { backgroundColor: face.cardFront, borderColor: face.line }]}>
             {look.ornament === "greek-key" ? <Key /> : null}
+            <Image source={require("../../assets/monogram-ivory.png")} style={styles.crest} />
             <Text style={[styles.meta, { color: face.cardFrontMuted }]}>{edition}   {dateLabel}</Text>
             <Text style={[styles.quote, { color: face.cardFrontInk }]}>{thought.text}</Text>
             {look.ornament !== "none" && look.ornament !== "greek-key" ? <View style={[styles.rule, { backgroundColor: face.accent }]} /> : null}
@@ -86,6 +87,7 @@ export default function Today() {
         }
         back={
           <View style={[styles.card, { backgroundColor: face.cardBack, borderColor: face.line }]}>
+            <Image source={require("../../assets/monogram-burgundy.png")} style={styles.crest} />
             <Text style={[styles.kicker, { color: face.cardBackMuted }]}>Perspective</Text>
             <Text style={[styles.body, { color: face.cardBackInk }]}>{String(daily.perspective || "")}</Text>
             <Text style={[styles.kicker, { color: face.cardBackMuted }]}>Question of the day</Text>
@@ -146,6 +148,7 @@ const styles = StyleSheet.create({
   screen: { flex: 1, justifyContent: "center", padding: 22 },
   art: { ...StyleSheet.absoluteFill, opacity: 0.65 },
   card: { borderWidth: 1, minHeight: 460, padding: 22, justifyContent: "flex-start" },
+  crest: { width: 28, height: 28, resizeMode: "contain", marginBottom: 10 },
   key: { width: "100%", height: 14, marginBottom: 10 },
   meta: { fontSize: 12, letterSpacing: 0.4 },
   quote: { fontFamily: "CormorantGaramond_500Medium", fontSize: 32, lineHeight: 38, marginTop: 28 },

@@ -4,7 +4,7 @@ import QRCode from "qrcode";
 import { FlipCard } from "@/components/flip-card";
 import { LegalFooter } from "@/components/legal-footer";
 import { InstallHint } from "@/components/install-hint";
-import { Crest } from "@/components/shell";
+import { Crest, Lockup } from "@/components/shell";
 import { integrationStatus } from "@/lib/config";
 import { getCurrentUser } from "@/lib/session";
 import { listThoughts } from "@/lib/store";
@@ -38,7 +38,7 @@ export default async function LandingPage() {
   return (
     <div className="landing-shell">
       <header className="mast">
-        <Link href="/" className="mast-brand"><Crest /><span>Mind Capital</span></Link>
+        <Link href="/" className="mast-brand" aria-label="Mind Capital"><Lockup width={210} /></Link>
         <nav className="mast-nav landing-nav" aria-label="Enter">
           <Link href="/login">Sign in</Link>
           <Link href="/register">Membership</Link>

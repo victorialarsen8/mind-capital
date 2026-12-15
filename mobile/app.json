@@ -11,7 +11,7 @@
     "splash": {
       "image": "./assets/splash.png",
       "resizeMode": "contain",
-      "backgroundColor": "#3e1520"
+      "backgroundColor": "#f7f3ec"
     },
     "ios": {
       "supportsTablet": true,
@@ -28,8 +28,8 @@
       "package": "com.mindcapital.app",
       "permissions": ["RECORD_AUDIO", "POST_NOTIFICATIONS", "VIBRATE"],
       "adaptiveIcon": {
-        "foregroundImage": "./assets/icon.png",
-        "backgroundColor": "#3e1520"
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#f7f3ec"
       }
     },
     "web": {
