@@ -1,4 +1,4 @@
-const CACHE = "mind-capital-v1";
+const CACHE = "mind-capital-v2";
 
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(["/offline.html", "/icons/icon-192.png"])));
@@ -30,12 +30,22 @@ self.addEventListener("push", (event) => {
   event.waitUntil(self.registration.showNotification(data.title, {
     body: data.body,
     icon: "/icons/icon-192.png",
+    badge: "/icons/badge-96.png",
     data: { url: data.href || "/today" },
   }));
 });
 
 self.addEventListener("notificationclick", (event) => {
   event.notification.close();
-  const url = event.notification.data?.url || "/today";
-  event.waitUntil(self.clients.openWindow(url));
+  const target = new URL(event.notification.data?.url || "/today", self.location.origin).href;
+  event.waitUntil((async () => {
+    const windows = await self.clients.matchAll({ type: "window", includeUncontrolled: true });
+    for (const client of windows) {
+      if (new URL(client.url).origin !== self.location.origin) continue;
+      await client.focus();
+      if ("navigate" in client) await client.navigate(target);
+      return;
+    }
+    await self.clients.openWindow(target);
+  })());
 });

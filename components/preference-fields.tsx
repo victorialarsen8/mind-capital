@@ -1,3 +1,4 @@
+import { DeliverySelect, MorningNote } from "@/components/morning-note";
 import { DIFFICULTIES, GOALS, LEARNING_STYLES, THEMES } from "@/lib/themes";
 import type { Profile } from "@/lib/profile";
 
@@ -11,6 +12,7 @@ export function PreferenceFields({
   timezone: string;
   deliveryTime: string;
   thinkers: { slug: string; name: string }[];
+  pushConfigured?: boolean;
 }) {
   const zones = ["Asia/Dubai", ...Intl.supportedValuesOf("timeZone").filter((zone) => zone !== "Asia/Dubai")];
   return (
@@ -54,14 +56,8 @@ export function PreferenceFields({
         </select>
       </label>
       <input type="hidden" name="cardTheme" value={profile.cardTheme} />
-      <label>How the daily thought arrives
-        <select name="deliveryChoice" defaultValue={profile.deliveryChoice}>
-          <option value="notification">A daily reminder</option>
-          <option value="widget">A home-screen widget</option>
-          <option value="both">Reminder and widget</option>
-          <option value="none">Neither</option>
-        </select>
-      </label>
+      <DeliverySelect defaultValue={profile.deliveryChoice} configured={Boolean(pushConfigured)} />
+      <MorningNote configured={Boolean(pushConfigured)} />
       <p className="small muted">On the phone, add the Mind Capital widget from your home screen.</p>
       <label>Thought delivery time<input name="deliveryTime" type="time" defaultValue={deliveryTime} /></label>
       <label>Reflection reminder<input name="reflectionTime" type="time" defaultValue={profile.reflectionTime} /></label>
@@ -73,7 +69,6 @@ export function PreferenceFields({
         <label className="check"><input type="checkbox" name="mentalModel" defaultChecked={profile.notifications.mentalModel} /> Explore today&apos;s mental model, on Wednesdays</label>
         <label className="check"><input type="checkbox" name="revisit" defaultChecked={profile.notifications.revisit} /> Revisit an interesting previous reflection, on Fridays</label>
         <label className="check"><input type="checkbox" name="emailNotes" defaultChecked={profile.notifications.email} /> Also send these by email</label>
-        <label className="check"><input type="checkbox" name="pushNotes" defaultChecked={profile.notifications.push} /> Also send these as web push</label>
       </fieldset>
       <label className="check"><input type="checkbox" name="allowJournalInReviews" defaultChecked={profile.allowJournalInReviews} /> Allow weekly and monthly reviews to quote my journal. Off by default.</label>
     </div>

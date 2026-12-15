@@ -14,6 +14,7 @@ export function ProfileForms({
   profile,
   thinkers,
   notices,
+  pushConfigured = false,
 }: {
   name: string;
   email: string;
@@ -22,6 +23,7 @@ export function ProfileForms({
   profile: Profile;
   thinkers: { slug: string; name: string }[];
   notices: string[];
+  pushConfigured?: boolean;
 }) {
   const [prefs, savePrefs, pending] = useActionState<ActionState, FormData>(updateProfileAction, {});
   const [password, savePassword, passwordPending] = useActionState<ActionState, FormData>(changePasswordAction, {});
@@ -33,7 +35,7 @@ export function ProfileForms({
         <label>Name<input name="name" type="text" defaultValue={name} /></label>
         {prefs.error ? <p className="notice" role="alert">{prefs.error}</p> : null}
         {prefs.ok ? <p className="notice">{prefs.ok}</p> : null}
-        <PreferenceFields profile={profile} timezone={timezone} deliveryTime={deliveryTime} thinkers={thinkers} />
+        <PreferenceFields profile={profile} timezone={timezone} deliveryTime={deliveryTime} thinkers={thinkers} pushConfigured={pushConfigured} />
         <button className="btn-primary" disabled={pending} type="submit">Save preferences</button>
       </form>
       <form action={savePassword} className="panel stack">

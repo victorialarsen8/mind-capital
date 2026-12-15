@@ -1,5 +1,6 @@
 import { redirect } from "next/navigation";
 import { OnboardingForm } from "@/components/onboarding-form";
+import { integrationStatus } from "@/lib/config";
 import { boot } from "@/lib/boot";
 import { getCurrentUser } from "@/lib/session";
 import { listThinkers } from "@/lib/store";
@@ -16,7 +17,7 @@ export default async function OnboardingPage() {
     <main className="page" style={{ paddingTop: "3rem" }}>
       <p className="kicker">Welcome, {user.name}</p>
       <h1 className="serif" style={{ fontSize: "3rem", marginTop: 0 }}>How should the desk be set?</h1>
-      <OnboardingForm thinkers={thinkers} />
+      <OnboardingForm thinkers={thinkers} pushConfigured={integrationStatus().push} />
     </main>
   );
 }

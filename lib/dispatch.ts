@@ -1,7 +1,7 @@
 import { integrationStatus } from "./config";
 import { sendMail } from "./email";
 import { sendExpoPush } from "./expo-push";
-import { sendPush } from "./push";
+import { sendPush, thoughtNotification } from "./push";
 import { ensureAssignment } from "./daily";
 import { getThought, insertNotification, listJournal, listUsersForDispatch } from "./store";
 import { isoWeekKey, timeReached, weekdayOf, zonedClock } from "./time";
@@ -23,6 +23,8 @@ async function deliver(input: {
   dedupeKey: string;
   emailOn: boolean;
   pushOn: boolean;
+  pushTitle?: string;
+  pushBody?: string;
 }) {
   const title = COPY[input.kind];
   const created = await insertNotification({
@@ -35,8 +37,10 @@ async function deliver(input: {
     delivery: { inApp: true },
   });
   if (!created) return;
-  const push = input.pushOn ? await sendPush(input.userId, { title, body: input.body, href: input.href }) : { status: "skipped" as const, detail: "Push is turned off." };
-  const expo = input.pushOn ? await sendExpoPush(input.userId, { title, body: input.body, href: input.href }) : { status: "skipped" as const, detail: "Push is turned off." };
+  const push = input.pushOn
+    ? await sendPush(input.userId, { title: input.pushTitle || title, body: input.pushBody || input.body, href: input.href })
+    : { status: "skipped" as const, detail: "Push is turned off." };
+  const expo = input.pushOn ? await sendExpoPush(input.userId, { title: input.pushTitle || title, body: input.pushBody || input.body, href: input.href }) : { status: "skipped" as const, detail: "Push is turned off." };
   const mail = input.emailOn
     ? await sendMail({
         to: input.email,
@@ -57,6 +61,8 @@ export async function dispatchNotifications(granularity: "minute" | "hour" | "da
     if (prefs.thoughtOfDay && due(user.deliveryTime)) {
       const assignment = await ensureAssignment(user, clock.localDate);
       const thought = assignment ? await getThought(assignment.thoughtId) : null;
+      const quote = thought ? thoughtNotification(thought.text, thought.attribution || "") : null;
+      const morning = user.profile.deliveryChoice === "notification" || user.profile.deliveryChoice === "both";
       await deliver({
         userId: user.id,
         email: user.email,
@@ -65,7 +71,9 @@ export async function dispatchNotifications(granularity: "minute" | "hour" | "da
         href: "/today",
         dedupeKey: `thought:${clock.localDate}`,
         emailOn: prefs.email,
-        pushOn: prefs.push,
+        pushOn: Boolean(quote) && morning && prefs.push,
+        pushTitle: quote?.title,
+        pushBody: quote?.body,
       });
       created += 1;
     }

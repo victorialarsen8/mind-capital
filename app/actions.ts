@@ -61,7 +61,7 @@ async function actor() {
   return user;
 }
 
-function profileFromForm(formData: FormData) {
+function profileFromForm(formData: FormData, push = false) {
   return profileSchema.safeParse({
     professionalBackground: formData.get("professionalBackground") || "",
     personalAmbition: formData.get("personalAmbition") || "",
@@ -84,7 +84,7 @@ function profileFromForm(formData: FormData) {
       mentalModel: formData.get("mentalModel") === "on",
       revisit: formData.get("revisit") === "on",
       email: formData.get("emailNotes") === "on",
-      push: formData.get("pushNotes") === "on",
+      push,
     },
   });
 }
@@ -157,7 +157,7 @@ export async function updateProfileAction(_prev: ActionState, formData: FormData
   if (name.length < 2) return { error: "Name needs at least two characters." };
   if (!isValidTimeZone(timezone)) return { error: "Choose a valid time zone." };
   if (!isValidTime(deliveryTime)) return { error: "Choose a delivery time." };
-  const profile = profileFromForm(formData);
+  const profile = profileFromForm(formData, user.profile.notifications.push);
   if (!profile.success) return { error: profile.error.issues[0]?.message ?? "Those preferences could not be saved." };
   if (!loadAppearance().some((theme) => theme.id === profile.data.cardTheme)) return { error: "That appearance is not in the library." };
   await updateUser(user.id, { name, timezone, deliveryTime, profile: profile.data });

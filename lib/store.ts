@@ -1053,6 +1053,14 @@ export async function listPushSubscriptions(userId: string) {
   return rows.map((row) => ({ endpoint: s(row, "endpoint"), keys: { p256dh: s(row, "p256dh"), auth: s(row, "auth") } }));
 }
 
+export async function deletePushSubscription(endpoint: string, userId?: string) {
+  if (userId) {
+    await run("DELETE FROM push_subscriptions WHERE endpoint = ? AND user_id = ?", [endpoint, userId]);
+    return;
+  }
+  await run("DELETE FROM push_subscriptions WHERE endpoint = ?", [endpoint]);
+}
+
 export async function createThread(input: { userId: string; thoughtId: string; mode: string; retain: boolean; title: string }) {
   const now = new Date().toISOString();
   const id = randomUUID();
