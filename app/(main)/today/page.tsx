@@ -20,11 +20,10 @@ export default async function TodayPage({ searchParams }: { searchParams: Promis
   let daily: Awaited<ReturnType<typeof loadDaily>>;
   try {
     daily = await loadDaily(user, date);
-  } catch (error) {
-    const message = error instanceof Error ? error.message : "The daily thought could not be prepared.";
+  } catch {
     return (
       <div className="page">
-        <div className="notice"><strong>The library is not ready. </strong>{message}</div>
+        <div className="notice">Today&apos;s thought is not ready yet.</div>
       </div>
     );
   }

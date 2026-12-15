@@ -27,7 +27,7 @@ export default function Appearance() {
       {look ? (
         <WidgetFace payload={{ quote: "Learning without thought is labour lost.", author: "Confucius", front: look.light.cardFront, ink: look.light.cardFrontInk, muted: look.light.cardFrontMuted, next: "" }} />
       ) : null}
-      <Text style={styles.quiet}>This is the home-screen widget, in the face you are choosing. On the phone: touch and hold the home screen, choose Widgets, then Mind Capital.</Text>
+      <Text style={styles.quiet}>Add the Mind Capital widget from your home screen.</Text>
       {themes.map((theme) => (
         <Pressable key={theme.id} onPress={() => setSelected(theme.id)} style={styles.option}>
           <View style={[styles.swatch, { backgroundColor: theme.light.cardFront }]} />

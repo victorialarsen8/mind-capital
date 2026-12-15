@@ -40,7 +40,7 @@ export default function Mentor() {
   return (
     <ScrollView style={styles.screen} contentContainerStyle={styles.content}>
       <Text style={styles.title}>Mentor</Text>
-      <Text style={styles.quiet}>The mentor answers only when an API key is configured. Journal context is included only if you allow it for this message.</Text>
+      <Text style={styles.quiet}>The mentor is here when it is connected. A journal note is included only if you allow it for this message.</Text>
       <View style={styles.modes}>
         {MODES.map((item) => (
           <Pressable key={item} onPress={() => setMode(item)}><Text style={[styles.mode, mode === item && styles.modeOn]}>{item}</Text></Pressable>

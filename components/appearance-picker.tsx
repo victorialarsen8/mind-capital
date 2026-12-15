@@ -36,12 +36,6 @@ export function AppearancePicker({
           {look.ornament === "greek-key" ? <img className="laurel" src="/appearance/laurel.svg" alt="" /> : null}
         </article>
       </div>
-      <div className="widget-preview" style={lookStyle(tokens)}>
-        <p className="widget-kicker">Mind Capital</p>
-        <p className="widget-quote">{quote}</p>
-        <p className="author-caps">{attribution}</p>
-      </div>
-      <p className="small muted">The home-screen widget uses this face. On iPhone or Android, touch and hold the home screen, choose Widgets, and add Mind Capital. A daily reminder, if you want one, is chosen with the delivery time in settings.</p>
       <div className="appearance-grid">
         {themes.map((theme) => (
           <button

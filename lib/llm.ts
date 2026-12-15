@@ -34,10 +34,21 @@ What the reader has chosen to share about themselves:
 ${input.profileSummary || "Nothing beyond the thought itself."}`;
 }
 
+export function calmMentorError(status: number, body: string) {
+  const text = body.toLowerCase();
+  if (status === 429 || /quota|credit|billing|insufficient_quota|rate limit|exceeded/.test(text)) {
+    return "The mentor has reached its limit for the moment. Try again a little later.";
+  }
+  if (status === 401 || status === 403 || /api key|invalid_api|incorrect api key/.test(text)) {
+    return "The mentor is quiet just now.";
+  }
+  return "The mentor could not answer just now.";
+}
+
 export async function completeChat(messages: ChatMessage[]) {
   const status = integrationStatus();
   if (!status.llm) {
-    return { ok: false as const, error: "The mentor needs configuration. Set LLM_API_KEY, LLM_BASE_URL, and LLM_MODEL. An OpenAI-compatible endpoint such as xAI or OpenAI will work." };
+    return { ok: false as const, error: "The mentor is not available yet." };
   }
   const base = process.env.LLM_BASE_URL!.trim().replace(/\/$/, "");
   const response = await fetch(`${base}/chat/completions`, {
@@ -55,10 +66,10 @@ export async function completeChat(messages: ChatMessage[]) {
   });
   if (!response.ok) {
     const body = await response.text();
-    return { ok: false as const, error: `The language model returned ${response.status}. Check LLM_API_KEY, LLM_BASE_URL, and LLM_MODEL. ${body.slice(0, 280)}` };
+    return { ok: false as const, error: calmMentorError(response.status, body) };
   }
   const data = (await response.json()) as { choices?: Array<{ message?: { content?: string } }> };
   const content = data.choices?.[0]?.message?.content?.trim();
-  if (!content) return { ok: false as const, error: "The language model returned an empty reply." };
+  if (!content) return { ok: false as const, error: "The mentor could not answer just now." };
   return { ok: true as const, content };
 }

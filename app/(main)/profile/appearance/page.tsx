@@ -34,8 +34,7 @@ export default async function AppearancePage() {
   return (
     <div className="page page-wide">
       <MemberNav />
-      <h1 className="serif" style={{ fontSize: "2rem", fontWeight: 500, margin: "0 0 0.4rem" }}>Appearance</h1>
-      <p className="muted">The card face, the ground behind it, and the home-screen widget. Colour themes are read from the library, so a new one does not need a new build of the site.</p>
+      <h1 className="serif" style={{ fontSize: "2rem", fontWeight: 500, margin: "0 0 1rem" }}>Appearance</h1>
       <AppearancePicker
         themes={themes}
         current={user.profile.cardTheme}

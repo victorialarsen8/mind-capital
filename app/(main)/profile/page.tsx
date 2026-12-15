@@ -14,9 +14,9 @@ export default async function ProfilePage() {
   const thinkers = (await listThinkers()).map((thinker) => ({ slug: thinker.slug, name: thinker.name }));
   const status = integrationStatus();
   const notices: string[] = [];
-  if (!status.email) notices.push("Email delivery needs configuration: set RESEND_API_KEY and EMAIL_FROM, or SMTP_HOST and SMTP_FROM. The toggles will not send mail until then.");
-  if (!status.push) notices.push("Web push needs configuration: set VAPID_PUBLIC_KEY, VAPID_PRIVATE_KEY, and VAPID_SUBJECT. Generate a key pair with npx web-push generate-vapid-keys.");
-  if (!status.llm) notices.push("The AI mentor needs LLM_API_KEY, LLM_BASE_URL, and LLM_MODEL.");
+  if (!status.email) notices.push("Email is not connected yet.");
+  if (!status.push) notices.push("Browser reminders are not connected yet.");
+  if (!status.llm) notices.push("The mentor is not available yet.");
   return (
     <div className="page">
       <MemberNav />
@@ -31,8 +31,7 @@ export default async function ProfilePage() {
       <ProfileForms name={user.name} email={user.email} timezone={user.timezone} deliveryTime={user.deliveryTime} profile={user.profile} thinkers={thinkers} notices={[]} />
       <section className="setup">
         <h2>Setup</h2>
-        <p className="small muted">{user.email}. Delivery {user.deliveryTime}, {user.timezone}. These connections are optional. A home-screen widget for the daily thought is in the phone app, under Appearance.</p>
-        <p className="small muted">On Vercel Hobby the reminder goes out once a day, at 04:00 UTC (08:00 in Asia/Dubai). A different delivery time is kept, and that day’s thought still goes out in the same run. An exact clock time needs Vercel Pro, or another scheduler calling the daily dispatch.</p>
+        <p className="small muted">{user.email}. The morning note arrives with the day, at {user.deliveryTime}.</p>
         {user.role === "admin" ? <p><a className="text-link" href="/admin">Editor desk</a></p> : null}
         {notices.map((notice) => <p key={notice} className="notice">{notice}</p>)}
         <PushPanel configured={status.push} />

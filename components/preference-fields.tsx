@@ -62,7 +62,7 @@ export function PreferenceFields({
           <option value="none">Neither</option>
         </select>
       </label>
-      <p className="small muted">The reminder uses the delivery time above, 08:00 in Asia/Dubai unless you change it. On the phone, the widget is added from the home screen: touch and hold, then Widgets, then Mind Capital. This website keeps web push, and does not place a widget.</p>
+      <p className="small muted">On the phone, add the Mind Capital widget from your home screen.</p>
       <label>Thought delivery time<input name="deliveryTime" type="time" defaultValue={deliveryTime} /></label>
       <label>Reflection reminder<input name="reflectionTime" type="time" defaultValue={profile.reflectionTime} /></label>
       <fieldset style={{ border: 0, padding: 0 }}>

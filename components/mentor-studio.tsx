@@ -57,20 +57,12 @@ export function MentorStudio({
     }
   }
 
-  if (!configured) {
-    return (
-      <div className="notice">
-        <strong>Needs configuration. </strong>
-        The mentor calls a real language model. Set LLM_API_KEY, LLM_BASE_URL, and LLM_MODEL. An OpenAI-compatible provider such as xAI or OpenAI is supported. Until those are set, this desk stays quiet rather than inventing a reply.
-      </div>
-    );
-  }
-
   return (
     <div className="stack">
+      {!configured ? <p className="notice">The mentor is not available yet. The reading and the journal are here when you want them.</p> : null}
       <div className="modes" role="toolbar" aria-label="Mentor modes">
         {MENTOR_MODES.map((item) => (
-          <button key={item.id} className="btn" type="button" aria-pressed={mode === item.id} onClick={() => setMode(item.id)}>{item.label}</button>
+          <button key={item.id} className="mode-chip" type="button" aria-pressed={mode === item.id} onClick={() => setMode(item.id)}>{item.label}</button>
         ))}
       </div>
       {thoughtTitle ? <p className="small muted">Discussing: {thoughtTitle}</p> : null}
@@ -90,7 +82,7 @@ export function MentorStudio({
         {journalExcerpt ? (
           <label className="check"><input type="checkbox" checked={includeJournal} onChange={(event) => setIncludeJournal(event.target.checked)} /> Include my journal response with this message. It is sent only because you checked this.</label>
         ) : null}
-        <button className="btn-primary" type="submit" disabled={pending}>Send</button>
+        <button className="btn-primary" type="submit" disabled={pending || !configured}>Send</button>
       </form>
     </div>
   );
