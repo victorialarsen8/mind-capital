@@ -18,9 +18,9 @@ export default function DiscussionScreen() {
 
   const load = useCallback(async () => {
     if (!token || !thoughtId) return;
-    const data = await api<{ posts: Post[] }>(`discussion?thoughtId=${encodeURIComponent(thoughtId)}`, { token });
+    const data = await api<{ posts: Post[] }>(`discussion?thoughtId=${encodeURIComponent(thoughtId)}&date=${encodeURIComponent(date || "")}`, { token });
     setPosts(data.posts);
-  }, [token, thoughtId]);
+  }, [token, thoughtId, date]);
 
   useEffect(() => {
     load().catch(() => undefined);
@@ -40,7 +40,7 @@ export default function DiscussionScreen() {
 
   return (
     <ScrollView style={styles.screen} contentContainerStyle={styles.content}>
-      <Text style={styles.title}>Discussion</Text>
+      <Text style={styles.title}>Today&apos;s discussion</Text>
       {posts.length === 0 ? <Text style={styles.quiet}>No notes yet.</Text> : null}
       {posts.map((post) => (
         <View key={post.id} style={styles.note}>

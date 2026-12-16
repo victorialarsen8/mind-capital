@@ -1,3 +1,5 @@
+import { daysBetween } from "./time";
+
 export type ThoughtCandidate = {
   id: string;
   slug: string;
@@ -8,95 +10,58 @@ export type ThoughtCandidate = {
   angleIds: string[];
 };
 
-export type HistoryItem = {
+export type SharedHistory = {
   thoughtId: string;
-  angleId: string;
   localDate: string;
   theme: string;
 };
 
-export type Choice = { thoughtId: string; angleId: string; reason: string };
-
-function hashString(value: string) {
-  let hash = 2166136261;
-  for (let i = 0; i < value.length; i += 1) {
-    hash ^= value.charCodeAt(i);
-    hash = Math.imul(hash, 16777619);
-  }
-  return hash >>> 0;
-}
-
-function daysBetween(start: string, end: string) {
-  const [ys, ms, ds] = start.split("-").map(Number);
-  const [ye, me, de] = end.split("-").map(Number);
-  return Math.round((Date.UTC(ye, me - 1, de) - Date.UTC(ys, ms - 1, ds)) / 86_400_000);
-}
-
-function unusedAngle(thought: ThoughtCandidate, used: Set<string>) {
-  const extras = thought.angleIds.filter((id) => id !== "default" && !used.has(id));
-  if (!used.has("default")) return "default";
-  return extras[0] ?? "default";
-}
+export type Choice = { thoughtId: string; angleId: string };
 
 /**
- * Picks a daily thought for one person and one local date.
- * The same inputs always return the same choice. Recent thoughts are avoided.
- * Every third day, themes outside the person's stated interests are preferred,
- * so the library does not become an echo chamber.
+ * One thought for a calendar date. The date and the dates already chosen
+ * are the only inputs, so every member on that date receives the same card.
+ * A thought used in the recent window is skipped while others remain, and
+ * the theme changes from one day to the next.
  */
-export function chooseAssignment(options: {
-  userId: string;
+export function chooseSharedThought(options: {
   localDate: string;
   candidates: ThoughtCandidate[];
-  history: HistoryItem[];
-  interests: string[];
-  difficulty: string;
-  favouredThinkers: string[];
+  history: SharedHistory[];
   avoidDays?: number;
 }): Choice {
-  const avoidDays = options.avoidDays ?? 45;
-  const prior = options.history.filter((item) => item.localDate < options.localDate);
-  const recent = prior.filter((item) => daysBetween(item.localDate, options.localDate) <= avoidDays);
-  const recentIds = new Set(recent.map((item) => item.thoughtId));
-  const last = prior[prior.length - 1];
-  const epochDay = daysBetween("2020-01-01", options.localDate);
-  const forceUnfamiliar = options.interests.length > 0 && epochDay % 3 === 2;
+  const avoidDays = options.avoidDays ?? 90;
   const usable = options.candidates.filter((thought) => thought.verificationStatus !== "ai_unverified");
-  const pool = usable.length > 0 ? usable : options.candidates;
-  if (pool.length === 0) {
-    throw new Error("The content library has no thoughts to assign.");
-  }
+  if (usable.length === 0) throw new Error("The content library has no thoughts to assign.");
 
-  const ranked = pool
-    .map((thought) => {
-      const usedAngles = new Set(
-        prior.filter((item) => item.thoughtId === thought.id).map((item) => item.angleId),
-      );
-      let score = 0;
-      if (!recentIds.has(thought.id)) score += 12;
-      else score -= 20;
-      if (last && thought.theme === last.theme) score -= 7;
-      else if (last) score += 2;
-      const interested = options.interests.includes(thought.theme);
-      if (forceUnfamiliar) score += interested ? -4 : 6;
-      else if (interested) score += 3;
-      else score += 1;
-      if (thought.difficulty === options.difficulty) score += 2;
-      if (thought.thinkerSlug && options.favouredThinkers.includes(thought.thinkerSlug)) score += 2;
-      if (thought.verificationStatus === "verified") score += 3;
-      if (thought.verificationStatus === "needs_review") score -= 6;
-      const angleId = unusedAngle(thought, usedAngles);
-      if (angleId !== "default" && recentIds.has(thought.id)) score += 4;
-      const tie = hashString(`${options.userId}:${options.localDate}:${thought.slug}`);
-      return { thought, score, tie, angleId };
-    })
-    .sort((a, b) => b.score - a.score || a.tie - b.tie);
+  const prior = options.history
+    .filter((item) => item.localDate < options.localDate)
+    .sort((a, b) => a.localDate.localeCompare(b.localDate));
+  const recent = new Set(
+    prior.filter((item) => daysBetween(item.localDate, options.localDate) <= avoidDays).map((item) => item.thoughtId),
+  );
+  const lastTheme = prior.length ? prior[prior.length - 1].theme : "";
+  const themes = [...new Set(usable.map((thought) => thought.theme))].sort();
+  const epoch = daysBetween("2020-01-01", options.localDate);
+  let start = ((epoch % themes.length) + themes.length) % themes.length;
+  if (themes.length > 1 && themes[start] === lastTheme) start = (start + 1) % themes.length;
 
-  const winner = ranked[0];
-  const reason = forceUnfamiliar
-    ? "Unfamiliar-theme day: interests were weighted down so the library does not only repeat them."
-    : recentIds.has(winner.thought.id)
-      ? "The recent window was exhausted, so an older thought returns on a different angle where one exists."
-      : "Selected from thoughts not shown in the recent window, with theme rotation.";
-  return { thoughtId: winner.thought.id, angleId: winner.angleId, reason };
+  const pickFrom = (pool: ThoughtCandidate[], skipLastTheme: boolean) => {
+    for (let step = 0; step < themes.length; step += 1) {
+      const theme = themes[(start + step) % themes.length];
+      if (skipLastTheme && theme === lastTheme && themes.length > 1) continue;
+      const inTheme = pool
+        .filter((thought) => thought.theme === theme)
+        .sort((a, b) => a.slug.localeCompare(b.slug));
+      if (inTheme[0]) return inTheme[0];
+    }
+    return null;
+  };
+
+  const fresh = usable.filter((thought) => !recent.has(thought.id));
+  const chosen =
+    (fresh.length ? pickFrom(fresh, true) : null) ??
+    pickFrom(fresh.length ? fresh : usable, false) ??
+    usable.slice().sort((a, b) => a.slug.localeCompare(b.slug))[0];
+  return { thoughtId: chosen.id, angleId: "default" };
 }

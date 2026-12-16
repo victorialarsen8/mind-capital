@@ -15,7 +15,7 @@ type Post = {
   mine: boolean;
 };
 
-export function Discussion({ thoughtId, localDate }: { thoughtId: string; localDate: string }) {
+export function Discussion({ thoughtId, localDate, label = "Today's discussion" }: { thoughtId: string; localDate: string; label?: string }) {
   const [posts, setPosts] = useState<Post[]>([]);
   const [draft, setDraft] = useState("");
   const [note, setNote] = useState("");
@@ -26,7 +26,7 @@ export function Discussion({ thoughtId, localDate }: { thoughtId: string; localD
   const [openMenu, setOpenMenu] = useState<string | null>(null);
 
   async function load() {
-    const response = await fetch(`/api/discussion?thoughtId=${encodeURIComponent(thoughtId)}`);
+    const response = await fetch(`/api/discussion?thoughtId=${encodeURIComponent(thoughtId)}&date=${encodeURIComponent(localDate)}`);
     if (!response.ok) return;
     const data = (await response.json()) as { posts: Post[] };
     setPosts(data.posts);
@@ -34,7 +34,7 @@ export function Discussion({ thoughtId, localDate }: { thoughtId: string; localD
 
   useEffect(() => {
     let cancel = false;
-    fetch(`/api/discussion?thoughtId=${encodeURIComponent(thoughtId)}`)
+    fetch(`/api/discussion?thoughtId=${encodeURIComponent(thoughtId)}&date=${encodeURIComponent(localDate)}`)
       .then((response) => response.json())
       .then((data: { posts?: Post[] }) => {
         if (!cancel) setPosts(data.posts || []);
@@ -43,7 +43,7 @@ export function Discussion({ thoughtId, localDate }: { thoughtId: string; localD
     return () => {
       cancel = true;
     };
-  }, [thoughtId]);
+  }, [thoughtId, localDate]);
 
   async function send() {
     setNote("");
@@ -111,7 +111,7 @@ export function Discussion({ thoughtId, localDate }: { thoughtId: string; localD
 
   return (
     <section className="discussion" id="discussion">
-      <h2>Discussion</h2>
+      <p className="kicker">{label}</p>
       {posts.length === 0 ? <p className="small muted">No notes yet.</p> : null}
       <ol>
         {posts.map((post) => (

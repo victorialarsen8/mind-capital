@@ -1,6 +1,29 @@
-import { chooseAssignment } from "./selection";
-import { getAssignment, getThought, insertAssignment, listAssignments, listFollows, listThoughts, type UserRecord } from "./store";
-import { compareDates, eachDate, zonedClock } from "./time";
+import { chooseSharedThought } from "./selection";
+import {
+  getAssignment,
+  getDailyThought,
+  getThought,
+  insertAssignment,
+  insertDailyThought,
+  listDailyThoughts,
+  listThoughts,
+  type UserRecord,
+} from "./store";
+import { compareDates, zonedClock } from "./time";
+
+export const SHARED_FROM = "2026-12-17";
+
+export async function ensureDailyThought(localDate: string) {
+  const existing = await getDailyThought(localDate);
+  if (existing) return existing;
+  const history = await listDailyThoughts();
+  const choice = chooseSharedThought({
+    localDate,
+    candidates: await thoughtCandidates(),
+    history,
+  });
+  return insertDailyThought(localDate, choice.thoughtId, choice.angleId);
+}
 
 export async function ensureAssignment(user: UserRecord, localDate: string) {
   const today = zonedClock(user.timezone).localDate;
@@ -8,45 +31,28 @@ export async function ensureAssignment(user: UserRecord, localDate: string) {
     throw new Error("A thought is not assigned for a future date.");
   }
   const joined = zonedClock(user.timezone, new Date(user.createdAt)).localDate;
-  if (compareDates(localDate, joined) < 0) {
-    return null;
-  }
+  if (compareDates(localDate, joined) < 0) return null;
   const existing = await getAssignment(user.id, localDate);
   if (existing) return existing;
-
-  const thoughts = await listThoughts();
-  const follows = await listFollows(user.id);
-  const favoured = Array.from(new Set([...user.profile.favouriteThinkers, ...follows]));
-  let history = await listAssignments(user.id);
-  for (const date of eachDate(joined, localDate)) {
-    if (history.some((item) => item.localDate === date)) continue;
-    const choice = chooseAssignment({
-      userId: user.id,
-      localDate: date,
-      candidates: thoughts.map((thought) => ({
-        id: thought.id,
-        slug: thought.slug,
-        theme: thought.theme,
-        difficulty: thought.difficulty,
-        thinkerSlug: thought.thinkerSlug,
-        verificationStatus: thought.verificationStatus,
-        angleIds: ["default", ...thought.angles.map((angle) => angle.id)],
-      })),
-      history: history.map((item) => ({
-        thoughtId: item.thoughtId,
-        angleId: item.angleId,
-        localDate: item.localDate,
-        theme: thoughts.find((thought) => thought.id === item.thoughtId)?.theme ?? "",
-      })),
-      interests: user.profile.interests,
-      difficulty: user.profile.difficulty,
-      favouredThinkers: favoured,
-    });
-    const saved = await insertAssignment(user.id, date, choice.thoughtId, choice.angleId);
-    history = [...history, saved];
+  if (compareDates(localDate, SHARED_FROM) < 0) {
+    const choice = chooseSharedThought({ localDate, candidates: await thoughtCandidates(), history: [] });
+    return insertAssignment(user.id, localDate, choice.thoughtId, choice.angleId);
   }
-  const assignment = history.find((item) => item.localDate === localDate) ?? (await getAssignment(user.id, localDate));
-  return assignment;
+  const shared = await ensureDailyThought(localDate);
+  return insertAssignment(user.id, localDate, shared.thoughtId, shared.angleId);
+}
+
+async function thoughtCandidates() {
+  const thoughts = await listThoughts();
+  return thoughts.map((thought) => ({
+    id: thought.id,
+    slug: thought.slug,
+    theme: thought.theme,
+    difficulty: thought.difficulty,
+    thinkerSlug: thought.thinkerSlug,
+    verificationStatus: thought.verificationStatus,
+    angleIds: ["default", ...thought.angles.map((angle) => angle.id)],
+  }));
 }
 
 export async function loadDaily(user: UserRecord, localDate: string) {

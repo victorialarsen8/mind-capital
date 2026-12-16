@@ -4,6 +4,7 @@ import { PageTitle, SearchForm } from "@/components/bits";
 import { Elsewhere, EmptySearch, MoreLink } from "@/components/search-form";
 import { LibraryNav } from "@/components/section-nav";
 import { requireUser } from "@/lib/guard";
+import { arrangeLibrary, interestMatch } from "@/lib/library-order";
 import { elsewhere, matchesQuery, visiblePage } from "@/lib/library-search";
 import { shelfHitCounts } from "@/lib/shelf-hits";
 import { listBooks, listReadingLists, listReadingProgress } from "@/lib/store";
@@ -13,7 +14,10 @@ export const dynamic = "force-dynamic";
 export default async function LibraryPage({ searchParams }: { searchParams: Promise<{ q?: string; page?: string }> }) {
   const user = await requireUser();
   const { q = "", page } = await searchParams;
-  const books = (await listBooks()).filter((book) => matchesQuery([book.title, book.authors, book.summary, book.domains], q));
+  const books = arrangeLibrary(
+    (await listBooks()).filter((book) => matchesQuery([book.title, book.authors, book.summary, book.domains], q)),
+    (book) => (interestMatch(user.profile.interests, book.domains) ? 2 : 0) + (book.difficulty === user.profile.difficulty ? 1 : 0),
+  );
   const view = visiblePage(books, page);
   const links = elsewhere("books", await shelfHitCounts(q), q);
   const progress = new Map((await listReadingProgress(user.id)).map((item) => [item.bookId, item.status]));

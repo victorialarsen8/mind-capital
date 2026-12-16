@@ -149,7 +149,7 @@ async function schedule(choice: string, time: string, author: string) {
   const [hour, minute] = (time || "08:00").split(":").map(Number);
   await Notifications.scheduleNotificationAsync({
     identifier: "thought-daily",
-    content: { title: "Your Thought of the Day is ready", body: author },
+    content: { title: "Today's thought is ready", body: author },
     trigger: { type: Notifications.SchedulableTriggerInputTypes.DAILY, hour: hour || 8, minute: minute || 0 },
   });
 }

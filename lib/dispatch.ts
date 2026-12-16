@@ -7,7 +7,7 @@ import { getThought, insertNotification, listJournal, listUsersForDispatch } fro
 import { isoWeekKey, timeReached, weekdayOf, zonedClock } from "./time";
 
 const COPY = {
-  thought: "Your Thought of the Day is ready",
+  thought: "Today's thought is ready",
   reflection: "Your daily reflection awaits",
   weekly: "Your weekly intellectual review is available",
   model: "Explore today's mental model",

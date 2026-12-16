@@ -3,6 +3,7 @@ import { PageTitle, SearchForm } from "@/components/bits";
 import { Elsewhere, EmptySearch, MoreLink } from "@/components/search-form";
 import { LibraryNav } from "@/components/section-nav";
 import { requireUser } from "@/lib/guard";
+import { arrangeLibrary, interestMatch } from "@/lib/library-order";
 import { elsewhere, matchesQuery, visiblePage } from "@/lib/library-search";
 import { shelfHitCounts } from "@/lib/shelf-hits";
 import { listFollows, listThinkers } from "@/lib/store";
@@ -12,10 +13,14 @@ export const dynamic = "force-dynamic";
 export default async function ThinkersPage({ searchParams }: { searchParams: Promise<{ q?: string; page?: string }> }) {
   const user = await requireUser();
   const { q = "", page } = await searchParams;
-  const thinkers = (await listThinkers()).filter((thinker) => matchesQuery([thinker.name, thinker.epithet, thinker.bio, thinker.region, thinker.domains], q));
+  const follows = new Set(await listFollows(user.id));
+  const favourites = new Set(user.profile.favouriteThinkers);
+  const thinkers = arrangeLibrary(
+    (await listThinkers()).filter((thinker) => matchesQuery([thinker.name, thinker.epithet, thinker.bio, thinker.region, thinker.domains], q)),
+    (thinker) => (favourites.has(thinker.slug) || follows.has(thinker.id) ? 2 : 0) + (interestMatch(user.profile.interests, thinker.domains) ? 1 : 0),
+  );
   const view = visiblePage(thinkers, page);
   const links = elsewhere("thinkers", await shelfHitCounts(q), q);
-  const follows = new Set(await listFollows(user.id));
   return (
     <div className="page page-wide">
       <LibraryNav />

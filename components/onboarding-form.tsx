@@ -10,7 +10,7 @@ export function OnboardingForm({ thinkers, pushConfigured = false }: { thinkers:
   const [state, action, pending] = useActionState<ActionState, FormData>(onboardingAction, {});
   return (
     <form action={action} className="stack">
-      <p className="muted">Delivery defaults to 08:00 in Asia/Dubai. Interests will tilt the mix, and the library will still bring unfamiliar themes.</p>
+      <p className="muted">Each morning the circle reads one thought. Interests arrange the library. Delivery is 08:00 in Asia/Dubai.</p>
       {state.error ? <p className="notice" role="alert">{state.error}</p> : null}
       <PreferenceFields profile={defaultProfile()} timezone="Asia/Dubai" deliveryTime="08:00" thinkers={thinkers} pushConfigured={pushConfigured} />
       <button className="btn-primary" disabled={pending} type="submit">{pending ? "Saving…" : "Enter the studio"}</button>

@@ -23,6 +23,7 @@ export function PreferenceFields({
       <label>Business ambition<textarea name="businessAmbition" defaultValue={profile.businessAmbition} /></label>
       <fieldset style={{ border: 0, padding: 0 }}>
         <legend className="kicker">Interests</legend>
+        <p className="small muted">Interests and level arrange the library. The morning thought is the same for everyone.</p>
         {THEMES.map((theme) => (
           <label key={theme.id} className="check"><input type="checkbox" name="interests" value={theme.id} defaultChecked={profile.interests.includes(theme.id)} />{theme.name}</label>
         ))}
@@ -68,7 +69,7 @@ export function PreferenceFields({
       <label>Reflection reminder<input name="reflectionTime" type="time" defaultValue={profile.reflectionTime} /></label>
       <fieldset style={{ border: 0, padding: 0 }}>
         <legend className="kicker">Notifications</legend>
-        <label className="check"><input type="checkbox" name="thoughtOfDay" defaultChecked={profile.notifications.thoughtOfDay} /> Your Thought of the Day is ready</label>
+        <label className="check"><input type="checkbox" name="thoughtOfDay" defaultChecked={profile.notifications.thoughtOfDay} /> Today&apos;s thought is ready</label>
         <label className="check"><input type="checkbox" name="reflection" defaultChecked={profile.notifications.reflection} /> Your daily reflection awaits</label>
         <label className="check"><input type="checkbox" name="weeklyReview" defaultChecked={profile.notifications.weeklyReview} /> Your weekly intellectual review is available</label>
         <label className="check"><input type="checkbox" name="mentalModel" defaultChecked={profile.notifications.mentalModel} /> Explore today&apos;s mental model, on Wednesdays</label>

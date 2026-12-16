@@ -3,6 +3,7 @@ import { PageTitle, SearchForm } from "@/components/bits";
 import { Elsewhere, EmptySearch, MoreLink } from "@/components/search-form";
 import { LibraryNav } from "@/components/section-nav";
 import { requireUser } from "@/lib/guard";
+import { arrangeLibrary, interestMatch } from "@/lib/library-order";
 import { elsewhere, matchesQuery, visiblePage } from "@/lib/library-search";
 import { shelfHitCounts } from "@/lib/shelf-hits";
 import { listChallenges } from "@/lib/store";
@@ -10,9 +11,12 @@ import { listChallenges } from "@/lib/store";
 export const dynamic = "force-dynamic";
 
 export default async function ChallengesPage({ searchParams }: { searchParams: Promise<{ q?: string; page?: string }> }) {
-  await requireUser();
+  const user = await requireUser();
   const { q = "", page } = await searchParams;
-  const challenges = (await listChallenges()).filter((item) => matchesQuery([item.title, item.prompt, item.body, item.themes], q));
+  const challenges = arrangeLibrary(
+    (await listChallenges()).filter((item) => matchesQuery([item.title, item.prompt, item.body, item.themes], q)),
+    (item) => (interestMatch(user.profile.interests, item.themes) ? 1 : 0),
+  );
   const view = visiblePage(challenges, page);
   const links = elsewhere("challenges", await shelfHitCounts(q), q);
   return (

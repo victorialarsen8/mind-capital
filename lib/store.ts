@@ -712,6 +712,39 @@ export async function insertAssignment(userId: string, localDate: string, though
   return saved;
 }
 
+export type DailyThoughtRecord = { localDate: string; thoughtId: string; angleId: string; theme: string };
+
+export async function listDailyThoughts() {
+  const rows = await many<Row>(
+    `SELECT daily_thoughts.local_date, daily_thoughts.thought_id, daily_thoughts.angle_id, thoughts.theme
+     FROM daily_thoughts
+     LEFT JOIN thoughts ON thoughts.id = daily_thoughts.thought_id
+     ORDER BY daily_thoughts.local_date`,
+  );
+  return rows.map((row) => ({
+    localDate: s(row, "local_date"),
+    thoughtId: s(row, "thought_id"),
+    angleId: s(row, "angle_id") || "default",
+    theme: s(row, "theme"),
+  }));
+}
+
+export async function getDailyThought(localDate: string) {
+  const row = (await listDailyThoughts()).find((item) => item.localDate === localDate);
+  return row ?? null;
+}
+
+export async function insertDailyThought(localDate: string, thoughtId: string, angleId: string) {
+  await run(
+    `INSERT INTO daily_thoughts (local_date, thought_id, angle_id, created_at) VALUES (?, ?, ?, ?)
+     ON CONFLICT(local_date) DO NOTHING`,
+    [localDate, thoughtId, angleId, new Date().toISOString()],
+  );
+  const saved = await getDailyThought(localDate);
+  if (!saved) throw new Error("The day's thought could not be saved.");
+  return saved;
+}
+
 export type JournalRecord = {
   id: string;
   userId: string;

@@ -11,9 +11,11 @@ async function viewer(request: Request) {
 export async function GET(request: Request) {
   const user = await viewer(request);
   if (!user) return NextResponse.json({ error: "Sign in required." }, { status: 401 });
-  const thoughtId = new URL(request.url).searchParams.get("thoughtId") || "";
-  if (!thoughtId) return NextResponse.json({ posts: [] });
-  return NextResponse.json({ posts: await listDiscussion(thoughtId, user.id) });
+  const url = new URL(request.url);
+  const thoughtId = url.searchParams.get("thoughtId") || "";
+  const localDate = url.searchParams.get("date") || "";
+  if (!thoughtId || !localDate) return NextResponse.json({ posts: [] });
+  return NextResponse.json({ posts: await listDiscussion(thoughtId, user.id, localDate) });
 }
 
 export async function POST(request: Request) {
@@ -27,5 +29,5 @@ export async function POST(request: Request) {
     body: body.body || "",
   });
   if ("error" in result) return NextResponse.json(result, { status: result.error?.includes("hour") ? 429 : 400 });
-  return NextResponse.json({ posts: await listDiscussion(body.thoughtId || "", user.id) });
+  return NextResponse.json({ posts: await listDiscussion(body.thoughtId || "", user.id, body.localDate || "") });
 }

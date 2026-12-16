@@ -30,10 +30,20 @@ export default async function TodayPage({ searchParams }: { searchParams: Promis
     );
   }
   if (!daily) {
+    const joined = zonedClock(user.timezone, new Date(user.createdAt)).localDate;
+    if (date < joined) {
+      return (
+        <div className="page">
+          <p className="kicker">Before you arrived</p>
+          <p>This date is earlier than your membership. The shelves are still open.</p>
+          <Link className="text-link" href="/explore">Browse the library</Link>
+        </div>
+      );
+    }
     return (
       <div className="page">
-        <p className="kicker">Before you arrived</p>
-        <p>This date is earlier than your membership. The shelves are still open.</p>
+        <p className="kicker">This day</p>
+        <p>There is no card for this day. The library is open.</p>
         <Link className="text-link" href="/explore">Browse the library</Link>
       </div>
     );
@@ -76,7 +86,7 @@ export default async function TodayPage({ searchParams }: { searchParams: Promis
       cardFinish={user.profile.cardFinish}
       userBackground={userBackground}
     />
-    <Discussion thoughtId={thought.id} localDate={date} />
+    <Discussion thoughtId={thought.id} localDate={date} label={date === today ? "Today's discussion" : "Discussion"} />
     </>
   );
 }

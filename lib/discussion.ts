@@ -21,17 +21,18 @@ export type DiscussionPost = {
   mine: boolean;
 };
 
-export async function listDiscussion(thoughtId: string, viewerId: string): Promise<DiscussionPost[]> {
+export async function listDiscussion(thoughtId: string, viewerId: string, localDate: string): Promise<DiscussionPost[]> {
+  if (!thoughtId || !localDate) return [];
   const rows = await many<Row>(
     `SELECT p.id, p.user_id, p.body, p.created_at, p.updated_at, u.name,
             CASE WHEN a.user_id IS NULL THEN 0 ELSE 1 END AS has_photo
      FROM discussion_posts p
      JOIN users u ON u.id = p.user_id
      LEFT JOIN avatars a ON a.user_id = p.user_id
-     WHERE p.thought_id = ? AND p.hidden = 0
+     WHERE p.thought_id = ? AND p.local_date = ? AND p.hidden = 0
        AND p.user_id NOT IN (SELECT blocked_id FROM discussion_blocks WHERE blocker_id = ?)
      ORDER BY p.created_at ASC`,
-    [thoughtId, viewerId],
+    [thoughtId, localDate, viewerId],
   );
   return rows.map((row) => ({
     id: s(row, "id"),

@@ -3,6 +3,7 @@ import { z } from "zod";
 import { loadAppearance } from "./appearance";
 import { roleForEmail, integrationStatus } from "./config";
 import { loadDaily } from "./daily";
+import { arrangeLibrary, interestMatch } from "./library-order";
 import { addDiscussionPost, blockMember, deleteDiscussionPost, editDiscussionPost, listDiscussion, reportDiscussionPost } from "./discussion";
 import { mentorTurn } from "./mentor-turn";
 import { hashPassword, verifyPassword } from "./password";
@@ -37,6 +38,7 @@ import {
   listChallenges,
   listContrasts,
   listExpoPushTokens,
+  listFollows,
   listMessages,
   listModels,
   listNotifications,
@@ -123,10 +125,20 @@ export async function handleV1(request: Request, segments: string[]) {
 
   if (path === "today" && method === "GET") return today(user, url.searchParams.get("date") || "");
   if (path === "archive" && method === "GET") return archive(user, url.searchParams.get("month") || "");
-  if (path === "themes" && method === "GET") return json({ themes: THEMES });
+  if (path === "themes" && method === "GET") {
+    const themes = arrangeLibrary([...THEMES], (theme) => (user.profile.interests.includes(theme.id) ? 1 : 0));
+    return json({ themes: themes.map((theme) => ({ ...theme, forYou: user.profile.interests.includes(theme.id) })) });
+  }
   if (path === "cases" && method === "GET") return cases();
 
-  if (path === "thinkers" && method === "GET") return json({ thinkers: await listThinkers(url.searchParams.get("q") || undefined) });
+  if (path === "thinkers" && method === "GET") {
+    const follows = new Set(await listFollows(user.id));
+    const favourites = new Set(user.profile.favouriteThinkers);
+    const thinkers = arrangeLibrary(await listThinkers(url.searchParams.get("q") || undefined), (thinker) =>
+      (favourites.has(thinker.slug) || follows.has(thinker.id) ? 2 : 0) + (interestMatch(user.profile.interests, thinker.domains) ? 1 : 0),
+    );
+    return json({ thinkers });
+  }
   if (path.startsWith("thinkers/") && method === "GET") return thinker(user, path.slice("thinkers/".length));
   if (path.startsWith("thinkers/") && path.endsWith("/follow") && method === "POST") return follow(user, path.split("/")[1] || "", request);
 
@@ -134,7 +146,12 @@ export async function handleV1(request: Request, segments: string[]) {
   if (path.startsWith("models/") && path.endsWith("/exercise") && method === "POST") return exercise(user, path.split("/")[1] || "", request);
   if (path.startsWith("models/") && method === "GET") return model(user, path.slice("models/".length));
 
-  if (path === "books" && method === "GET") return json({ books: await listBooks(url.searchParams.get("q") || undefined) });
+  if (path === "books" && method === "GET") {
+    const books = arrangeLibrary(await listBooks(url.searchParams.get("q") || undefined), (book) =>
+      (interestMatch(user.profile.interests, book.domains) ? 2 : 0) + (book.difficulty === user.profile.difficulty ? 1 : 0),
+    );
+    return json({ books });
+  }
   if (path.startsWith("books/") && path.endsWith("/progress") && method === "POST") return progress(user, path.split("/")[1] || "", request);
   if (path.startsWith("books/") && method === "GET") return book(path.slice("books/".length));
 
@@ -142,7 +159,10 @@ export async function handleV1(request: Request, segments: string[]) {
   if (path.startsWith("perspectives/") && path.endsWith("/conclusion") && method === "POST") return conclusion(user, path.split("/")[1] || "", request);
   if (path.startsWith("perspectives/") && method === "GET") return perspective(user, path.slice("perspectives/".length));
 
-  if (path === "challenges" && method === "GET") return json({ challenges: await listChallenges() });
+  if (path === "challenges" && method === "GET") {
+    const challenges = arrangeLibrary(await listChallenges(), (item) => (interestMatch(user.profile.interests, item.themes) ? 1 : 0));
+    return json({ challenges });
+  }
   if (path.startsWith("challenges/") && method === "GET") return challenge(user, path.slice("challenges/".length));
   if (path.startsWith("challenges/") && method === "POST") return answerChallenge(user, path.slice("challenges/".length), request);
 
@@ -166,7 +186,9 @@ export async function handleV1(request: Request, segments: string[]) {
 
   if (path === "reviews" && method === "GET") return json({ reviews: await listReviews(user.id) });
   if (path === "reviews" && method === "POST") return review(user, request);
-  if (path === "discussion" && method === "GET") return json({ posts: await listDiscussion(url.searchParams.get("thoughtId") || "", user.id) });
+  if (path === "discussion" && method === "GET") {
+    return json({ posts: await listDiscussion(url.searchParams.get("thoughtId") || "", user.id, url.searchParams.get("date") || "") });
+  }
   if (path === "discussion" && method === "POST") return postDiscussion(user, request);
   if (path.startsWith("discussion/") && path.endsWith("/report") && method === "POST") return reportDiscussion(user, path.split("/")[1] || "", request);
   if (path.startsWith("discussion/") && method === "PATCH") return editDiscussion(user, path.slice("discussion/".length), request);
@@ -289,7 +311,11 @@ async function today(user: UserRecord, dateRaw: string) {
   if (date > todayDate) return json({ error: "That day has not arrived." }, 404);
   try {
     const daily = await loadDaily(user, date);
-    if (!daily) return json({ error: "This date is earlier than your membership." }, 404);
+    if (!daily) {
+      const joined = zonedClock(user.timezone, new Date(user.createdAt)).localDate;
+      if (date < joined) return json({ error: "This date is earlier than your membership." }, 404);
+      return json({ error: "There is no card for this day." }, 404);
+    }
     const theme = themeById(daily.thought.theme);
     const saved = await isBookmarked(user.id, "thought", daily.thought.id);
     return json({
@@ -547,7 +573,7 @@ async function postDiscussion(user: UserRecord, request: Request) {
   const body = await readBody(request);
   const result = await addDiscussionPost({ userId: user.id, thoughtId: str(body.thoughtId), localDate: str(body.localDate), body: str(body.body) });
   if ("error" in result) return json(result, result.error?.includes("hour") ? 429 : 400);
-  return json({ posts: await listDiscussion(str(body.thoughtId), user.id) });
+  return json({ posts: await listDiscussion(str(body.thoughtId), user.id, str(body.localDate)) });
 }
 
 async function editDiscussion(user: UserRecord, id: string, request: Request) {

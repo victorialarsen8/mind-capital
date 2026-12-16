@@ -3,7 +3,7 @@ import { Pressable, ScrollView, StyleSheet, Text, TextInput, View } from "react-
 import { Link, useLocalSearchParams } from "expo-router";
 import { api } from "../../src/api";
 
-type Row = { id: string; title: string; href: string; search: string };
+type Row = { id: string; title: string; href: string; search: string; forYou: boolean };
 
 function haystack(item: Record<string, unknown>) {
   return [
@@ -27,6 +27,7 @@ export default function ListShelf() {
         title: String(item.name || item.title || item.text || item.slug),
         href: kind === "themes" ? "/library" : `/shelf/${kind}/${item.slug}`,
         search: haystack(item),
+        forYou: Boolean(item.forYou),
       })));
     }).catch(() => setRows([]));
   }, [kind]);
@@ -41,7 +42,12 @@ export default function ListShelf() {
         {q ? <Pressable onPress={() => setQ("")} accessibilityLabel="Clear search"><Text style={styles.clear}>×</Text></Pressable> : null}
       </View>
       {needle && shown.length === 0 ? <Text style={styles.empty}>No matches</Text> : null}
-      {shown.map((row) => <Link key={row.id} href={row.href as never} style={styles.row}>{row.title}</Link>)}
+      {shown.map((row) => (
+        <Link key={row.id} href={row.href as never} style={styles.row}>
+          {row.forYou ? <Text style={styles.forYou}>For you{"\n"}</Text> : null}
+          {row.title}
+        </Link>
+      ))}
       {matched.length > shown.length ? <Pressable onPress={() => setLimit((value) => value + 24)}><Text style={styles.empty}>More</Text></Pressable> : null}
     </ScrollView>
   );
@@ -56,4 +62,5 @@ const styles = StyleSheet.create({
   clear: { fontSize: 22, color: "#7a6e64", paddingHorizontal: 8 },
   empty: { fontFamily: "CormorantGaramond_500Medium", fontSize: 22, color: "#7a6e64", marginVertical: 12 },
   row: { paddingVertical: 10, borderTopWidth: 1, borderTopColor: "rgba(42,36,32,0.12)", color: "#2a2420", fontSize: 18 },
+  forYou: { color: "#7a6e64", fontSize: 12, letterSpacing: 0.4 },
 });
