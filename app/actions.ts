@@ -1,12 +1,13 @@
 "use server";
 
 import { headers } from "next/headers";
-import { redirect } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 import { z } from "zod";
 import type { ActionState } from "@/lib/action-state";
+import { adminAccess } from "@/lib/admin";
 import { loadAppearance } from "@/lib/appearance";
 import { deleteDiscussionPost, hideDiscussionPost } from "@/lib/discussion";
-import { adminEmailList } from "@/lib/config";
+import { roleForEmail } from "@/lib/config";
 import { thoughtSchema } from "@/lib/content-schema";
 import { importLibrary } from "@/lib/boot";
 import { hashPassword, verifyPassword } from "@/lib/password";
@@ -32,6 +33,8 @@ import {
   moveBookmark,
   recentLoginFailures,
   recordLoginFailure,
+  recordSignIn,
+  reconcileAdminRole,
   saveChallengeResponse,
   saveConclusion,
   saveJournal,
@@ -109,8 +112,9 @@ export async function registerAction(_prev: ActionState, formData: FormData): Pr
     email,
     name: parsed.data.name,
     passwordHash: await hashPassword(parsed.data.password),
-    role: adminEmailList().includes(email) ? "admin" : "member",
+    role: roleForEmail(email),
   });
+  await recordSignIn(user.id);
   await openSession(user.id);
   redirect("/onboarding");
 }
@@ -122,12 +126,14 @@ export async function loginAction(_prev: ActionState, formData: FormData): Promi
   const password = String(formData.get("password") ?? "");
   if (!email || !password) return { error: "Enter your email and password." };
   if ((await recentLoginFailures(email)) >= 8) return { error: "Too many attempts. Wait fifteen minutes, then try again." };
-  const user = await findUserByEmail(email);
-  if (!user || !(await verifyPassword(password, user.passwordHash))) {
+  const found = await findUserByEmail(email);
+  if (!found || !(await verifyPassword(password, found.passwordHash))) {
     await recordLoginFailure(email);
     return { error: "That email and password do not match." };
   }
+  const user = await reconcileAdminRole(found);
   await clearLoginFailures(email);
+  await recordSignIn(user.id);
   await openSession(user.id);
   redirect(user.onboardingComplete ? "/today" : "/onboarding");
 }
@@ -185,16 +191,16 @@ export async function setAppearanceAction(formData: FormData) {
 
 export async function hideDiscussionAction(formData: FormData) {
   const user = await actor();
-  if (user.role !== "admin") return;
+  if (adminAccess(user.role) === "missing") notFound();
   await hideDiscussionPost(String(formData.get("id") || ""));
-  redirect("/admin");
+  redirect("/admin/desk");
 }
 
 export async function removeDiscussionAction(formData: FormData) {
   const user = await actor();
-  if (user.role !== "admin") return;
+  if (adminAccess(user.role) === "missing") notFound();
   await deleteDiscussionPost(user.id, String(formData.get("id") || ""), true);
-  redirect("/admin");
+  redirect("/admin/desk");
 }
 
 export async function setThemeAction(formData: FormData) {
@@ -354,14 +360,14 @@ export async function readNotificationAction(formData: FormData) {
 
 export async function importContentAction() {
   const user = await actor();
-  if (user.role !== "admin") redirect("/today");
+  if (adminAccess(user.role) === "missing") notFound();
   await importLibrary();
-  redirect("/admin?imported=1");
+  redirect("/admin/desk?imported=1");
 }
 
 export async function saveThoughtAction(_prev: ActionState, formData: FormData): Promise<ActionState> {
   const user = await actor();
-  if (user.role !== "admin") return { error: "Only an editor can change the library." };
+  if (adminAccess(user.role) === "missing") notFound();
   const parsed = thoughtSchema.safeParse({
     slug: formData.get("slug"),
     theme: formData.get("theme"),
@@ -399,9 +405,9 @@ export async function saveThoughtAction(_prev: ActionState, formData: FormData):
 
 export async function deleteThoughtAction(formData: FormData) {
   const user = await actor();
-  if (user.role !== "admin") return;
+  if (adminAccess(user.role) === "missing") notFound();
   await deleteThought(String(formData.get("slug") || ""));
-  redirect("/admin");
+  redirect("/admin/desk");
 }
 
 export async function deleteAccountAction(_prev: ActionState, formData: FormData): Promise<ActionState> {

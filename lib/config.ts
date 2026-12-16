@@ -24,3 +24,7 @@ export function adminEmailList() {
     .map((email) => email.trim().toLowerCase())
     .filter(Boolean);
 }
+
+export function roleForEmail(email: string): "admin" | "member" {
+  return adminEmailList().includes(email.trim().toLowerCase()) ? "admin" : "member";
+}

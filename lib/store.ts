@@ -2,7 +2,9 @@ import { randomUUID } from "crypto";
 import type { InValue } from "@libsql/client";
 import { many, one, run } from "./db";
 import { parseJson } from "./json";
+import { roleForEmail } from "./config";
 import { parseProfile, type Profile } from "./profile";
+import { zonedClock } from "./time";
 import type { BookInput, ChallengeInput, ContrastInput, ModelInput, ThinkerInput, ThoughtInput } from "./content-schema";
 
 type Row = Record<string, unknown>;
@@ -45,6 +47,9 @@ export type UserRecord = {
   theme: "system" | "light" | "dark";
   createdAt: string;
   updatedAt: string;
+  lastLoginAt: string;
+  loginCount: number;
+  lastActiveAt: string;
 };
 
 export function mapUser(row: Row): UserRecord {
@@ -62,6 +67,9 @@ export function mapUser(row: Row): UserRecord {
     theme: theme === "light" || theme === "dark" ? theme : "system",
     createdAt: s(row, "created_at"),
     updatedAt: s(row, "updated_at"),
+    lastLoginAt: s(row, "last_login_at"),
+    loginCount: n(row, "login_count"),
+    lastActiveAt: s(row, "last_active_at"),
   };
 }
 
@@ -182,7 +190,37 @@ export async function findUserBySession(tokenHash: string) {
      WHERE sessions.token_hash = ? AND sessions.expires_at > ?`,
     [tokenHash, new Date().toISOString()],
   );
-  return row ? mapUser(row) : null;
+  if (!row) return null;
+  const user = await reconcileAdminRole(mapUser(row));
+  await touchActivity(user);
+  return user;
+}
+
+export async function reconcileAdminRole(user: UserRecord) {
+  const role = roleForEmail(user.email);
+  if (user.role === role) return user;
+  return updateUser(user.id, { role });
+}
+
+export async function recordSignIn(userId: string) {
+  const now = new Date().toISOString();
+  const day = zonedClock("Asia/Dubai").localDate;
+  await run("INSERT INTO sign_ins (id, user_id, created_at) VALUES (?, ?, ?)", [randomUUID(), userId, now]);
+  await run(
+    "UPDATE users SET last_login_at = ?, login_count = COALESCE(login_count, 0) + 1, last_active_at = ? WHERE id = ?",
+    [now, now, userId],
+  );
+  await run("INSERT INTO activity_days (user_id, local_date) VALUES (?, ?) ON CONFLICT DO NOTHING", [userId, day]);
+}
+
+export async function touchActivity(user: UserRecord) {
+  const now = Date.now();
+  if (user.lastActiveAt && now - Date.parse(user.lastActiveAt) < 60 * 60 * 1000) return;
+  const iso = new Date(now).toISOString();
+  const day = zonedClock("Asia/Dubai").localDate;
+  await run("UPDATE users SET last_active_at = ? WHERE id = ?", [iso, user.id]);
+  await run("INSERT INTO activity_days (user_id, local_date) VALUES (?, ?) ON CONFLICT DO NOTHING", [user.id, day]);
+  user.lastActiveAt = iso;
 }
 
 export async function deleteSession(tokenHash: string) {

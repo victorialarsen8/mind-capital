@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 import { z } from "zod";
 import { loadAppearance } from "./appearance";
-import { adminEmailList, integrationStatus } from "./config";
+import { roleForEmail, integrationStatus } from "./config";
 import { loadDaily } from "./daily";
 import { addDiscussionPost, blockMember, deleteDiscussionPost, editDiscussionPost, listDiscussion, reportDiscussionPost } from "./discussion";
 import { mentorTurn } from "./mentor-turn";
@@ -48,6 +48,8 @@ import {
   markNotificationRead,
   recentLoginFailures,
   recordLoginFailure,
+  recordSignIn,
+  reconcileAdminRole,
   saveChallengeResponse,
   saveConclusion,
   saveExpoPushToken,
@@ -194,8 +196,9 @@ async function register(request: Request) {
     email,
     name: parsed.data.name,
     passwordHash: await hashPassword(parsed.data.password),
-    role: adminEmailList().includes(email) ? "admin" : "member",
+    role: roleForEmail(email),
   });
+  await recordSignIn(user.id);
   const issued = await issueToken(user.id);
   return json({ token: issued.token, expiresAt: issued.expiresAt, user: await publicUser(user) }, 201);
 }
@@ -206,12 +209,14 @@ async function login(request: Request) {
   const password = typeof body.password === "string" ? body.password : "";
   if (!email || !password) return json({ error: "Enter your email and password." }, 400);
   if ((await recentLoginFailures(email)) >= 8) return json({ error: "Too many attempts. Wait fifteen minutes, then try again." }, 429);
-  const user = await findUserByEmail(email);
-  if (!user || !(await verifyPassword(password, user.passwordHash))) {
+  const found = await findUserByEmail(email);
+  if (!found || !(await verifyPassword(password, found.passwordHash))) {
     await recordLoginFailure(email);
     return json({ error: "That email and password do not match." }, 401);
   }
+  const user = await reconcileAdminRole(found);
   await clearLoginFailures(email);
+  await recordSignIn(user.id);
   const issued = await issueToken(user.id);
   return json({ token: issued.token, expiresAt: issued.expiresAt, user: await publicUser(user) });
 }

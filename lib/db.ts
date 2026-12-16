@@ -79,6 +79,11 @@ export async function ensureReady() {
           await client.execute(`ALTER TABLE ${table} ADD COLUMN plain_words TEXT NOT NULL DEFAULT ''`);
         }
       }
+      const users = await client.execute("PRAGMA table_info(users)");
+      const userColumns = new Set(users.rows.map((row) => String(row.name)));
+      if (!userColumns.has("last_login_at")) await client.execute("ALTER TABLE users ADD COLUMN last_login_at TEXT");
+      if (!userColumns.has("login_count")) await client.execute("ALTER TABLE users ADD COLUMN login_count INTEGER NOT NULL DEFAULT 0");
+      if (!userColumns.has("last_active_at")) await client.execute("ALTER TABLE users ADD COLUMN last_active_at TEXT");
     }).catch((error: unknown) => {
       if (globalForDb.__dpReady === ready) resetCachedDb();
       throw error;

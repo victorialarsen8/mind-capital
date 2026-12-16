@@ -32,7 +32,7 @@ export default async function ProfilePage() {
       <section className="setup">
         <h2>Setup</h2>
         <p className="small muted">{user.email}. The morning note arrives with the day, at {user.deliveryTime}.</p>
-        {user.role === "admin" ? <p><a className="text-link" href="/admin">Editor desk</a></p> : null}
+        {user.role === "admin" ? <p><a className="text-link" href="/admin">Admin</a></p> : null}
         {notices.map((notice) => <p key={notice} className="notice">{notice}</p>)}
       </section>
     </div>

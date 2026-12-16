@@ -112,6 +112,7 @@ button { cursor: pointer; }
 .app-main { min-width: 0; }
 .page { width: min(640px, calc(100% - 2.4rem)); margin: 0 auto; padding: 3.2rem 0 7rem; animation: rise 0.6s ease; }
 .page-wide { width: min(1040px, calc(100% - 3rem)); }
+.page.page-wide { width: min(1360px, calc(100% - 3rem)); }
 .page-title { font-size: clamp(2rem, 4vw, 2.7rem); line-height: 1.05; margin: 0; font-weight: 500; }
 .page-head { margin-bottom: 1.6rem; }
 @keyframes rise { from { opacity: 0; } to { opacity: 1; } }
@@ -693,6 +694,31 @@ details.deeper summary::-webkit-details-marker { display: none; }
 .gate .legal-footer { padding-bottom: 2rem; }
 @media (min-width: 901px) {
   .legal-footer { padding-bottom: 2rem; }
+}
+
+.admin-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 1rem; }
+.admin-links { display: flex; gap: 1.1rem; margin: 0 0 0.2rem; }
+.admin-stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.2rem 1.4rem; margin: 0.4rem 0 2rem; }
+.admin-stats article { border-top: 1px solid var(--line); padding-top: 0.55rem; }
+.admin-stats strong { display: block; font-family: var(--font-serif); font-size: 1.85rem; font-weight: 500; letter-spacing: -0.02em; line-height: 1.1; }
+.admin-stats span { color: var(--muted); font-size: 0.86rem; }
+.admin-chart { margin: 0 0 2rem; }
+.bars { display: flex; align-items: flex-end; gap: 3px; height: 72px; margin: 0.4rem 0 0.7rem; }
+.bars span { flex: 1; background: var(--burgundy); border-radius: 1px 1px 0 0; min-height: 3px; }
+.admin-search { margin: 0 0 0.8rem; max-width: 28rem; }
+.roster-wrap { overflow-x: auto; margin: 0 -0.2rem; }
+.roster { width: max-content; min-width: 100%; border-collapse: collapse; font-size: 0.8rem; }
+.roster th, .roster td { text-align: left; padding: 0.5rem 0.45rem; border-bottom: 1px solid var(--line); white-space: nowrap; vertical-align: top; }
+.roster th:first-child, .roster td:first-child { position: sticky; left: 0; background: var(--bg); }
+.roster th a { color: var(--muted); text-decoration: none; }
+.roster th[aria-sort="ascending"] a, .roster th[aria-sort="descending"] a { color: var(--ink); }
+.admin-pages { display: flex; gap: 1rem; align-items: center; }
+.day-strip { display: flex; gap: 3px; align-items: flex-end; height: 22px; margin: 0.3rem 0 0.9rem; }
+.day-strip i { flex: 1; height: 8px; background: var(--line); display: block; }
+.day-strip i.on { height: 18px; background: var(--burgundy); opacity: 0.8; }
+@media (max-width: 800px) {
+  .admin-head { display: block; }
+  .admin-stats, .admin-stats-detail { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media print {

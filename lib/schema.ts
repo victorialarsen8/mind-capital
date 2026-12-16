@@ -364,6 +364,21 @@ CREATE TABLE IF NOT EXISTS app_meta (
   value TEXT NOT NULL
 );
 
+CREATE TABLE IF NOT EXISTS sign_ins (
+  id TEXT PRIMARY KEY,
+  user_id TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  created_at TEXT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS activity_days (
+  user_id TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  local_date TEXT NOT NULL,
+  PRIMARY KEY (user_id, local_date)
+);
+
+CREATE INDEX IF NOT EXISTS idx_sign_ins_user ON sign_ins(user_id, created_at);
+CREATE INDEX IF NOT EXISTS idx_activity_days_date ON activity_days(local_date);
+
 CREATE INDEX IF NOT EXISTS idx_discussion_thought ON discussion_posts(thought_id, created_at);
 CREATE INDEX IF NOT EXISTS idx_assignments_user_date ON assignments(user_id, local_date);
 CREATE INDEX IF NOT EXISTS idx_journal_user ON journal_entries(user_id, updated_at);
